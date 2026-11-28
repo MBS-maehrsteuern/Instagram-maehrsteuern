@@ -1,15 +1,15 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Sa 28.11. 16:41 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Sa 28.11. 22:43 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** ✅ 16:40 📱 Story `o21-story-handwerker-silvester` (online) · 🔴 17:45 🎬 Reel `o21-reel-handwerker-silvester` (überfällig)
-- **Braucht dich:** 1 offen, davon **1 rot** 🔴
+- **Heute online:** ✅ 16:40 📱 Story `o21-story-handwerker-silvester` (online) · ✅ 17:45 🎬 Reel `o21-reel-handwerker-silvester` (online)
+- **Braucht dich:** nichts 🎉
 - **Letzte 7 Tage:** Reichweite **587** (21.11.–27.11., -62 % zur Vorwoche) · Follower **+148** (jetzt 1421) · 30 Tage: +903 Follows / −29 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
 
-**Als Nächstes online:** 🎬 Reel `o21-reel-handwerker-silvester` am **Sa 28.11. 17:45 Uhr** – 🟢 freigegeben (geht automatisch online) – 🔴 **überfällig**
+**Als Nächstes online:** 📱 Story `53-story-janein-karussell` am **So 29.11. 12:15 Uhr** – 🟢 freigegeben (geht automatisch online)
 
 ## 📝 Gerade in Arbeit
 
@@ -89,13 +89,12 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## 👉 Braucht dich
 
-- 🔴 **Überfällig** `o21-reel-handwerker-silvester` (Sa 28.11. 17:45): freigegeben, seit 45 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
+- Nichts offen. 🎉
 
 ## ⏭️ Nächste 7 Tage
 
 | Wann | Was | Status | Hinweis |
 |---|---|---|---|
-| Sa 28.11. 17:45 | 🎬 Reel `o21-reel-handwerker-silvester` | 🟢 freigegeben (geht automatisch online) | 28.11.: Loris „Beitrag wählen, der perfekt zu Samstag passt“ → Zuhause-Thema, Frist Silvester. KI-Label nach dem Posten setzen (KI-Gesicht). 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID J02, Zielgruppen-Match 62 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Sa 28.11. – Match 62 % + Tages-Passung +5 = 67. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | So 29.11. 12:15 | 📱 Story `o22-story-finanzamt-vermisse` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o22-reel-finanzamt-vermisse (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
 | So 29.11. 12:15 | 📱 Story `53-story-janein-karussell` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 | So 29.11. 17:45 | 🎬 Reel `o22-reel-finanzamt-vermisse` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID M8, Zielgruppen-Match 63 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: So 29.11. – Match 63 % + Tages-Passung +6 = 69. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
@@ -183,6 +182,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## ✅ Zuletzt veröffentlicht (Autopilot)
 
+- Sa 28.11. 17:45 · 🎬 Reel `o21-reel-handwerker-silvester` · [ansehen](https://www.instagram.com/reel/DgTPpl5C7DD/) (online 2026-11-28 22:43)
 - Sa 28.11. 16:40 · 📱 Story `o21-story-handwerker-silvester` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4040460785012739140) (online 2026-11-28 16:41)
 - Di 24.11. 17:45 · 🎬 Reel `48-reel-firmenwagen` · [ansehen](https://www.instagram.com/reel/DgITR74gV45/) (online 2026-11-24 17:45)
 - Di 24.11. 12:15 · 📱 Story `48-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4037407093590526479) (online 2026-11-24 12:15)
@@ -192,7 +192,6 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 - So 22.11. 12:15 · 📱 Story `31-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4036112594725279117) (online 2026-11-22 16:42)
 - Sa 21.11. 17:45 · 🎬 Reel `i11-reel-insider-anrufen` · [ansehen](https://www.instagram.com/reel/DgAk6a6iA7M/) (online 2026-11-21 17:45)
 - Sa 21.11. 12:15 · 📱 Story `i11-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4035387393909837167) (online 2026-11-21 16:41)
-- Fr 20.11. 17:45 · 🎬 Reel `i10-reel-insider-belege` · [ansehen](https://www.instagram.com/reel/Df-AKGminwC/) (online 2026-11-20 17:45)
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
@@ -219,7 +218,7 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 | Ablauf | Wann | Letzter Lauf |
 |---|---|---|
 | Lage + Google-Kalender | alle 15 Min. (LAGE.md, Kalender-Sync, Wächter) | ✅ ok |
-| Posten | alle 15 Min. (postet freigegebene Einträge) | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/46160853296) Sa 28.11. 18:28 |
+| Posten | alle 15 Min. (postet freigegebene Einträge) | ✅ ok |
 | Freigabe | bei neuen Entwürfen / Antwort im Issue | ✅ ok |
 | Statistik | täglich ca. 08:45 | ✅ ok |
 | Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/46139185296) Sa 28.11. 12:26 |
@@ -233,6 +232,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **Sa 28.11.2026**
+- 22:43 🤖 Autopilot: o21-reel-handwerker-silvester veroeffentlicht ([`73af272`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/73af2728692e5917f66c2727766c3ff02696ea2e))
+  - Plan: `o21-reel-handwerker-silvester` status: freigegeben → veroeffentlicht; `o21-reel-handwerker-silvester` online: https://www.instagram.com/reel/DgTPpl5C7DD/
 - 16:41 🤖 Autopilot: Dateien fuer o21-reel-handwerker-silvester vorbereitet ([`57db088`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/57db088be7808229a9bf2f73156375c9c9b97f56))
   - `posts/o21_2026-11-28_handwerker_silvester`
 - 16:41 🤖 Autopilot: o21-story-handwerker-silvester veroeffentlicht ([`75f9b60`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/75f9b60859a6479e18bef19c18bd454fd1e3a747))
