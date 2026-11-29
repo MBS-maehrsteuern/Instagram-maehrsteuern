@@ -3358,11 +3358,15 @@
         "folie_07.png"
       ],
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "stimme": false,
       "hook": "zahl",
       "hinweis": "14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2026-12-28 → 2026-11-25 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-11-18 → 2026-12-28 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 29.10.: verschoben 2026-11-15 → 2026-11-18 (K01 KI-Befehle am 04.11., Loris go). · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-15. · 25.10.: Termin 2026-10-30 17:45 reserviert, Premium-Look fertig, freigegeben (go Loris). · 14.10. Nachtlauf (d2): aus Bibliothek (R6 gegengelesen), karussell/iab_2 Folien 1–6 unverändert; Folie 7 neu: „Speichern für die Investitionsplanung“ + „Wer in deinem Team braucht das?“ + TOOL (jobs/p53_iab.json). Begleit-Reel 53 am Vorabend. Alt-Texte in alt_texte.json. Geprüft: § 7g Abs. 1–6 EStG (50 %, 200.000 €/200.000 €, 3 Jahre, 40 % Sonder-AfA, 90 % betrieblich).",
-      "trichter": "unten"
+      "trichter": "unten",
+      "media_id": "18205435759385039",
+      "link": "https://www.instagram.com/p/DgVLXTykcFm/",
+      "veroeffentlicht_am": "2026-11-29 17:45",
+      "erster_kommentar_id": "18088287218538144"
     },
     {
       "id": "50-reel-gebaeude-afa",
