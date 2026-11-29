@@ -1,12 +1,12 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 29.11. 13:36 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 29.11. 17:02 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
 - **Heute online:** 🟡 12:15 📱 Story `o22-story-finanzamt-vermisse` (pausiert) · ✅ 12:15 📱 Story `53-story-janein-karussell` (online) · 🟡 17:45 🎬 Reel `o22-reel-finanzamt-vermisse` (pausiert) · 🟢 17:45 🖼️ Karussell `53-karussell-iab` (läuft automatisch)
 - **Braucht dich:** nichts 🎉
-- **Letzte 7 Tage:** Reichweite **587** (21.11.–27.11., -62 % zur Vorwoche) · Follower **+148** (jetzt 1421) · 30 Tage: +903 Follows / −29 entfolgt
+- **Letzte 7 Tage:** Reichweite **11251** (22.11.–28.11., +646 % zur Vorwoche) · Follower **+149** (jetzt 1421) · 30 Tage: +866 Follows / −29 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
 
 **Als Nächstes online:** 🖼️ Karussell `53-karussell-iab` am **So 29.11. 17:45 Uhr** – 🟢 freigegeben (geht automatisch online)
@@ -195,21 +195,25 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
-**1421 Follower** · 56 Beiträge im Profil (Abruf 2026-11-28) · **+148** seit 2026-11-24
-Reichweite pro Tag: 25.11. **31** · 26.11. **14** · 27.11. **11** · 28.11. **10791**
+**1421 Follower** · 56 Beiträge im Profil (Abruf 2026-11-29) · **+0** seit 2026-11-28
+Reichweite pro Tag: 26.11. **14** · 27.11. **11** · 28.11. **10877** · 29.11. **58**
+
+| Story (letzte 24 h) | Aufrufe | Erreicht | Antworten | Profilbesuche | Follows |
+|---|---|---|---|---|---|
+| So 29.11. 12:15 | 48 | 40 | 0 | 0 | 0 |
 
 | Beitrag (letzte 14 Tage) | Aufrufe | Erreicht | Likes | Komm. | Gespeichert | Geteilt |
 |---|---|---|---|---|---|---|
-| Di 24.11. 17:45 [Du trägst jede Fahrt sauber ein – und de](https://www.instagram.com/reel/DgITR74gV45/) | 138 (+125) | 131 | 3 | 1 | 1 | 0 |
-| Mo 23.11. 17:45 [Ein einziger Auftrag kann dich sofort um](https://www.instagram.com/reel/DgFuzCXgFmz/) | 271 (+141) | 208 | 5 | 1 | 1 | 0 |
-| So 22.11. 17:45 [Zinsschranke: Unter 3 Mio. € Nettozinsau](https://www.instagram.com/p/DgDJ6RvFChs/) | 169 (+98) | 88 | 2 | 1 | 0 | 0 |
-| Sa 21.11. 17:45 [Ruf beim Finanzamt an. Ernsthaft. 📞](https://www.instagram.com/reel/DgAk6a6iA7M/) | 230 (+70) | 201 | 4 | 3 | 0 | 0 |
-| Fr 20.11. 17:45 [Hör auf, Belege ans Finanzamt zu schicke](https://www.instagram.com/reel/Df-AKGminwC/) | 345 (+57) | 285 | 5 | 5 | 1 | 0 |
-| Do 19.11. 17:45 [Betriebsprüfung: Vier Dinge sollten steh](https://www.instagram.com/p/Df7bc_QlKPB/) | 125 (+56) | 74 | 2 | 1 | 1 | 0 |
-| Mi 18.11. 17:45 [Ein PDF per Mail ist keine E-Rechnung. 📄](https://www.instagram.com/p/Df42zs4ERj5/) | 127 (+54) | 69 | 3 | 1 | 0 | 0 |
-| Di 17.11. 17:45 [Dein Geschäftspartner wird geprüft – und](https://www.instagram.com/reel/Df2R1z_Eb22/) | 280 (+50) | 237 | 4 | 1 | 1 | 0 |
-| Mo 16.11. 17:13 [Das trägt fast jeder Finanzbeamte selbst](https://www.instagram.com/reel/DfzwSelNDhh/) | 766 (+120) | 548 | 14 | 25 | 9 | 2 |
-| So 15.11. 17:45 [Elterngeld ist steuerfrei – und kann dic](https://www.instagram.com/reel/DfxHtyTD07E/) | 315 (+45) | 253 | 4 | 1 | 2 | 0 |
+| Di 24.11. 17:45 [Du trägst jede Fahrt sauber ein – und de](https://www.instagram.com/reel/DgITR74gV45/) | 148 (+10) | 136 | 3 | 1 | 1 | 0 |
+| Mo 23.11. 17:45 [Ein einziger Auftrag kann dich sofort um](https://www.instagram.com/reel/DgFuzCXgFmz/) | 277 (+6) | 214 | 5 | 1 | 1 | 0 |
+| So 22.11. 17:45 [Zinsschranke: Unter 3 Mio. € Nettozinsau](https://www.instagram.com/p/DgDJ6RvFChs/) | 179 (+10) | 93 | 2 | 1 | 0 | 0 |
+| Sa 21.11. 17:45 [Ruf beim Finanzamt an. Ernsthaft. 📞](https://www.instagram.com/reel/DgAk6a6iA7M/) | 233 (+3) | 204 | 4 | 3 | 0 | 0 |
+| Fr 20.11. 17:45 [Hör auf, Belege ans Finanzamt zu schicke](https://www.instagram.com/reel/Df-AKGminwC/) | 357 (+12) | 290 | 5 | 7 | 1 | 0 |
+| Do 19.11. 17:45 [Betriebsprüfung: Vier Dinge sollten steh](https://www.instagram.com/p/Df7bc_QlKPB/) | 136 (+11) | 78 | 2 | 1 | 1 | 0 |
+| Mi 18.11. 17:45 [Ein PDF per Mail ist keine E-Rechnung. 📄](https://www.instagram.com/p/Df42zs4ERj5/) | 134 (+7) | 72 | 3 | 1 | 0 | 0 |
+| Di 17.11. 17:45 [Dein Geschäftspartner wird geprüft – und](https://www.instagram.com/reel/Df2R1z_Eb22/) | 283 (+3) | 241 | 4 | 1 | 1 | 0 |
+| Mo 16.11. 17:13 [Das trägt fast jeder Finanzbeamte selbst](https://www.instagram.com/reel/DfzwSelNDhh/) | 772 (+6) | 552 | 14 | 25 | 9 | 2 |
+| So 15.11. 17:45 [Elterngeld ist steuerfrei – und kann dic](https://www.instagram.com/reel/DfxHtyTD07E/) | 318 (+3) | 255 | 4 | 1 | 2 | 0 |
 
 Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 
@@ -232,6 +236,12 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **So 29.11.2026**
+- 17:02 📈 Statistik 2026-11-29 ([`3cc0594`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/3cc05946d4e76dc7a27627e9145cd6a56cca8499))
+  - `automatik/statistik`
+- 16:39 🤖 Autopilot: Dateien fuer 53-karussell-iab vorbereitet ([`fcd72ad`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/fcd72ad60f98aa6f98a1c5834b347810ccbcc44f))
+  - `posts/53_2026-11-04_iab`
+- 15:16 📡 Radar 2026-11-29: 8 Beiträge, 0 DM-Entwürfe ([`b5e9e85`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/b5e9e85e4890c3b69315c85b1f5afb7d2c262829))
+  - `automatik/interaktion`
 - 13:36 🤖 Autopilot: Reel nur noch mit bestandenem Ton-Check (ton_check.json + SHA-256); Handwerker-Reel archiviert ([`ab52d50`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/ab52d501e46d8f9d208ffb634633d897f9283b87))
   - Plan: `o21-reel-handwerker-silvester` status: veroeffentlicht → archiviert
 - 12:15 🤖 Autopilot: 53-story-janein-karussell veroeffentlicht ([`d7a2a7b`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/d7a2a7b74e1ca3f0f371230ac94dbb3a741e7c35))
