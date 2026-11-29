@@ -178,6 +178,18 @@ def pruefen(e):
             return "Reel ist noch stumm (musik_fehlt) – erst Musik einbauen oder Feld entfernen"
         if e.get("stimme") is not True:  # Loris 24.10.: nie wieder ein Reel ohne seine Stimme
             return "Reel ohne Loris' Stimme (stimme muss true sein) – erst mit Aufnahme neu bauen"
+        # Loris 29.11. (Seufzer im Handwerker-Reel): nie ohne bestandenen Ton-Check für GENAU diese Videodatei
+        tc = WURZEL / e["ordner"] / "ton_check.json"
+        if not tc.exists():
+            return "Ton-Check fehlt (ton_check.json) – erst vorlagen/system/schnitt/ton_check.py + Freigabe"
+        try:
+            t = json.loads(tc.read_text())
+        except ValueError:
+            return "ton_check.json unlesbar"
+        import hashlib
+        h = hashlib.sha256((WURZEL / e["ordner"] / e["video"]).read_bytes()).hexdigest()
+        if t.get("ok") is not True or t.get("sha256") != h:
+            return "Ton-Check nicht bestanden oder Video seit dem Check geändert – neu prüfen"
     for n in e.get("bilder", []):
         if not (WURZEL / e["ordner"] / n).exists():
             return f"Bild fehlt: {n}"
