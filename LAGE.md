@@ -4,7 +4,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** ✅ 16:40 📱 Story `o21-story-handwerker-silvester` (online) · ✅ 17:45 🎬 Reel `o21-reel-handwerker-silvester` (online)
+- **Heute online:** 🟡 12:15 📱 Story `o22-story-finanzamt-vermisse` (pausiert) · 🟢 12:15 📱 Story `53-story-janein-karussell` (läuft automatisch) · 🟡 17:45 🎬 Reel `o22-reel-finanzamt-vermisse` (pausiert) · 🟢 17:45 🖼️ Karussell `53-karussell-iab` (läuft automatisch)
 - **Braucht dich:** nichts 🎉
 - **Letzte 7 Tage:** Reichweite **587** (21.11.–27.11., -62 % zur Vorwoche) · Follower **+148** (jetzt 1421) · 30 Tage: +903 Follows / −29 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
@@ -283,6 +283,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 - 12:42 ✍️ Reel 49 Kleinunternehmer: animierter Triple Hook am Anfang (Ton unverändert) ([`a016018`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/a0160184883a4488978a88b8dee82f791416cf31))
   - `posts/49_2026-11-02_reel_kleinunternehmer`
 
+<details><summary>Älter als 7 Tage</summary>
+
 **So 22.11.2026**
 - 18:30 ✍️ Wochenbericht KW 2026-47 ([`7ef9a86`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/7ef9a8683a37720c24e3d13177d0e379609275ab))
   - `automatik/statistik`
@@ -298,8 +300,6 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
   - `automatik/statistik`
 - 14:22 📡 Radar 2026-11-22: 8 Beiträge, 0 DM-Entwürfe ([`726855e`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/726855e28c429e65e5b0855c29dc3e50ba1f584f))
   - `automatik/interaktion`
-
-<details><summary>Älter als 7 Tage</summary>
 
 **Sa 21.11.2026**
 - 17:45 🤖 Autopilot: i11-reel-insider-anrufen veroeffentlicht ([`9b7b2e6`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/9b7b2e6533f0fffd29482f7c0bab28a110d0b8c9))
