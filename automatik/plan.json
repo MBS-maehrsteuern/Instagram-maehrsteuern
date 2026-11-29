@@ -3813,8 +3813,11 @@
       "bilder": [
         "story_janein_karussell.png"
       ],
-      "status": "freigegeben",
-      "hinweis": "18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json)."
+      "status": "veroeffentlicht",
+      "hinweis": "18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json).",
+      "media_id": "17997734208117987",
+      "link": "https://www.instagram.com/stories/maehrsteuern/4041047402702363058",
+      "veroeffentlicht_am": "2026-11-29 12:15"
     },
     {
       "id": "50-story-janein",
