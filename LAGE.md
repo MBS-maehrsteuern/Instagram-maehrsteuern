@@ -1,10 +1,10 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 29.11. 17:45 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 29.11. 20:14 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** 🟡 12:15 📱 Story `o22-story-finanzamt-vermisse` (pausiert) · ✅ 12:15 📱 Story `53-story-janein-karussell` (online) · 🟡 17:45 🎬 Reel `o22-reel-finanzamt-vermisse` (pausiert) · ✅ 17:45 🖼️ Karussell `53-karussell-iab` (online)
+- **Heute online:** 🟡 12:15 📱 Story `o23-story-abfindung` (pausiert) · 🟢 12:15 📱 Story `50-story-janein` (läuft automatisch) · 🟡 17:45 🎬 Reel `o23-reel-abfindung` (pausiert) · 🟢 17:45 🎬 Reel `50-reel-gebaeude-afa` (läuft automatisch)
 - **Braucht dich:** nichts 🎉
 - **Letzte 7 Tage:** Reichweite **11251** (22.11.–28.11., +646 % zur Vorwoche) · Follower **+149** (jetzt 1421) · 30 Tage: +866 Follows / −29 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
@@ -96,7 +96,6 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 | Wann | Was | Status | Hinweis |
 |---|---|---|---|
-| So 29.11. 17:45 | 🎬 Reel `o22-reel-finanzamt-vermisse` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID M8, Zielgruppen-Match 63 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: So 29.11. – Match 63 % + Tages-Passung +6 = 69. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | Mo 30.11. 12:15 | 📱 Story `o23-story-abfindung` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o23-reel-abfindung (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
 | Mo 30.11. 12:15 | 📱 Story `50-story-janein` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 | Mo 30.11. 17:45 | 🎬 Reel `o23-reel-abfindung` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID G07, Zielgruppen-Match 63 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Mo 30.11. – Match 63 % + Tages-Passung +6 = 69. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
@@ -233,6 +232,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **So 29.11.2026**
+- 20:14 ✍️ Wochenbericht KW 2026-48 ([`61e030d`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/61e030d6294812c2ff3a69dfd1d81e473adfc962))
+  - `automatik/statistik`
 - 17:45 🤖 Autopilot: 53-karussell-iab veroeffentlicht ([`ee2b6e0`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/ee2b6e0084fa48b948c155fbc8cf73d16438197f))
   - Plan: `53-karussell-iab` status: freigegeben → veroeffentlicht; `53-karussell-iab` online: https://www.instagram.com/p/DgVLXTykcFm/
 - 17:02 📈 Statistik 2026-11-29 ([`3cc0594`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/3cc05946d4e76dc7a27627e9145cd6a56cca8499))
@@ -282,6 +283,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 - 11:30 🤖 Autopilot: Dateien fuer 48-story-janein vorbereitet ([`364019c`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/364019c29ecce62e9c221e49a3cead9e75d6461b))
   - `posts/48_2026-11-02_reel_firmenwagen`
 
+<details><summary>Älter als 7 Tage</summary>
+
 **Mo 23.11.2026**
 - 19:52 📈 Statistik 2026-11-23 ([`ef28cb2`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/ef28cb28a5aa9becf2039801ce6b839d1fe5b8dd))
   - `automatik/statistik`
@@ -299,8 +302,6 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
   - `posts/49_2026-11-02_reel_kleinunternehmer`
 - 12:42 ✍️ Reel 49 Kleinunternehmer: animierter Triple Hook am Anfang (Ton unverändert) ([`a016018`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/a0160184883a4488978a88b8dee82f791416cf31))
   - `posts/49_2026-11-02_reel_kleinunternehmer`
-
-<details><summary>Älter als 7 Tage</summary>
 
 **So 22.11.2026**
 - 18:30 ✍️ Wochenbericht KW 2026-47 ([`7ef9a86`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/7ef9a8683a37720c24e3d13177d0e379609275ab))
