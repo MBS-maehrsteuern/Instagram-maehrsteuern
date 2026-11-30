@@ -208,7 +208,6 @@ Reichweite pro Tag: 26.11. **14** · 27.11. **11** · 28.11. **10877** · 29.11.
 | Do 19.11. 17:45 [Betriebsprüfung: Vier Dinge sollten steh](https://www.instagram.com/p/Df7bc_QlKPB/) | 136 (+11) | 78 | 2 | 1 | 1 | 0 |
 | Mi 18.11. 17:45 [Ein PDF per Mail ist keine E-Rechnung. 📄](https://www.instagram.com/p/Df42zs4ERj5/) | 134 (+7) | 72 | 3 | 1 | 0 | 0 |
 | Di 17.11. 17:45 [Dein Geschäftspartner wird geprüft – und](https://www.instagram.com/reel/Df2R1z_Eb22/) | 283 (+3) | 241 | 4 | 1 | 1 | 0 |
-| Mo 16.11. 17:13 [Das trägt fast jeder Finanzbeamte selbst](https://www.instagram.com/reel/DfzwSelNDhh/) | 772 (+6) | 552 | 14 | 25 | 9 | 2 |
 
 Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 
