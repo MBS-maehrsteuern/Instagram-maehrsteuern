@@ -4052,11 +4052,15 @@
         "folie_06.png"
       ],
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "stimme": false,
       "hook": "frage",
       "trichter": "unten",
-      "hinweis": "01.12.: Loris „Bau aus dem heutigen Story-Thema ein Karussell und lade es sofort hoch. Volle Freigabe“ – Thema Story 38 Prüfpfad. Job vorlagen/system/premium/karussells/p38k_pruefpfad.json. Geprüft: § 145 Abs. 1 AO (sachverständiger Dritter, angemessene Zeit), § 146 Abs. 4 AO (Änderungen erkennbar), GoBD Rz. 30 ff. (Nachvollziehbarkeit, progressive/retrograde Prüfung)."
+      "hinweis": "01.12.: Loris „Bau aus dem heutigen Story-Thema ein Karussell und lade es sofort hoch. Volle Freigabe“ – Thema Story 38 Prüfpfad. Job vorlagen/system/premium/karussells/p38k_pruefpfad.json. Geprüft: § 145 Abs. 1 AO (sachverständiger Dritter, angemessene Zeit), § 146 Abs. 4 AO (Änderungen erkennbar), GoBD Rz. 30 ff. (Nachvollziehbarkeit, progressive/retrograde Prüfung).",
+      "media_id": "17900396478417520",
+      "link": "https://www.instagram.com/p/DgamQMhINYz/",
+      "veroeffentlicht_am": "2026-12-01 19:14",
+      "erster_kommentar_id": "17957447643302895"
     }
   ]
 }
