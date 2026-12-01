@@ -91,7 +91,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 ## 👉 Braucht dich
 
 - 🔴 **Verpasst** `50-reel-gebaeude-afa` (Mo 30.11. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
-- 🔴 **Überfällig** `38-reel-pruefpfad` (Di 01.12. 17:45): freigegeben, seit 90 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
+- 🔴 **Überfällig** `38-reel-pruefpfad` (Di 01.12. 17:45): freigegeben, seit 94 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
 
 ## ⏭️ Nächste 7 Tage
 
