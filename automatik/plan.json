@@ -4037,6 +4037,26 @@
       ],
       "status": "freigegeben",
       "hinweis": "18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json)."
+    },
+    {
+      "id": "38k-karussell-pruefpfad",
+      "zeit": "2026-12-01 19:15",
+      "typ": "karussell",
+      "ordner": "posts/38k_2026-12-01_pruefpfad_karussell",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "unten",
+      "hinweis": "01.12.: Loris „Bau aus dem heutigen Story-Thema ein Karussell und lade es sofort hoch. Volle Freigabe“ – Thema Story 38 Prüfpfad. Job vorlagen/system/premium/karussells/p38k_pruefpfad.json. Geprüft: § 145 Abs. 1 AO (sachverständiger Dritter, angemessene Zeit), § 146 Abs. 4 AO (Änderungen erkennbar), GoBD Rz. 30 ff. (Nachvollziehbarkeit, progressive/retrograde Prüfung)."
     }
   ]
 }

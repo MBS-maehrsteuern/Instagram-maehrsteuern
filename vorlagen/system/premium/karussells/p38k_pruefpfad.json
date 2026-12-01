@@ -1,0 +1,22 @@
+{ "titel": "Karussell 38k · Prüfpfad (aus Story 01.12., Loris volle Freigabe)",
+  "ausgabe": "../../../../posts/38k_2026-12-01_pruefpfad_karussell",
+  "folien": [
+  { "datei": "folie_01.png", "kicker": "Betriebsprüfung · Prüfpfad", "h1": "„Woher kommt", "h2": "*diese Zahl?*“",
+    "panel": { "typ": "vergleich", "kopf": "Die Frage kommt in jeder Prüfung", "links": { "titel": "Mit Prüfpfad", "wert": "1 Klick", "text": "Zahl anklicken, *Quelle* sehen.", "art": "gut" }, "rechts": { "titel": "Ohne", "wert": "Stunden", "text": "Suchen, rechnen, *hoffen*.", "art": "schlecht" } },
+    "wisch": "Wisch für die Regeln" },
+  { "datei": "folie_02.png", "kicker": "01 · Die Regel", "h1": "Ein Dritter muss", "h2": "es nachvollziehen.",
+    "sub": "Nicht du – ein *fremder Fachmann*, z. B. der Prüfer.",
+    "panel": { "typ": "liste", "kopf": "Die Buchführung muss", "punkte": [["einem sachverständigen Dritten"], ["in angemessener Zeit"], ["einen Überblick über Geschäftsvorfälle und Lage geben"]] },
+    "norm": "§ 145 Abs. 1 AO" },
+  { "datei": "folie_03.png", "kicker": "02 · In beide Richtungen", "h1": "Vom Beleg zur Erklärung.", "h2": "Und zurück.",
+    "panel": { "typ": "tabelle", "kopf": "Prüfpfad", "spalten": ["Richtung", "Weg"], "zeilen": [["vorwärts", "Beleg → Buchung → Konto → Bilanz → Erklärung"], ["rückwärts", "Erklärung → Bilanz → Konto → Buchung → *Beleg*"]] },
+    "norm": "GoBD Rz. 30 ff." },
+  { "datei": "folie_04.png", "kicker": "03 · Die typische Lücke", "h1": "Excel", "h2": "*ohne Spur.*",
+    "panel": { "typ": "liste", "kopf": "Hier reißt der Pfad", "punkte": [["Werte eingetippt statt verknüpft"], ["Kopie von der Kopie – welche Version gilt?"], ["Änderung überschrieben, alter Stand weg"], ["Keine Quelle an der Zahl"]] },
+    "norm": "§ 146 Abs. 4 AO: Änderungen müssen erkennbar bleiben" },
+  { "datei": "folie_05.png", "kicker": "04 · So hält der Pfad", "h1": "Vier Regeln", "h2": "für jede Zahl.",
+    "panel": { "typ": "liste", "kopf": "Prüfpfad-Check", "punkte": [["Jede Zahl mit Quelle", "Datei · Zeile · Beleg"], ["Formeln statt fester Werte"], ["Versionen mit Datum, nichts überschreiben"], ["Probe: zufällige Zahl in 2 Minuten zurückverfolgen", "Test"]] } },
+  { "datei": "folie_06.png", "typ": "cta", "kicker": "Dein nächster Schritt", "h1": "Kommentiere", "wort": "TOOL",
+    "sub": "Mein Tool zeigt zu *jeder Zahl die Quelle* – ein Klick genügt. Demo per DM.",
+    "extra": "📌 *Speichern* für die nächste Prüfung · 📤 *Schick's* an dein Team." }
+  ] }
