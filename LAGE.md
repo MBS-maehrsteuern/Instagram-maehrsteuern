@@ -1,12 +1,12 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Mi 02.12. 12:15 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Do 03.12. 09:22 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
 - **Heute online:** 🟡 12:15 📱 Story `o26-story-arbeitsmittel-vorziehen` (pausiert) · 🟢 12:15 📱 Story `56-story-janein` (läuft automatisch) · 🟡 17:45 🎬 Reel `o26-reel-arbeitsmittel-vorziehen` (pausiert) · 🟢 17:45 🖼️ Karussell `56-karussell-verjaehrung` (läuft automatisch)
 - **Braucht dich:** 3 offen, davon **3 rot** 🔴
-- **Letzte 7 Tage:** Reichweite **11261** (25.11.–01.12., +1071 % zur Vorwoche) · Follower **+146** (jetzt 1419) · 30 Tage: +733 Follows / −32 entfolgt
+- **Letzte 7 Tage:** Reichweite **11376** (26.11.–02.12., +1168 % zur Vorwoche) · Follower **+145** (jetzt 1418) · 30 Tage: +637 Follows / −33 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
 
 **Als Nächstes online:** 📱 Story `56-story-janein` am **Do 03.12. 12:15 Uhr** – 🟢 freigegeben (geht automatisch online)
@@ -182,22 +182,22 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
-**1419 Follower** · 58 Beiträge im Profil (Abruf 2026-12-02) · **+0** seit 2026-11-30
-Reichweite pro Tag: 28.11. **10877** · 29.11. **117** · 30.11. **99** · 01.12. **112**
+**1418 Follower** · 58 Beiträge im Profil (Abruf 2026-12-03) · **-1** seit 2026-12-02 ⚠️
+Reichweite pro Tag: 30.11. **99** · 01.12. **121** · 02.12. **137** · 03.12. **0**
 
 | Story (letzte 24 h) | Aufrufe | Erreicht | Antworten | Profilbesuche | Follows |
 |---|---|---|---|---|---|
-| Di 01.12. 13:23 | 129 | 100 | 0 | 1 | 0 |
+| Mi 02.12. 12:15 | 140 | 120 | 0 | 1 | 0 |
 
 | Beitrag (letzte 14 Tage) | Aufrufe | Erreicht | Likes | Komm. | Gespeichert | Geteilt |
 |---|---|---|---|---|---|---|
-| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 37 | 12 | 0 | 1 | 0 | 0 |
-| So 29.11. 17:45 [Investitionsabzugsbetrag: Du kannst 50 %](https://www.instagram.com/p/DgVLXTykcFm/) | 182 (+27) | 104 | 1 | 1 | 1 | 0 |
-| Di 24.11. 17:45 [Du trägst jede Fahrt sauber ein – und de](https://www.instagram.com/reel/DgITR74gV45/) | 155 (+1) | 144 | 3 | 1 | 1 | 0 |
-| Mo 23.11. 17:45 [Ein einziger Auftrag kann dich sofort um](https://www.instagram.com/reel/DgFuzCXgFmz/) | 283 (+2) | 218 | 5 | 1 | 1 | 0 |
-| So 22.11. 17:45 [Zinsschranke: Unter 3 Mio. € Nettozinsau](https://www.instagram.com/p/DgDJ6RvFChs/) | 183 (+0) | 97 | 2 | 1 | 0 | 0 |
-| Sa 21.11. 17:45 [Ruf beim Finanzamt an. Ernsthaft. 📞](https://www.instagram.com/reel/DgAk6a6iA7M/) | 235 (+1) | 206 | 4 | 3 | 0 | 0 |
-| Fr 20.11. 17:45 [Hör auf, Belege ans Finanzamt zu schicke](https://www.instagram.com/reel/Df-AKGminwC/) | 360 (+1) | 294 | 5 | 7 | 1 | 0 |
+| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 69 (+32) | 24 | 0 | 1 | 0 | 0 |
+| So 29.11. 17:45 [Investitionsabzugsbetrag: Du kannst 50 %](https://www.instagram.com/p/DgVLXTykcFm/) | 189 (+7) | 105 | 2 | 1 | 1 | 0 |
+| Di 24.11. 17:45 [Du trägst jede Fahrt sauber ein – und de](https://www.instagram.com/reel/DgITR74gV45/) | 159 (+4) | 149 | 3 | 1 | 1 | 0 |
+| Mo 23.11. 17:45 [Ein einziger Auftrag kann dich sofort um](https://www.instagram.com/reel/DgFuzCXgFmz/) | 285 (+2) | 220 | 5 | 1 | 1 | 0 |
+| So 22.11. 17:45 [Zinsschranke: Unter 3 Mio. € Nettozinsau](https://www.instagram.com/p/DgDJ6RvFChs/) | 185 (+2) | 98 | 2 | 1 | 0 | 0 |
+| Sa 21.11. 17:45 [Ruf beim Finanzamt an. Ernsthaft. 📞](https://www.instagram.com/reel/DgAk6a6iA7M/) | 236 (+1) | 207 | 4 | 3 | 0 | 0 |
+| Fr 20.11. 17:45 [Hör auf, Belege ans Finanzamt zu schicke](https://www.instagram.com/reel/Df-AKGminwC/) | 362 (+2) | 294 | 5 | 7 | 1 | 0 |
 | Do 19.11. 17:45 [Betriebsprüfung: Vier Dinge sollten steh](https://www.instagram.com/p/Df7bc_QlKPB/) | 137 (+0) | 79 | 2 | 1 | 1 | 0 |
 
 Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
@@ -210,7 +210,7 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 | Posten | alle 15 Min. (postet freigegebene Einträge) | ✅ ok |
 | Freigabe | bei neuen Entwürfen / Antwort im Issue | ✅ ok |
 | Statistik | täglich ca. 08:45 | ✅ ok |
-| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/46764514535) Di 01.12. 23:56 |
+| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47025284708) Do 03.12. 04:10 |
 | Radar + LinkedIn | täglich ca. 07:00 (Issue mit Arbeitsliste) | ✅ ok |
 | Kommentare | nach jedem Posten-Takt (Vorschläge ins Issue) | ✅ ok |
 | Wochenbericht | sonntags ca. 18:00 (ein Issue) | ✅ ok |
@@ -219,6 +219,12 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 ## 📜 Protokoll – jede Änderung
 
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
+
+**Do 03.12.2026**
+- 09:22 📈 Statistik 2026-12-03 ([`c390350`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/c390350737b0546d6e323d28bb4b4eeecaf541b4))
+  - `automatik/statistik`
+- 06:02 📡 Radar 2026-12-03: 8 Beiträge, 0 DM-Entwürfe ([`587cfe6`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/587cfe69ea0272519c59d523d454d27ab61424c9))
+  - `automatik/interaktion`
 
 **Mi 02.12.2026**
 - 12:15 🤖 Autopilot: 53-story-janein-reel veroeffentlicht ([`be3f108`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/be3f108b29674a3ae1037a1a6d54de26b0a4cf54))
