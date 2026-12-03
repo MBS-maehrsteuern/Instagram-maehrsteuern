@@ -3430,11 +3430,15 @@
         "folie_06.png"
       ],
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "stimme": false,
       "hook": "fall",
       "hinweis": "14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-01 → 2026-11-29 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-11-22 → 2027-01-01 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 29.10.: verschoben 2026-11-18 → 2026-11-22 (K01 KI-Befehle am 04.11., Loris go). · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-18. · 25.10.: Termin 2026-11-02 17:45 reserviert, Premium-Look fertig, freigegeben (go Loris). · 14.10. Nachtlauf (d2): aus Bibliothek (R6 gegengelesen, keine offenen Punkte), karussell/verjaehrung Folien 1–5 unverändert; Folie 6 neu: „Speichern für die nächste Prüfungsanordnung“ + „Wer in deinem Team braucht das?“ + TOOL (jobs/p56_verjaehrung.json). Alt-Texte in alt_texte.json. Geprüft: § 169 Abs. 2 Satz 1 Nr. 2 und Satz 2, § 170 Abs. 2 Satz 1 Nr. 1, § 171 AO; Demo Erklärung für 2022, Abgabe 2024 → Ende 31.12.2028.",
-      "trichter": "unten"
+      "trichter": "unten",
+      "media_id": "18658119382062476",
+      "link": "https://www.instagram.com/p/DgfemF7FTTr/",
+      "veroeffentlicht_am": "2026-12-03 17:45",
+      "erster_kommentar_id": "18149593093581372"
     },
     {
       "id": "34-reel-einspruch",
