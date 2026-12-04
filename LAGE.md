@@ -1,15 +1,15 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Fr 04.12. 06:57 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Fr 04.12. 09:27 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** 🟡 12:15 📱 Story `o27-story-mythos-minijob` (pausiert) · 🟢 12:15 📱 Story `34-story-janein` (läuft automatisch) · 🟡 17:45 🎬 Reel `o27-reel-mythos-minijob` (pausiert) · 🟢 17:45 🎬 Reel `34-reel-einspruch` (läuft automatisch) · 🟢 17:50 📱 Story `34-story-tipp` (läuft automatisch)
-- **Braucht dich:** 3 offen, davon **3 rot** 🔴
-- **Letzte 7 Tage:** Reichweite **11376** (26.11.–02.12., +1168 % zur Vorwoche) · Follower **+145** (jetzt 1418) · 30 Tage: +637 Follows / −33 entfolgt
+- **Heute online:** 🟡 12:15 📱 Story `o27-story-mythos-minijob` (pausiert) · 🔴 12:15 📱 Story `34-story-janein` (überfällig) · 🟡 17:45 🎬 Reel `o27-reel-mythos-minijob` (pausiert) · 🟢 17:45 🎬 Reel `34-reel-einspruch` (läuft automatisch) · 🟢 17:50 📱 Story `34-story-tipp` (läuft automatisch)
+- **Braucht dich:** 4 offen, davon **4 rot** 🔴
+- **Letzte 7 Tage:** Reichweite **11510** (27.11.–03.12., +1295 % zur Vorwoche) · Follower **+144** (jetzt 1417) · 30 Tage: +639 Follows / −34 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
 
-**Als Nächstes online:** 📱 Story `34-story-janein` am **Fr 04.12. 12:15 Uhr** – 🟢 freigegeben (geht automatisch online)
+**Als Nächstes online:** 📱 Story `34-story-janein` am **Fr 04.12. 12:15 Uhr** – 🟢 freigegeben (geht automatisch online) – 🔴 **überfällig**
 
 ## 📝 Gerade in Arbeit
 
@@ -93,6 +93,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 - 🔴 **Verpasst** `50-reel-gebaeude-afa` (Mo 30.11. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
 - 🔴 **Verpasst** `38-reel-pruefpfad` (Di 01.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
 - 🔴 **Verpasst** `53-reel-iab` (Mi 02.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
+- 🔴 **Überfällig** `34-story-janein` (Fr 04.12. 12:15): freigegeben, seit 249 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
 
 ## ⏭️ Nächste 7 Tage
 
@@ -127,13 +128,13 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 | Do 10.12. 12:15 | 📱 Story `51-story-janein` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 | Do 10.12. 17:45 | 🎬 Reel `o33-reel-fristverlaengerung` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID I19, Zielgruppen-Match 58 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Do 10.12. – Match 58 % + Tages-Passung +0 = 58. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | Do 10.12. 17:45 | 🖼️ Karussell `51-karussell-kapitalertraege` | 🟢 freigegeben (geht automatisch online) | 14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-08 → 2026-12-06 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-11-29 → 2027-01-08 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 29.10.: verschoben 2026-11-25 → 2026-11-29 (K01 KI-Befehle am 04.11., Loris go). · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-25. · 25.10.: Termin 2026-11-03 11:45 reserviert, Premium-Look fertig, freigegeben (go Loris). · 14.10. Nachtlauf: aus Bibliothek (R6 gegengelesen), karussell/kapitalertraege Folien 1–6 unverändert; Folie 7 neu: „Speichern für die Steuererklärung“ + „Wer in deinem Team braucht das?“ + TOOL (jobs/p51_kapitalertraege.json). Nachgerechnet: (3.000 − 1.000) × 26,375 % = 527,50 €. Alt-Texte in alt_texte.json. KW 45 ungerade → Karussell abends. |
+| Fr 11.12. 12:15 | 📱 Story `o34-story-kleine-betraege` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o34-reel-kleine-betraege (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
+| Fr 11.12. 12:15 | 📱 Story `57-story-janein` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 
 ## 🗓️ Danach
 
 | Wann | Was | Status | Hinweis |
 |---|---|---|---|
-| Fr 11.12. 12:15 | 📱 Story `o34-story-kleine-betraege` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o34-reel-kleine-betraege (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
-| Fr 11.12. 12:15 | 📱 Story `57-story-janein` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 | Fr 11.12. 17:45 | 🎬 Reel `o34-reel-kleine-betraege` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID G06, Zielgruppen-Match 58 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Fr 11.12. – Match 58 % + Tages-Passung +0 = 58. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | Fr 11.12. 17:45 | 🎬 Reel `57-reel-verlust-8c` | 🟢 freigegeben (geht automatisch online) | 14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-09 → 2026-12-07 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-11-30 → 2027-01-09 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-11-26 → 2026-11-30 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (115_marimba_corporate, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-13. · 25.10. nachm.: 1 Reel + 1 Karussell pro Tag bis 08.11. (Loris), jetzt 2026-11-06 17:45. · 25.10. ~12:30: Reihenfolge nach Wochentag/Stimmung neu (Loris), jetzt 2026-11-01 17:45. · 25.10.: volle Freigabe Loris (Premium-Look mit Stimme), Raster 2026-11-01 17:45. · 24.10.: mit Loris' Stimme (Aufnahme 21.10.) neu gebaut nach Wissen 24.10. (Hook ab Frame 1, Bau schnitt/p57_reel_stimme_bauen.py, Vorschau vorschau_stimme.png), alte Fassung reel_ohne_stimme.mp4. Wartet auf go. · 14.10. Nachtlauf (d3): aus Bibliothek (R4 gegengelesen), Reel ohne Stimme 13,6 s, −17,8 LUFS, Atmo Uhr + Fehlerton im Hook, Musik 10 Spannung. Titelbild neu als Zahl-Hook „51 % verkauft? Verluste weg.“, Karten aus karussell/par8c Folie 2 (Regel) und 3 (Rettungsanker), ampel_8c_* (Demo-Quoten) bewusst nicht genutzt. Bildunterschrift: § 8c Abs. 1 Satz 1/4/5–8, Abs. 1a, § 8d KStG, § 10a Satz 10 GewStG, Zinsvortrag § 8a Abs. 1 Satz 3 KStG. Sa 11:45 bleibt frei (Stimm-Slot). jobs/p57_reel_verlust_8c.json, Karten schnitt/p57_58_karten_bauen.py, Schnitt schnitt/p57_reel_verlust_8c.json. · 26.10. abends: Trichter-Mix (Wissen 21, Ziel Follower) → 2026-11-26. |
 | Sa 12.12. 12:15 | 📱 Story `o35-story-finanzamt-verrechnet` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o35-reel-finanzamt-verrechnet (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
@@ -178,22 +179,24 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
-**1418 Follower** · 58 Beiträge im Profil (Abruf 2026-12-03) · **-1** seit 2026-12-02 ⚠️
-Reichweite pro Tag: 30.11. **99** · 01.12. **121** · 02.12. **137** · 03.12. **0**
+**1417 Follower** · 59 Beiträge im Profil (Abruf 2026-12-04) · **-1** seit 2026-12-03 ⚠️
+Reichweite pro Tag: 01.12. **121** · 02.12. **137** · 03.12. **148** · 04.12. **0**
 
 | Story (letzte 24 h) | Aufrufe | Erreicht | Antworten | Profilbesuche | Follows |
 |---|---|---|---|---|---|
-| Mi 02.12. 12:15 | 140 | 120 | 0 | 1 | 0 |
+| Do 03.12. 14:19 | 148 | 128 | 0 | 0 | 0 |
+| Do 03.12. 18:56 | 100 | 87 | 0 | 0 | 0 |
 
 | Beitrag (letzte 14 Tage) | Aufrufe | Erreicht | Likes | Komm. | Gespeichert | Geteilt |
 |---|---|---|---|---|---|---|
-| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 69 (+32) | 24 | 0 | 1 | 0 | 0 |
-| So 29.11. 17:45 [Investitionsabzugsbetrag: Du kannst 50 %](https://www.instagram.com/p/DgVLXTykcFm/) | 189 (+7) | 105 | 2 | 1 | 1 | 0 |
-| Di 24.11. 17:45 [Du trägst jede Fahrt sauber ein – und de](https://www.instagram.com/reel/DgITR74gV45/) | 159 (+4) | 149 | 3 | 1 | 1 | 0 |
-| Mo 23.11. 17:45 [Ein einziger Auftrag kann dich sofort um](https://www.instagram.com/reel/DgFuzCXgFmz/) | 285 (+2) | 220 | 5 | 1 | 1 | 0 |
-| So 22.11. 17:45 [Zinsschranke: Unter 3 Mio. € Nettozinsau](https://www.instagram.com/p/DgDJ6RvFChs/) | 185 (+2) | 98 | 2 | 1 | 0 | 0 |
-| Sa 21.11. 17:45 [Ruf beim Finanzamt an. Ernsthaft. 📞](https://www.instagram.com/reel/DgAk6a6iA7M/) | 236 (+1) | 207 | 4 | 3 | 0 | 0 |
-| Fr 20.11. 17:45 [Hör auf, Belege ans Finanzamt zu schicke](https://www.instagram.com/reel/Df-AKGminwC/) | 362 (+2) | 294 | 5 | 7 | 1 | 0 |
+| Do 03.12. 17:45 [Festsetzungsverjährung: Nach vier Jahren](https://www.instagram.com/p/DgfemF7FTTr/) | 167 | 101 | 1 | 1 | 0 | 0 |
+| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 76 (+7) | 28 | 0 | 1 | 0 | 0 |
+| So 29.11. 17:45 [Investitionsabzugsbetrag: Du kannst 50 %](https://www.instagram.com/p/DgVLXTykcFm/) | 199 (+10) | 111 | 3 | 1 | 1 | 0 |
+| Di 24.11. 17:45 [Du trägst jede Fahrt sauber ein – und de](https://www.instagram.com/reel/DgITR74gV45/) | 165 (+6) | 154 | 3 | 1 | 1 | 0 |
+| Mo 23.11. 17:45 [Ein einziger Auftrag kann dich sofort um](https://www.instagram.com/reel/DgFuzCXgFmz/) | 287 (+2) | 222 | 5 | 1 | 1 | 0 |
+| So 22.11. 17:45 [Zinsschranke: Unter 3 Mio. € Nettozinsau](https://www.instagram.com/p/DgDJ6RvFChs/) | 187 (+2) | 100 | 2 | 1 | 0 | 0 |
+| Sa 21.11. 17:45 [Ruf beim Finanzamt an. Ernsthaft. 📞](https://www.instagram.com/reel/DgAk6a6iA7M/) | 239 (+3) | 210 | 4 | 3 | 0 | 0 |
+| Fr 20.11. 17:45 [Hör auf, Belege ans Finanzamt zu schicke](https://www.instagram.com/reel/Df-AKGminwC/) | 365 (+3) | 298 | 5 | 7 | 1 | 0 |
 
 Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 
@@ -216,6 +219,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **Fr 04.12.2026**
+- 09:27 📈 Statistik 2026-12-04 ([`46ad58b`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/46ad58beb1a356c72c580c9b0adc9ce2652aa902))
+  - `automatik/statistik`
 - 06:57 📡 Radar 2026-12-04: 0 Beiträge, 0 DM-Entwürfe ([`6c53eca`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/6c53ecab3f7567f105b233aab4757289f6333c3a))
   - `automatik/interaktion`
 
