@@ -1,6 +1,6 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Do 03.12. 17:45 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Fr 04.12. 06:57 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
@@ -205,7 +205,7 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 | Posten | alle 15 Min. (postet freigegebene Einträge) | ✅ ok |
 | Freigabe | bei neuen Entwürfen / Antwort im Issue | ✅ ok |
 | Statistik | täglich ca. 08:45 | ✅ ok |
-| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47025284708) Do 03.12. 04:10 |
+| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47269371866) Fr 04.12. 05:51 |
 | Radar + LinkedIn | täglich ca. 07:00 (Issue mit Arbeitsliste) | ✅ ok |
 | Kommentare | nach jedem Posten-Takt (Vorschläge ins Issue) | ✅ ok |
 | Wochenbericht | sonntags ca. 18:00 (ein Issue) | ✅ ok |
@@ -214,6 +214,10 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 ## 📜 Protokoll – jede Änderung
 
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
+
+**Fr 04.12.2026**
+- 06:57 📡 Radar 2026-12-04: 0 Beiträge, 0 DM-Entwürfe ([`6c53eca`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/6c53ecab3f7567f105b233aab4757289f6333c3a))
+  - `automatik/interaktion`
 
 **Do 03.12.2026**
 - 17:45 🤖 Autopilot: 56-karussell-verjaehrung veroeffentlicht ([`36677c9`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/36677c95d2c56e169bb8b58a5f939fd0cad70d5a))
