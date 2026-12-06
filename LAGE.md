@@ -4,7 +4,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** 🟡 12:15 📱 Story `o28-story-trainer-verein` (pausiert) · ✅ 12:15 📱 Story `54-story-janein` (online) · 🟡 17:45 🎬 Reel `o28-reel-trainer-verein` (pausiert) · 🔴 17:45 🎬 Reel `54-reel-reverse-charge` (überfällig)
+- **Heute online:** 🟡 12:15 📱 Story `o29-story-spenden-300` (pausiert) · 🟢 12:15 📱 Story `44-story-janein` (läuft automatisch) · 🟡 17:45 🎬 Reel `o29-reel-spenden-300` (pausiert) · 🟢 17:45 🖼️ Karussell `44-karussell-glossar` (läuft automatisch)
 - **Braucht dich:** 6 offen, davon **6 rot** 🔴
 - **Letzte 7 Tage:** Reichweite **11626** (28.11.–04.12., +1881 % zur Vorwoche) · Follower **-5** (jetzt 1416) ⚠️ · 30 Tage: +641 Follows / −33 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
@@ -276,6 +276,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 - 11:31 🤖 Autopilot: Dateien fuer 50-story-janein vorbereitet ([`9fbc60c`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/9fbc60c82b7029a01102bc73ca1e2bf8cc330332))
   - `posts/50_2026-11-03_reel_gebaeude_afa`
 
+<details><summary>Älter als 7 Tage</summary>
+
 **So 29.11.2026**
 - 20:14 ✍️ Wochenbericht KW 2026-48 ([`61e030d`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/61e030d6294812c2ff3a69dfd1d81e473adfc962))
   - `automatik/statistik`
@@ -293,8 +295,6 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
   - Plan: `53-story-janein-karussell` status: freigegeben → veroeffentlicht; `53-story-janein-karussell` online: https://www.instagram.com/stories/maehrsteuern/4041047402702363058
 - 12:04 🤖 Autopilot: Dateien fuer 53-story-janein-karussell vorbereitet ([`45b1593`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/45b1593925833ce1d92356e9612a2f4bb94bcc57))
   - `posts/53_2026-11-04_iab`
-
-<details><summary>Älter als 7 Tage</summary>
 
 **Sa 28.11.2026**
 - 22:43 🤖 Autopilot: o21-reel-handwerker-silvester veroeffentlicht ([`73af272`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/73af2728692e5917f66c2727766c3ff02696ea2e))
