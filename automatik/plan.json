@@ -3487,11 +3487,15 @@
         "folie_07.png"
       ],
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "stimme": false,
       "hook": "zahl",
       "hinweis": "14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-04 → 2026-12-02 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-11-25 → 2027-01-04 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 29.10.: verschoben 2026-11-22 → 2026-11-25 (K01 KI-Befehle am 04.11., Loris go). · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-22. · 25.10.: Termin 2026-10-31 17:45 reserviert, Premium-Look fertig, freigegeben (go Loris). · 14.10. Nachtlauf: aus Bibliothek (R3 gegengelesen, Einlagekonto und Messbetrag-Box korrigiert), karussell/glossar_1 Folien 1–6, Folie 7 neu: Speichern + Weiterleiten + TOOL statt offener Kommentarfrage (jobs/p44_glossar.json). jahresabschluss_7 nicht genutzt: nur 4 Folien, nur Punkt 01 ausgeführt, Rest doppelt mit KSt-Staffel/Hebesatz/Hinzurechnung/latente Steuern/Rückstellung. Freibetrag/Abrundung und § 8c-Ausnahmen in der Bildunterschrift. alt_texte.json.",
-      "trichter": "oben"
+      "trichter": "oben",
+      "media_id": "18171863533486767",
+      "link": "https://www.instagram.com/p/DgnM-hEFCH8/",
+      "veroeffentlicht_am": "2026-12-06 17:45",
+      "erster_kommentar_id": "18351634054255148"
     },
     {
       "id": "43-reel-par35",
