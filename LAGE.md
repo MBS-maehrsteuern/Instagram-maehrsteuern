@@ -1,6 +1,6 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 06.12. 13:36 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 06.12. 16:36 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
@@ -197,7 +197,7 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 | Posten | alle 15 Min. (postet freigegebene Einträge) | ✅ ok |
 | Freigabe | bei neuen Entwürfen / Antwort im Issue | ✅ ok |
 | Statistik | täglich ca. 08:45 | ✅ ok |
-| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47650349044) So 06.12. 13:39 |
+| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47667800988) So 06.12. 16:38 |
 | Radar + LinkedIn | täglich ca. 07:00 (Issue mit Arbeitsliste) | ✅ ok |
 | Kommentare | nach jedem Posten-Takt (Vorschläge ins Issue) | ✅ ok |
 | Wochenbericht | sonntags ca. 18:00 (ein Issue) | ✅ ok |
@@ -208,6 +208,10 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **So 06.12.2026**
+- 16:36 🔑 Schlüssel: Ablaufdaten aktualisiert ([`740f2b5`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/740f2b59ab444afd141691bb0c7ddd0306989819))
+  - `automatik/schluessel_ablauf.json`
+- 15:24 📡 Radar 2026-12-06: 0 Beiträge, 0 DM-Entwürfe ([`e7869e8`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/e7869e83be407330237317ffdee0024fb50a5334))
+  - `automatik/interaktion`
 - 13:36 🤖 Autopilot: 44-story-janein veroeffentlicht ([`c39be51`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/c39be5133fba878e5d690b0d82ac95bc9264727a))
   - Plan: `44-story-janein` status: freigegeben → veroeffentlicht; `44-story-janein` online: https://www.instagram.com/stories/maehrsteuern/4046166014878808018
 - 13:34 🤖 Autopilot: Dateien fuer 44-story-janein vorbereitet ([`29efa8b`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/29efa8b1575dbbe9957e5e4eff684a169cd750e5))
