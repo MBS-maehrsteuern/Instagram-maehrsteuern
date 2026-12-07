@@ -1,6 +1,6 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Mo 07.12. 13:02 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Mo 07.12. 16:44 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
@@ -192,7 +192,7 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 | Posten | alle 15 Min. (postet freigegebene Einträge) | ✅ ok |
 | Freigabe | bei neuen Entwürfen / Antwort im Issue | ✅ ok |
 | Statistik | täglich ca. 08:45 | ✅ ok |
-| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47667800988) So 06.12. 16:38 |
+| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/47857397479) Mo 07.12. 16:46 |
 | Radar + LinkedIn | täglich ca. 07:00 (Issue mit Arbeitsliste) | ✅ ok |
 | Kommentare | nach jedem Posten-Takt (Vorschläge ins Issue) | ✅ ok |
 | Wochenbericht | sonntags ca. 18:00 (ein Issue) | ✅ ok |
@@ -203,6 +203,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **Mo 07.12.2026**
+- 16:44 🔑 Schlüssel: Ablaufdaten aktualisiert ([`bce6fc6`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/bce6fc62a058eb6fc7d6d274773eef8edbed1cc0))
+  - `automatik/schluessel_ablauf.json`
 - 13:02 🤖 Autopilot: 43-story-janein veroeffentlicht ([`7ee248c`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/7ee248cf096d609b23787fe57d7852566a9369f7))
   - Plan: `43-story-janein` status: freigegeben → veroeffentlicht; `43-story-janein` online: https://www.instagram.com/stories/maehrsteuern/4046873515680421959
 - 13:00 🤖 Autopilot: Dateien fuer 43-story-janein vorbereitet ([`debf094`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/debf0944145a9b940f0f2fc521030c5ce625111a))
