@@ -3560,11 +3560,15 @@
         "folie_07.png"
       ],
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "stimme": false,
       "hook": "zahl",
       "hinweis": "14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-08 → 2026-12-06 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-11-29 → 2027-01-08 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 29.10.: verschoben 2026-11-25 → 2026-11-29 (K01 KI-Befehle am 04.11., Loris go). · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-25. · 25.10.: Termin 2026-11-03 11:45 reserviert, Premium-Look fertig, freigegeben (go Loris). · 14.10. Nachtlauf: aus Bibliothek (R6 gegengelesen), karussell/kapitalertraege Folien 1–6 unverändert; Folie 7 neu: „Speichern für die Steuererklärung“ + „Wer in deinem Team braucht das?“ + TOOL (jobs/p51_kapitalertraege.json). Nachgerechnet: (3.000 − 1.000) × 26,375 % = 527,50 €. Alt-Texte in alt_texte.json. KW 45 ungerade → Karussell abends.",
-      "trichter": "unten"
+      "trichter": "unten",
+      "media_id": "18348859012260421",
+      "link": "https://www.instagram.com/p/DgxgF46EWVx/",
+      "veroeffentlicht_am": "2026-12-10 17:45",
+      "erster_kommentar_id": "18116426912231415"
     },
     {
       "id": "57-reel-verlust-8c",
