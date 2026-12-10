@@ -1,12 +1,12 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Do 10.12. 17:48 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Fr 11.12. 00:37 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** 🟡 12:15 📱 Story `o33-story-fristverlaengerung` (pausiert) · ✅ 12:15 📱 Story `51-story-janein` (online) · 🟡 17:45 🎬 Reel `o33-reel-fristverlaengerung` (pausiert) · ✅ 17:45 🖼️ Karussell `51-karussell-kapitalertraege` (online)
+- **Heute online:** 🟡 12:15 📱 Story `o34-story-kleine-betraege` (pausiert) · 🟢 12:15 📱 Story `57-story-janein` (läuft automatisch) · 🟡 17:45 🎬 Reel `o34-reel-kleine-betraege` (pausiert) · 🟢 17:45 🎬 Reel `57-reel-verlust-8c` (läuft automatisch)
 - **Braucht dich:** 9 offen, davon **9 rot** 🔴
-- **Letzte 7 Tage:** Reichweite **1061** (02.12.–08.12., -91 % zur Vorwoche) · Follower **-9** (jetzt 1410) ⚠️ · 30 Tage: +191 Follows / −36 entfolgt
+- **Letzte 7 Tage:** Reichweite **1035** (04.12.–10.12., -91 % zur Vorwoche) · Follower **-8** (jetzt 1409) ⚠️ · 30 Tage: +190 Follows / −37 entfolgt
 - **Freie Slots nächste 7 Tage:** keine
 
 **Als Nächstes online:** 📱 Story `57-story-janein` am **Fr 11.12. 12:15 Uhr** – 🟢 freigegeben (geht automatisch online)
@@ -104,7 +104,6 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 | Wann | Was | Status | Hinweis |
 |---|---|---|---|
-| Do 10.12. 17:45 | 🎬 Reel `o33-reel-fristverlaengerung` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID I19, Zielgruppen-Match 58 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Do 10.12. – Match 58 % + Tages-Passung +0 = 58. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | Fr 11.12. 12:15 | 📱 Story `o34-story-kleine-betraege` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o34-reel-kleine-betraege (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
 | Fr 11.12. 12:15 | 📱 Story `57-story-janein` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 | Fr 11.12. 17:45 | 🎬 Reel `o34-reel-kleine-betraege` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID G06, Zielgruppen-Match 58 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Fr 11.12. – Match 58 % + Tages-Passung +0 = 58. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
@@ -156,19 +155,20 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
-**1410 Follower** · 60 Beiträge im Profil (Abruf 2026-12-09) · **+0** seit 2026-12-08
-Reichweite pro Tag: 06.12. **187** · 07.12. **152** · 08.12. **152** · 09.12. **0**
+**1409 Follower** · 61 Beiträge im Profil (Abruf 2026-12-11) · **-1** seit 2026-12-09 ⚠️
+Reichweite pro Tag: 07.12. **152** · 08.12. **153** · 09.12. **126** · 10.12. **133**
 
 | Story (letzte 24 h) | Aufrufe | Erreicht | Antworten | Profilbesuche | Follows |
 |---|---|---|---|---|---|
-| Di 08.12. 13:28 | 154 | 136 | 0 | 0 | 0 |
+| Do 10.12. 12:34 | 124 | 107 | 0 | 0 | 0 |
 
 | Beitrag (letzte 14 Tage) | Aufrufe | Erreicht | Likes | Komm. | Gespeichert | Geteilt |
 |---|---|---|---|---|---|---|
-| So 06.12. 17:45 [Jahresabschluss-Glossar: 5 Begriffe, die](https://www.instagram.com/p/DgnM-hEFCH8/) | 82 (+4) | 30 | 3 | 1 | 0 | 0 |
-| Do 03.12. 17:45 [Festsetzungsverjährung: Nach vier Jahren](https://www.instagram.com/p/DgfemF7FTTr/) | 239 (+0) | 142 | 4 | 1 | 0 | 0 |
-| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 85 (+1) | 33 | 1 | 1 | 0 | 0 |
-| So 29.11. 17:45 [Investitionsabzugsbetrag: Du kannst 50 %](https://www.instagram.com/p/DgVLXTykcFm/) | 206 (+0) | 114 | 3 | 1 | 1 | 0 |
+| Do 10.12. 17:45 [Kapitalerträge: Die Bank behält 25 % ein](https://www.instagram.com/p/DgxgF46EWVx/) | 37 | 13 | 1 | 1 | 0 | 0 |
+| So 06.12. 17:45 [Jahresabschluss-Glossar: 5 Begriffe, die](https://www.instagram.com/p/DgnM-hEFCH8/) | 97 (+15) | 34 | 3 | 1 | 0 | 0 |
+| Do 03.12. 17:45 [Festsetzungsverjährung: Nach vier Jahren](https://www.instagram.com/p/DgfemF7FTTr/) | 241 (+2) | 144 | 4 | 1 | 0 | 0 |
+| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 86 (+1) | 35 | 2 | 3 | 0 | 0 |
+| So 29.11. 17:45 [Investitionsabzugsbetrag: Du kannst 50 %](https://www.instagram.com/p/DgVLXTykcFm/) | 208 (+2) | 114 | 3 | 1 | 1 | 0 |
 
 Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 
@@ -190,7 +190,13 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
+**Fr 11.12.2026**
+- 00:37 📈 Statistik 2026-12-10 ([`5e6eb11`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/5e6eb11450386f96898ca8fbd1b5ffffc0da5778))
+  - `automatik/statistik`
+
 **Do 10.12.2026**
+- 21:52 📡 Radar 2026-12-10: 0 Beiträge, 0 DM-Entwürfe ([`b383efb`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/b383efb3c0515d36ca77e703c0848ebb449656ae))
+  - `automatik/interaktion`
 - 17:48 🔑 Schlüssel: Ablaufdaten aktualisiert ([`7cd62d2`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/7cd62d2c3f00220817dccb7665fae434c89d5eee))
   - `automatik/schluessel_ablauf.json`
 - 17:45 🤖 Autopilot: 51-karussell-kapitalertraege veroeffentlicht ([`536a44b`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/536a44b6eeefabe0c383ea1a0adcb9d7eec1da56))
@@ -266,6 +272,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 - 08:30 📡 Radar 2026-12-05: 0 Beiträge, 0 DM-Entwürfe ([`d6e6a9e`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/d6e6a9edc143e1131d60cb883f41586a7de55dea))
   - `automatik/interaktion`
 
+<details><summary>Älter als 7 Tage</summary>
+
 **Fr 04.12.2026**
 - 16:42 🤖 Autopilot: 34-story-janein veroeffentlicht ([`7645055`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/7645055da474b348856d0376efe03c3817949965))
   - Plan: `34-story-janein` status: freigegeben → veroeffentlicht; `34-story-janein` online: https://www.instagram.com/stories/maehrsteuern/4044809985137606465
@@ -275,8 +283,6 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
   - `automatik/statistik`
 - 06:57 📡 Radar 2026-12-04: 0 Beiträge, 0 DM-Entwürfe ([`6c53eca`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/6c53ecab3f7567f105b233aab4757289f6333c3a))
   - `automatik/interaktion`
-
-<details><summary>Älter als 7 Tage</summary>
 
 **Do 03.12.2026**
 - 17:45 🤖 Autopilot: 56-karussell-verjaehrung veroeffentlicht ([`36677c9`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/36677c95d2c56e169bb8b58a5f939fd0cad70d5a))
