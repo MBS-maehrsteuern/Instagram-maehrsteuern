@@ -1,6 +1,6 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Fr 11.12. 16:43 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Fr 11.12. 21:09 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
@@ -99,7 +99,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 - 🔴 **Verpasst** `43-reel-par35` (Mo 07.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
 - 🔴 **Verpasst** `55-reel-thesaurierung` (Di 08.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
 - 🔴 **Verpasst** `39-reel-holding` (Mi 09.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
-- 🔴 **Überfällig** `57-reel-verlust-8c` (Fr 11.12. 17:45): freigegeben, seit 202 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
+- 🔴 **Überfällig** `57-reel-verlust-8c` (Fr 11.12. 17:45): freigegeben, seit 287 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
 
 ## ⏭️ Nächste 7 Tage
 
@@ -174,7 +174,7 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 | Posten | alle 15 Min. (postet freigegebene Einträge) | ✅ ok |
 | Freigabe | bei neuen Entwürfen / Antwort im Issue | ✅ ok |
 | Statistik | täglich ca. 08:45 | ✅ ok |
-| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/48596931835) Do 10.12. 17:50 |
+| Schlüssel verlängern | am 1. des Monats ca. 06:27 | 🔴 [fehlgeschlagen](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/actions/runs/48865363563) Fr 11.12. 21:11 |
 | Radar + LinkedIn | täglich ca. 07:00 (Issue mit Arbeitsliste) | ✅ ok |
 | Kommentare | nach jedem Posten-Takt (Vorschläge ins Issue) | ✅ ok |
 | Wochenbericht | sonntags ca. 18:00 (ein Issue) | ✅ ok |
@@ -185,6 +185,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **Fr 11.12.2026**
+- 21:09 🔑 Schlüssel: Ablaufdaten aktualisiert ([`f05150d`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/f05150d5d443147436d05f0a9893f7c97d03de7f))
+  - `automatik/schluessel_ablauf.json`
 - 16:43 🤖 Autopilot: 57-story-janein veroeffentlicht ([`f8c871b`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/f8c871b44c6dbd3f4543d5ca1d11dd8d3ef31bb5))
   - Plan: `57-story-janein` status: freigegeben → veroeffentlicht; `57-story-janein` online: https://www.instagram.com/stories/maehrsteuern/4049883700721090606
 - 16:40 🤖 Autopilot: Dateien fuer 57-story-janein vorbereitet ([`349a5e8`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/349a5e8c551f11da2ce01295cdd86c094705ec8b))
