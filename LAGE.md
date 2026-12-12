@@ -1,15 +1,16 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Sa 12.12. 01:00 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung Sa 12.12. 12:29 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** 🟡 12:15 📱 Story `o35-story-finanzamt-verrechnet` (pausiert) · 🟢 12:15 📱 Story `i12-story-janein` (läuft automatisch) · 🟡 17:45 🎬 Reel `o35-reel-finanzamt-verrechnet` (pausiert) · 🟢 17:45 🎬 Reel `i12-reel-insider-mbs-excel` (läuft automatisch)
+- **Heute online:** 🟡 12:15 📱 Story `o35-story-finanzamt-verrechnet` (pausiert) · ✅ 12:15 📱 Story `i12-story-janein` (online) · 🟡 17:45 🎬 Reel `o35-reel-finanzamt-verrechnet` (pausiert) · 🟢 17:45 🎬 Reel `i12-reel-insider-mbs-excel` (läuft automatisch)
 - **Braucht dich:** 10 offen, davon **10 rot** 🔴
 - **Letzte 7 Tage:** Reichweite **1025** (05.12.–11.12., -91 % zur Vorwoche) · Follower **-7** (jetzt 1409) ⚠️ · 30 Tage: +188 Follows / −38 entfolgt
-- **Freie Slots nächste 7 Tage:** keine
+- **Freie Slots nächste 7 Tage** (1):
+  - Sa 19.12.: Story 12:15
 
-**Als Nächstes online:** 📱 Story `i12-story-janein` am **Sa 12.12. 12:15 Uhr** – 🟢 freigegeben (geht automatisch online)
+**Als Nächstes online:** 🎬 Reel `i12-reel-insider-mbs-excel` am **Sa 12.12. 17:45 Uhr** – 🟢 freigegeben (geht automatisch online)
 
 ## 📝 Gerade in Arbeit
 
@@ -106,7 +107,6 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 | Wann | Was | Status | Hinweis |
 |---|---|---|---|
 | Sa 12.12. 12:15 | 📱 Story `o35-story-finanzamt-verrechnet` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o35-reel-finanzamt-verrechnet (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
-| Sa 12.12. 12:15 | 📱 Story `i12-story-janein` | 🟢 freigegeben (geht automatisch online) | 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json). |
 | Sa 12.12. 17:45 | 🎬 Reel `o35-reel-finanzamt-verrechnet` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID H6, Zielgruppen-Match 58 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Sa 12.12. – Match 58 % + Tages-Passung +5 = 63. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | Sa 12.12. 17:45 | 🎬 Reel `i12-reel-insider-mbs-excel` | 🟢 freigegeben (geht automatisch online) | 14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-10 → 2026-12-08 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-12-01 → 2027-01-10 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-11-19 → 2026-12-01 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (129_breaks_lounge, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. 15:30: Reihenfolge nach Viral-Potenzial (Loris: „das virale als erstes“) → 2026-11-10. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 26.10.: Serie Finanzamt-Insider #12 (Aufnahme 26.10.), Premium-Look premium/insider_12.html. Freigabe Loris („Freigabe für alles mit Sprachnachricht“). · 26.10. abends: Trichter-Mix (Wissen 21, Ziel Follower) → 2026-11-19. |
 | So 13.12. 12:15 | 📱 Story `o36-story-freistellungsauftrag` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o36-reel-freistellungsauftrag (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
@@ -134,6 +134,7 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## ✅ Zuletzt veröffentlicht (Autopilot)
 
+- Sa 12.12. 12:15 · 📱 Story `i12-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4050480782560833721) (online 2026-12-12 12:29)
 - Fr 11.12. 12:15 · 📱 Story `57-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4049883700721090606) (online 2026-12-11 16:43)
 - Do 10.12. 17:45 · 🖼️ Karussell `51-karussell-kapitalertraege` · [ansehen](https://www.instagram.com/p/DgxgF46EWVx/) (online 2026-12-10 17:45)
 - Do 10.12. 12:15 · 📱 Story `51-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4049033489437932468) (online 2026-12-10 12:34)
@@ -143,7 +144,6 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 - So 06.12. 17:45 · 🖼️ Karussell `44-karussell-glossar` · [ansehen](https://www.instagram.com/p/DgnM-hEFCH8/) (online 2026-12-06 17:45)
 - So 06.12. 12:15 · 📱 Story `44-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4046166014878808018) (online 2026-12-06 13:36)
 - Sa 05.12. 12:15 · 📱 Story `54-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4045534143929116598) (online 2026-12-05 16:41)
-- Fr 04.12. 12:15 · 📱 Story `34-story-janein` · [ansehen](https://www.instagram.com/stories/maehrsteuern/4044809985137606465) (online 2026-12-04 16:42)
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
@@ -183,6 +183,10 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **Sa 12.12.2026**
+- 12:29 🤖 Autopilot: i12-story-janein veroeffentlicht ([`12c7aa9`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/12c7aa998515e0dcce099307b3bace0c7da8e613))
+  - Plan: `i12-story-janein` status: freigegeben → veroeffentlicht; `i12-story-janein` online: https://www.instagram.com/stories/maehrsteuern/4050480782560833721
+- 12:27 🤖 Autopilot: Dateien fuer i12-story-janein vorbereitet ([`d1d94d2`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/d1d94d2f23d9c1df700c092a420fe0cb6a080720))
+  - `posts/i12_2026-10-26_insider_mbs_excel`
 - 01:00 📈 Statistik 2026-12-12 ([`0ce7d60`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/0ce7d6022db4b9b0f1f436e5cc806de0233c4cc2))
   - `automatik/statistik`
 
