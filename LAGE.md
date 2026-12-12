@@ -4,13 +4,13 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## ⏱️ 30-Sekunden-Briefing
 
-- **Heute online:** 🟡 12:15 📱 Story `o35-story-finanzamt-verrechnet` (pausiert) · ✅ 12:15 📱 Story `i12-story-janein` (online) · 🟡 17:45 🎬 Reel `o35-reel-finanzamt-verrechnet` (pausiert) · 🟢 17:45 🎬 Reel `i12-reel-insider-mbs-excel` (läuft automatisch)
-- **Braucht dich:** 10 offen, davon **10 rot** 🔴
+- **Heute online:** 🟡 12:15 📱 Story `o35-story-finanzamt-verrechnet` (pausiert) · ✅ 12:15 📱 Story `i12-story-janein` (online) · 🟡 17:45 🎬 Reel `o35-reel-finanzamt-verrechnet` (pausiert) · 🔴 17:45 🎬 Reel `i12-reel-insider-mbs-excel` (überfällig)
+- **Braucht dich:** 11 offen, davon **11 rot** 🔴
 - **Letzte 7 Tage:** Reichweite **1025** (05.12.–11.12., -91 % zur Vorwoche) · Follower **-7** (jetzt 1409) ⚠️ · 30 Tage: +188 Follows / −38 entfolgt
-- **Freie Slots nächste 7 Tage** (1):
-  - Sa 19.12.: Story 12:15
+- **Freie Slots nächste 7 Tage** (2):
+  - Sa 19.12.: Feed 17:45 · Story 12:15
 
-**Als Nächstes online:** 🎬 Reel `i12-reel-insider-mbs-excel` am **Sa 12.12. 17:45 Uhr** – 🟢 freigegeben (geht automatisch online)
+**Als Nächstes online:** 🎬 Reel `i12-reel-insider-mbs-excel` am **Sa 12.12. 17:45 Uhr** – 🟢 freigegeben (geht automatisch online) – 🔴 **überfällig**
 
 ## 📝 Gerade in Arbeit
 
@@ -101,12 +101,12 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 - 🔴 **Verpasst** `55-reel-thesaurierung` (Di 08.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
 - 🔴 **Verpasst** `39-reel-holding` (Mi 09.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
 - 🔴 **Verpasst** `57-reel-verlust-8c` (Fr 11.12. 17:45): war freigegeben, ist aber nicht online gegangen – Zeit neu setzen oder von Hand posten
+- 🔴 **Überfällig** `i12-reel-insider-mbs-excel` (Sa 12.12. 17:45): freigegeben, seit 131 Min. über der Zeit und nicht online – Posten-Lauf/Wächter in Actions prüfen
 
 ## ⏭️ Nächste 7 Tage
 
 | Wann | Was | Status | Hinweis |
 |---|---|---|---|
-| Sa 12.12. 12:15 | 📱 Story `o35-story-finanzamt-verrechnet` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o35-reel-finanzamt-verrechnet (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
 | Sa 12.12. 17:45 | 🎬 Reel `o35-reel-finanzamt-verrechnet` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 07.11.: Content-Offensive (Aufnahme 07.11., letzter Take), Reel-ID H6, Zielgruppen-Match 58 % (Schätzung). Engine premium/offensive.html, Einflug-/Pop-up-Übergänge, Pop-ups wortgenau, animierter CTA. Freigabe Loris 07.11. („volle Freigabe für den Bau“, Reihenfolge nach Match ab morgen). · 07.11. 23:15: v2 – nur letzter Take (Neuansätze per Whisper-Prüfung entfernt), keine Wind-Grafik, Hook = echtes Video (grüne Jacke, Büro), Pop-ups. KI-LABEL: Hintergrund KI-bearbeitet → nach dem Posten in der App KI-Info einschalten. · 08.11. Wochentag: Sa 12.12. – Match 58 % + Tages-Passung +5 = 63. Hook-Gesicht: KI-Lippensynchron (Runway, aus Standbild des Büro-Videos, Stimme = Loris' Originalton). KI-LABEL Pflicht: in der App „KI-Info“ einschalten. |
 | Sa 12.12. 17:45 | 🎬 Reel `i12-reel-insider-mbs-excel` | 🟢 freigegeben (geht automatisch online) | 14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-10 → 2026-12-08 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-12-01 → 2027-01-10 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-11-19 → 2026-12-01 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (129_breaks_lounge, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. 15:30: Reihenfolge nach Viral-Potenzial (Loris: „das virale als erstes“) → 2026-11-10. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 26.10.: Serie Finanzamt-Insider #12 (Aufnahme 26.10.), Premium-Look premium/insider_12.html. Freigabe Loris („Freigabe für alles mit Sprachnachricht“). · 26.10. abends: Trichter-Mix (Wissen 21, Ziel Follower) → 2026-11-19. |
 | So 13.12. 12:15 | 📱 Story `o36-story-freistellungsauftrag` | pausiert | 14.11.: Loris „Go … alles umsetzen“ – Offensive pausiert (o02–o07: 61–78 % übersprungen mit KI-Gesicht), bis echte Gesichts-Hooks da sind. · 08.11.: Teaser-Story zum Reel o36-reel-freistellungsauftrag (17:45 gleicher Tag), Frage + Emoji-Antwort statt Repost (Wissen 22.10.). Freigabe Loris 08.11. („Bau sie. Volle Freigabe.“). |
