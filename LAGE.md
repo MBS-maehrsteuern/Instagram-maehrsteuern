@@ -1,6 +1,6 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 13.12. 17:45 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 13.12. 19:00 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
@@ -178,6 +178,8 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **So 13.12.2026**
+- 19:00 ✍️ Wochenbericht KW 2026-50 ([`4df967d`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/4df967dbb82eb4cdf0982133ec0ad6f90bbb2052))
+  - `automatik/statistik`
 - 17:45 🤖 Autopilot: 46-karussell-dividenden-8b veroeffentlicht ([`0be8f4a`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/0be8f4a988393eff6cffdddca0280d68f3b1bb7b))
   - Plan: `46-karussell-dividenden-8b` status: freigegeben → veroeffentlicht; `46-karussell-dividenden-8b` online: https://www.instagram.com/p/Dg5OgJ9IMPD/
 - 16:41 🤖 Autopilot: Dateien fuer 46-karussell-dividenden-8b vorbereitet ([`e199149`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/e199149e7293c0a441e6d0cdc37da8f1ecc55f36))
