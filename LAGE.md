@@ -1,12 +1,12 @@
 # 🧭 Lage – maehrsteuern auf Instagram
 
-_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 13.12. 19:00 Uhr._
+_Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Notizen: `automatik/lage_notizen.md`). Stand: letzte Änderung So 13.12. 23:25 Uhr._
 
 ## ⏱️ 30-Sekunden-Briefing
 
 - **Heute online:** 🟡 12:15 📱 Story `o36-story-freistellungsauftrag` (pausiert) · ✅ 12:15 📱 Story `46-story-janein` (online) · 🟡 17:45 🎬 Reel `o36-reel-freistellungsauftrag` (pausiert) · ✅ 17:45 🖼️ Karussell `46-karussell-dividenden-8b` (online)
 - **Braucht dich:** 11 offen, davon **11 rot** 🔴
-- **Letzte 7 Tage:** Reichweite **1025** (05.12.–11.12., -91 % zur Vorwoche) · Follower **-7** (jetzt 1409) ⚠️ · 30 Tage: +188 Follows / −38 entfolgt
+- **Letzte 7 Tage:** Reichweite **1034** (06.12.–12.12., +14 % zur Vorwoche) · Follower **-4** (jetzt 1409) ⚠️ · 30 Tage: +189 Follows / −37 entfolgt
 - **Freie Slots nächste 7 Tage** (4):
   - Sa 19.12.: Feed 17:45 · Story 12:15
   - So 20.12.: Feed 17:45 · Story 12:15
@@ -143,19 +143,20 @@ _Automatisch erzeugt von `automatik/lage.py` – nicht von Hand bearbeiten (Noti
 
 ## 📈 Zahlen (täglich ca. 08:45)
 
-**1409 Follower** · 61 Beiträge im Profil (Abruf 2026-12-12) · **+0** seit 2026-12-11
-Reichweite pro Tag: 08.12. **153** · 09.12. **126** · 10.12. **145** · 11.12. **104**
+**1409 Follower** · 62 Beiträge im Profil (Abruf 2026-12-13) · **+0** seit 2026-12-12
+Reichweite pro Tag: 10.12. **145** · 11.12. **130** · 12.12. **141** · 13.12. **129**
 
 | Story (letzte 24 h) | Aufrufe | Erreicht | Antworten | Profilbesuche | Follows |
 |---|---|---|---|---|---|
-| Fr 11.12. 16:43 | 113 | 90 | 0 | 0 | 0 |
+| So 13.12. 16:41 | 124 | 104 | 0 | 0 | 0 |
 
 | Beitrag (letzte 14 Tage) | Aufrufe | Erreicht | Likes | Komm. | Gespeichert | Geteilt |
 |---|---|---|---|---|---|---|
-| Do 10.12. 17:45 [Kapitalerträge: Die Bank behält 25 % ein](https://www.instagram.com/p/DgxgF46EWVx/) | 77 (+40) | 25 | 3 | 1 | 0 | 0 |
-| So 06.12. 17:45 [Jahresabschluss-Glossar: 5 Begriffe, die](https://www.instagram.com/p/DgnM-hEFCH8/) | 97 (+0) | 34 | 3 | 1 | 0 | 0 |
-| Do 03.12. 17:45 [Festsetzungsverjährung: Nach vier Jahren](https://www.instagram.com/p/DgfemF7FTTr/) | 244 (+3) | 145 | 4 | 1 | 0 | 0 |
-| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 89 (+3) | 36 | 2 | 3 | 0 | 0 |
+| So 13.12. 17:45 [Dividenden unter GmbHs: 95 % steuerfrei ](https://www.instagram.com/p/Dg5OgJ9IMPD/) | 40 | 14 | 1 | 1 | 0 | 0 |
+| Do 10.12. 17:45 [Kapitalerträge: Die Bank behält 25 % ein](https://www.instagram.com/p/DgxgF46EWVx/) | 102 (+25) | 36 | 3 | 1 | 0 | 0 |
+| So 06.12. 17:45 [Jahresabschluss-Glossar: 5 Begriffe, die](https://www.instagram.com/p/DgnM-hEFCH8/) | 106 (+9) | 39 | 3 | 1 | 0 | 0 |
+| Do 03.12. 17:45 [Festsetzungsverjährung: Nach vier Jahren](https://www.instagram.com/p/DgfemF7FTTr/) | 249 (+5) | 147 | 4 | 1 | 0 | 0 |
+| Di 01.12. 19:14 [„Woher kommt diese Zahl?“ – die Frage ko](https://www.instagram.com/p/DgamQMhINYz/) | 91 (+2) | 37 | 2 | 3 | 0 | 0 |
 
 Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 
@@ -178,6 +179,10 @@ Rohdaten: `automatik/statistik/`, Auswertung: `strategie/06_auswertung.md`
 🤖 Autopilot · ✅ Freigabe · 📈 Statistik · 🎵 Musik · 🔀 Merge · ✍️ von Hand / Claude
 
 **So 13.12.2026**
+- 23:25 📈 Statistik 2026-12-13 ([`0fa2272`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/0fa22721ac65b35a47a75f8c966cc02e5e62765c))
+  - `automatik/statistik`
+- 20:55 📡 Radar 2026-12-13: 0 Beiträge, 0 DM-Entwürfe ([`a3a1af2`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/a3a1af24a1a05be383cedba269f21b4fd59fe594))
+  - `automatik/interaktion`
 - 19:00 ✍️ Wochenbericht KW 2026-50 ([`4df967d`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/4df967dbb82eb4cdf0982133ec0ad6f90bbb2052))
   - `automatik/statistik`
 - 17:45 🤖 Autopilot: 46-karussell-dividenden-8b veroeffentlicht ([`0be8f4a`](https://github.com/MBS-maehrsteuern/Instagram-maehrsteuern/commit/0be8f4a988393eff6cffdddca0280d68f3b1bb7b))
