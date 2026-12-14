@@ -1,0 +1,140 @@
+{
+ "titel": "Karussell k2 008 · kundengeschenke_50 (Batch 1)",
+ "ausgabe": "../../../../posts/k2_008_2026-12-24_kundengeschenke_50",
+ "folien": [
+  {
+   "kicker": "Betrieb · Kundengeschenke",
+   "h1": "Kundengeschenk über 50 €?",
+   "h2": "Dann ist *alles* weg.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Freigrenze je Empfänger",
+    "links": {
+     "titel": "Bis 50 €",
+     "wert": "Abziehbar",
+     "text": "Als *Betriebsausgabe* absetzbar.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Über 50 €",
+     "wert": "Nichts",
+     "text": "Nicht nur der Rest – *alles* entfällt.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Die Grenze",
+   "h1": "50 € je Empfänger",
+   "h2": "und Jahr.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Freigrenze",
+    "gross": "50 €",
+    "text": "je *Empfänger* im Wirtschaftsjahr – bei Vorsteuerabzug *ohne* Umsatzsteuer."
+   },
+   "norm": "§ 4 Abs. 5 S. 1 Nr. 1 EStG",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Freigrenze",
+   "h1": "Ein Euro drüber,",
+   "h2": "alles weg.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das zählt",
+    "punkte": [
+     [
+      "Je *Empfänger* gerechnet"
+     ],
+     [
+      "Über das *ganze Jahr* zusammen"
+     ],
+     [
+      "Mehrere Geschenke werden *addiert*"
+     ],
+     [
+      "Empfänger und Anlass *aufschreiben*",
+      "getrennt gebucht"
+     ]
+    ]
+   },
+   "norm": "§ 4 Abs. 5 S. 1 Nr. 1, Abs. 7 EStG",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Zwei Geschenke,",
+   "h2": "ein Kunde.",
+   "sub": "Mit 5 € weniger wären *50 €* abziehbar.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Geschenk im Sommer",
+      "30 €"
+     ],
+     [
+      "Geschenk im Dezember",
+      "25 €"
+     ],
+     [
+      "Summe",
+      "55 €"
+     ],
+     [
+      "*Abziehbar*",
+      "0 €"
+     ]
+    ]
+   },
+   "norm": "§ 4 Abs. 5 S. 1 Nr. 1 EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Pauschalsteuer",
+   "h1": "Über 50 €?",
+   "h2": "Pauschal hilft *nur dem Empfänger*.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Was gilt dann",
+    "spalten": [
+     "Frage",
+     "Antwort"
+    ],
+    "zeilen": [
+     [
+      "Betriebsausgabe?",
+      "*nein*, der Abzug bleibt weg"
+     ],
+     [
+      "Steuer des Empfängers?",
+      "kann der Schenker mit *30 %* übernehmen"
+     ],
+     [
+      "Obergrenze",
+      "10.000 € je Empfänger und Jahr"
+     ]
+    ]
+   },
+   "norm": "§ 37b Abs. 1 EStG",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "TOOL",
+   "sub": "Mein Tool *prüft Grenzen* wie diese für dich. Demo per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

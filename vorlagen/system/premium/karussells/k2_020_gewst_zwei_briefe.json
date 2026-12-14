@@ -1,0 +1,140 @@
+{
+ "titel": "Karussell k2_020 · gewst_zwei_briefe (2027-01-05)",
+ "ausgabe": "../../../../posts/k2_020_2027-01-05_gewst_zwei_briefe",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Post vom Finanzamt · Gewerbesteuer",
+   "h1": "Gewerbesteuer-Brief:",
+   "h2": "*Zwei* Schreiben für *eine* Steuer.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Wer schreibt was?",
+    "links": {
+     "titel": "Finanzamt",
+     "wert": "Messbetrag",
+     "text": "Prüft deinen *Gewinn*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Gemeinde",
+     "wert": "Steuer",
+     "text": "Wendet ihren *Hebesatz* an.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Details"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Brief 1",
+   "h1": "Brief 1: der",
+   "h2": "*Messbescheid*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Vom Finanzamt",
+    "punkte": [
+     [
+      "Setzt den *Steuermessbetrag* fest"
+     ],
+     [
+      "Basis für den zweiten Brief"
+     ],
+     [
+      "Kommt zuerst"
+     ]
+    ]
+   },
+   "norm": "§ 14 GewStG · § 184 AO"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Brief 2",
+   "h1": "Brief 2: der",
+   "h2": "*GewSt-Bescheid*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Von der Gemeinde",
+    "punkte": [
+     [
+      "Nimmt den Messbetrag aus Brief 1"
+     ],
+     [
+      "*Messbetrag × Hebesatz* = Steuer"
+     ],
+     [
+      "Zahlung geht an die Gemeinde"
+     ]
+    ]
+   },
+   "norm": "§ 16 GewStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Gewinn 100.000 €,",
+   "h2": "Hebesatz *400 %*.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Einzelunternehmer, ohne Hinzurechnungen",
+    "spalten": [
+     "Schritt",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Gewinn − Freibetrag 24.500 €",
+      "75.500 €"
+     ],
+     [
+      "× 3,5 % = Messbetrag",
+      "2.642,50 €"
+     ],
+     [
+      "× Hebesatz 400 %",
+      "*10.570 €*"
+     ]
+    ]
+   },
+   "norm": "§ 11 GewStG · § 16 GewStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Einspruch",
+   "h1": "Falsch?",
+   "h2": "Der *richtige* Adressat.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Einspruch: wohin?",
+    "spalten": [
+     "Problem",
+     "Wohin"
+    ],
+    "zeilen": [
+     [
+      "Messbetrag falsch (Gewinn)",
+      "*Finanzamt*"
+     ],
+     [
+      "Rechen- oder Zahlungsfragen",
+      "*Gemeinde*"
+     ],
+     [
+      "Frist",
+      "1 Monat nach Bekanntgabe"
+     ]
+    ]
+   },
+   "norm": "§ 351 Abs. 2 AO · § 355 AO"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "TOOL",
+   "sub": "Mein Tool rechnet *Messbetrag, Hebesatz und Steuer* nach. Demo-Link per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Kollegen im Controlling."
+  }
+ ]
+}

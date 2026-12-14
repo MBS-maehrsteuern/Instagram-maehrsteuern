@@ -1,0 +1,138 @@
+{
+ "titel": "Karussell k2 007 · steuer_ordner_2026 (Batch 1)",
+ "ausgabe": "../../../../posts/k2_007_2026-12-23_steuer_ordner_2026",
+ "folien": [
+  {
+   "kicker": "Praxis · Steuer-Ordner",
+   "h1": "Steuer-Ordner 2026",
+   "h2": "in 15 Minuten: *7 Fächer*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Dein Ordner",
+    "gross": "7",
+    "text": "Fächer decken fast jede *Steuererklärung* ab."
+   },
+   "wisch": "Wisch für die Fächer",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Die Regel",
+   "h1": "Belege aufbewahren,",
+   "h2": "nicht einsenden.",
+   "sub": "Das heißt *Belegvorhaltepflicht*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Seit dem Jahr 2017 gilt",
+    "punkte": [
+     [
+      "Belege *aufbewahren*"
+     ],
+     [
+      "Nur *auf Anforderung* vorlegen"
+     ],
+     [
+      "Die Erklärung geht ohne Anhang raus"
+     ]
+    ]
+   },
+   "norm": "Belege vorhalten statt einreichen: seit Erklärungen ab 2017",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Fach 1 bis 4",
+   "h1": "Die ersten",
+   "h2": "vier Fächer.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Dein Ordner",
+    "spalten": [
+     "Fach",
+     "Hinein"
+    ],
+    "zeilen": [
+     [
+      "1 Einkommen",
+      "Lohnsteuerbescheinigung, Rentenmitteilung"
+     ],
+     [
+      "2 Werbungskosten",
+      "Arbeitsmittel, Fahrten, Fortbildung"
+     ],
+     [
+      "3 Vorsorge",
+      "Versicherungen, Beiträge"
+     ],
+     [
+      "4 Spenden",
+      "Zuwendungsbestätigungen"
+     ]
+    ]
+   },
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Fach 5 bis 7",
+   "h1": "Die letzten",
+   "h2": "drei Fächer.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Dein Ordner",
+    "spalten": [
+     "Fach",
+     "Hinein"
+    ],
+    "zeilen": [
+     [
+      "5 Gesundheit",
+      "Rechnungen, Zuzahlungen"
+     ],
+     [
+      "6 Haushalt",
+      "Handwerker- und Haushaltsrechnungen"
+     ],
+     [
+      "7 Finanzamt",
+      "Bescheide und Schriftverkehr"
+     ]
+    ]
+   },
+   "norm": "§ 35a EStG: Rechnung und Überweisung aufheben",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Pflege",
+   "h1": "Danach reichen",
+   "h2": "*wenige Minuten* im Monat.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So bleibt er aktuell",
+    "punkte": [
+     [
+      "Beleg *sofort* ins Fach",
+      "Foto-Archiv oder Papier"
+     ],
+     [
+      "Bei Rechnungen *Datum und Zweck* notieren"
+     ],
+     [
+      "Bescheide *nie* wegwerfen"
+     ],
+     [
+      "Ende Dezember: Jahr abschließen",
+      "neuen Ordner anlegen"
+     ]
+    ]
+   },
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "BELEG",
+   "sub": "Ich schick dir meine *Ordner-Vorlage* mit den sieben Fächern.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

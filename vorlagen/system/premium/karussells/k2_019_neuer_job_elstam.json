@@ -1,0 +1,126 @@
+{
+ "titel": "Karussell k2_019 · neuer_job_elstam (2027-01-04)",
+ "ausgabe": "../../../../posts/k2_019_2027-01-04_neuer_job_elstam",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Job · Neuer Arbeitgeber",
+   "h1": "Neuer Job im Januar:",
+   "h2": "Diese *3 Dinge* am ersten Tag.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Dein Startpaket",
+    "punkte": [
+     [
+      "Steuer-ID"
+     ],
+     [
+      "Geburtsdatum"
+     ],
+     [
+      "Haupt- oder Nebenjob"
+     ]
+    ]
+   },
+   "wisch": "Wisch für die Erklärung"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Die Steuer-ID",
+   "h1": "Deine Steuer-ID:",
+   "h2": "*11 Ziffern*.",
+   "sub": "Steht auf Briefen vom Bundeszentralamt für Steuern.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Ziffern",
+    "gross": "11",
+    "text": "Ohne sie kann dein Arbeitgeber deine *ELStAM* nicht abrufen."
+   },
+   "norm": "§ 39e Abs. 4 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Geburtsdatum & Job",
+   "h1": "Haupt- oder",
+   "h2": "*Nebenjob*?",
+   "sub": "Dazu kommt dein Geburtsdatum.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Deine Angabe",
+    "spalten": [
+     "Angabe",
+     "Folge"
+    ],
+    "zeilen": [
+     [
+      "Hauptjob",
+      "deine *Steuerklasse* (z. B. I, III, IV)"
+     ],
+     [
+      "Nebenjob",
+      "immer *Steuerklasse VI*"
+     ]
+    ]
+   },
+   "norm": "§ 38b Abs. 1 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Ohne Daten",
+   "h1": "Fehlen die Daten?",
+   "h2": "Dann *Steuerklasse VI*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Dein Arbeitgeber",
+    "links": {
+     "titel": "Daten komplett",
+     "wert": "Deine Klasse",
+     "text": "ELStAM werden *abgerufen*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Daten fehlen",
+     "wert": "Klasse VI",
+     "text": "Höchster Abzug – *bis alles da ist*.",
+     "art": "schlecht"
+    }
+   },
+   "norm": "§ 39c EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Was dann passiert",
+   "h1": "Den Rest",
+   "h2": "holt der Arbeitgeber.",
+   "sub": "Die Religion musst du nicht angeben.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das steht in den ELStAM",
+    "punkte": [
+     [
+      "Steuerklasse"
+     ],
+     [
+      "Kinderfreibeträge"
+     ],
+     [
+      "Freibetrag, falls beantragt"
+     ],
+     [
+      "*Kirchensteuer-Merkmal* (Religion)"
+     ]
+    ]
+   },
+   "norm": "§ 39e EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "LOHN",
+   "sub": "Meine *Lohn-Checkliste* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Freunde mit neuem Job."
+  }
+ ]
+}

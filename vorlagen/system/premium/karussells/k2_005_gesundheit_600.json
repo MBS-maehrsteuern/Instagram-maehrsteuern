@@ -1,0 +1,133 @@
+{
+ "titel": "Karussell k2 005 · gesundheit_600 (Batch 1)",
+ "ausgabe": "../../../../posts/k2_005_2026-12-21_gesundheit_600",
+ "folien": [
+  {
+   "kicker": "Job · Steuerfrei",
+   "h1": "Dein Chef darf dir 2026",
+   "h2": "noch *600 €* geben.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Gesundheit vom Chef",
+    "links": {
+     "titel": "Bis 31.12. genutzt",
+     "wert": "600 €",
+     "text": "Steuerfrei, *on top* zum Gehalt.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Ungenutzt",
+     "wert": "Weg",
+     "text": "Der Betrag *verfällt* am Jahresende.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Die Regel",
+   "h1": "600 € pro Jahr",
+   "h2": "und Mitarbeiter.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Steuerfrei vom Arbeitgeber",
+    "gross": "600 €",
+    "text": "je Kalenderjahr für *Gesundheitsförderung*."
+   },
+   "norm": "§ 3 Nr. 34 EStG",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Was zählt",
+   "h1": "Echte",
+   "h2": "Gesundheitsförderung.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Zum Beispiel",
+    "punkte": [
+     [
+      "Kurse für *Bewegung* und Rücken"
+     ],
+     [
+      "Ernährungsberatung"
+     ],
+     [
+      "Stressabbau und Suchtvorbeugung"
+     ],
+     [
+      "Zuschuss zu *zertifizierten* Kursen",
+      "für externe Kurse"
+     ]
+    ]
+   },
+   "norm": "§ 3 Nr. 34 EStG",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · On top",
+   "h1": "Zusätzlich,",
+   "h2": "nicht statt Gehalt.",
+   "sub": "Eine *Umwandlung* von Gehalt zählt nicht.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Steuerfrei?",
+    "spalten": [
+     "Fall",
+     "Steuerfrei"
+    ],
+    "zeilen": [
+     [
+      "600 € *zusätzlich* zum Gehalt",
+      "ja"
+     ],
+     [
+      "600 € statt Gehaltserhöhung",
+      "nein"
+     ]
+    ]
+   },
+   "norm": "§ 3 Nr. 34 EStG · § 8 Abs. 4 EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Beispiel · Demo-Zahlen",
+   "h1": "Kurs für 450 €.",
+   "h2": "Der Rest verfällt.",
+   "sub": "Nicht übertragbar – jedes Jahr gilt *neu*.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Freibetrag im Jahr",
+      "600 €"
+     ],
+     [
+      "Kurs vom Chef bezahlt",
+      "450 €"
+     ],
+     [
+      "*Ungenutzt, verfällt*",
+      "150 €"
+     ]
+    ]
+   },
+   "norm": "§ 3 Nr. 34 EStG",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "LOHN",
+   "sub": "Ich schick dir meine *Lohn-Liste*: Was bei Feier, Gesundheit und Weihnachtsgeld gilt.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

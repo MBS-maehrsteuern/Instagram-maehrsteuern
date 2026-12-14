@@ -1,0 +1,119 @@
+{
+ "titel": "Karussell k2_012 · lohnabrechnung_5zeilen (2026-12-28)",
+ "ausgabe": "../../../../posts/k2_012_2026-12-28_lohnabrechnung_5zeilen",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Job · Lohnabrechnung",
+   "h1": "Lohnabrechnung Dezember:",
+   "h2": "Diese 5 Zeilen sind *oft falsch.*",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Prüf-Check",
+    "gross": "5 Zeilen",
+    "text": "Ein Fehler hier kostet dich *jeden Monat* Netto."
+   },
+   "wisch": "Wisch für die Zeilen"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Steuerklasse & Freibetrag",
+   "h1": "Passt deine",
+   "h2": "*Steuerklasse* noch?",
+   "sub": "Diese Daten kommen vom Finanzamt (ELStAM).",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Prüfe auf der Abrechnung",
+    "punkte": [
+     [
+      "Steuerklasse zur *Familienlage*"
+     ],
+     [
+      "Freibetrag eingetragen, wenn beantragt?"
+     ],
+     [
+      "Kinderzahl stimmt"
+     ]
+    ]
+   },
+   "norm": "§ 39 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Kirche & Steuer-ID",
+   "h1": "Zwei Zeilen,",
+   "h2": "*oft* vergessen.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Prüfen",
+    "spalten": [
+     "Zeile",
+     "Frage"
+    ],
+    "zeilen": [
+     [
+      "Kirchensteuer-Merkmal",
+      "Passt zu deiner *Religion*?"
+     ],
+     [
+      "Steuer-ID",
+      "Alle *11 Ziffern* richtig?"
+     ]
+    ]
+   },
+   "norm": "§ 39e EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Sachbezüge",
+   "h1": "Sachbezug:",
+   "h2": "*Freigrenze* beachten.",
+   "sub": "Z. B. Gutscheine oder Warenwerte vom Chef.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Sachbezug je Kalendermonat",
+    "gross": "50 €",
+    "text": "Ein Cent drüber – und *alles* wird steuerpflichtig."
+   },
+   "norm": "§ 8 Abs. 2 S. 11 EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Wer korrigiert?",
+   "h1": "Etwas falsch?",
+   "h2": "So *korrigierst* du.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Fehler und Zuständigkeit",
+    "spalten": [
+     "Was ist falsch?",
+     "Wer ändert?"
+    ],
+    "zeilen": [
+     [
+      "Berechnung, Sachbezug",
+      "*Arbeitgeber*"
+     ],
+     [
+      "Klasse, Freibetrag, Kirche, ID",
+      "*Finanzamt* – dann passt sich die Abrechnung an"
+     ],
+     [
+      "Nach der Lohnsteuer-bescheinigung",
+      "nur noch *Steuererklärung*"
+     ]
+    ]
+   },
+   "norm": "§ 41c EStG · § 39 EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "LOHN",
+   "sub": "Meine *Lohn-Checkliste* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Kollegen."
+  }
+ ]
+}

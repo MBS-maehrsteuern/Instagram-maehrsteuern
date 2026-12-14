@@ -1,0 +1,122 @@
+{
+ "titel": "Karussell k2_023 · mythos_chef_zahlt_richtig",
+ "ausgabe": "../../../../posts/k2_023_2027-01-08_mythos_chef_zahlt_richtig",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Mythos · Lohnsteuer",
+   "h1": "Dein Chef zahlt deine Steuern",
+   "h2": "*richtig*? Teurer Irrtum.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Wo stimmt es wirklich?",
+    "links": {
+     "titel": "Lohnsteuer",
+     "wert": "Schablone",
+     "text": "Nur eine *Vorauszahlung*.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Steuererklärung",
+     "wert": "Echtes Jahr",
+     "text": "Hier wird *abgerechnet*.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für den Grund"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Wer schuldet die Steuer?",
+   "h1": "Du schuldest sie.",
+   "h2": "Dein Chef *behält sie ein*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Der Arbeitgeber",
+    "punkte": [
+     [
+      "rechnet nach Steuerklasse und Merkmalen"
+     ],
+     [
+      "kennt deine Ausgaben nicht"
+     ],
+     [
+      "führt ab – mehr nicht"
+     ]
+    ]
+   },
+   "norm": "§ 38 Abs. 2 EStG: Arbeitnehmer ist Steuerschuldner"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Was die Schablone nicht kennt",
+   "h1": "Vieles fehlt",
+   "h2": "im Abzug.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Nicht automatisch drin",
+    "spalten": [
+     "Thema",
+     "Warum"
+    ],
+    "zeilen": [
+     [
+      "Fahrtkosten",
+      "oft mehr als die Pauschale"
+     ],
+     [
+      "Handwerker, Haushaltshilfe",
+      "kennt der Chef nicht"
+     ],
+     [
+      "Jobwechsel im Jahr",
+      "Schablone passt nicht"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Die Abrechnung",
+   "h1": "Erst die Erklärung",
+   "h2": "zeigt es.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Echte Jahresrechnung",
+    "gross": "Oft Geld zurück",
+    "text": "Die Erklärung rechnet dein Jahr *wirklich* ab – dabei kommt häufig eine *Erstattung* raus."
+   },
+   "norm": "§ 46 EStG: Veranlagung"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Dein Check",
+   "h1": "Drei Dinge,",
+   "h2": "dann bist du dran.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So gehst du vor",
+    "punkte": [
+     [
+      "Lohnsteuerbescheinigung bereitlegen"
+     ],
+     [
+      "Ausgaben des Jahres sammeln"
+     ],
+     [
+      "Erklärung machen – *nachrechnen lassen*"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Ich schick dir die *Abzugs-Checkliste für Arbeitnehmer* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

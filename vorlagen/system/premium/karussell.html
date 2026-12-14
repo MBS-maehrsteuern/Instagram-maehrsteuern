@@ -76,7 +76,7 @@ window.zeichne=(f,nr,ges)=>{
   const typ=f.typ||(nr===1?"titel":nr===ges?"cta":"inhalt");
   let h=`<div class="kicker"><i></i>${f.kicker||""}${f.chip?`<span class="chip ${f.chipRot?"rot":""}">${f.chip}</span>`:""}</div>`;
   if(typ==="cta"){
-    h+=`<h1>${f.h1||"Kommentiere"}</h1><div><span class="tool">${f.wort||"TOOL"}</span></div><div class="sub" style="margin-top:40px">${md(f.sub||"Ich schick dir die Demo per DM – *mit Beispieldaten.*")}</div>`;
+    h+=`<h1>${f.h1||"Kommentiere"}</h1><div><span class="tool"${(f.wort||"").length>7?` style="font-size:${Math.floor(170*7/f.wort.length)}px"`:""}>${f.wort||"TOOL"}</span></div><div class="sub" style="margin-top:40px">${md(f.sub||"Ich schick dir die Demo per DM – *mit Beispieldaten.*")}</div>`;
     if(f.extra)h+=`<div class="panel"><div class="text">${md(f.extra)}</div></div>`;
   }else{
     h+=`<h1>${md(f.h1)}</h1>`+(f.h2?`<h2 class="${f.h2rot?"rot":""}">${md(f.h2)}</h2>`:"")+(f.sub?`<div class="sub">${md(f.sub)}</div>`:"");

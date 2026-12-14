@@ -1,0 +1,136 @@
+{
+ "titel": "Karussell k2_018 · trennungsjahr (2027-01-03)",
+ "ausgabe": "../../../../posts/k2_018_2027-01-03_trennungsjahr",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Familie · Trennung",
+   "h1": "Getrennt im Dezember?",
+   "h2": "Es zählt *steuerlich*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Wie wirst du veranlagt?",
+    "links": {
+     "titel": "Jahr der Trennung",
+     "wert": "Zusammen",
+     "text": "Meist *noch möglich*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Ab dem Folgejahr",
+     "wert": "Einzeln",
+     "text": "Einzelveranlagung, *Steuerklasse I*.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Was heißt getrennt?",
+   "h1": "Dauernd getrennt",
+   "h2": "heißt: *kein* gemeinsames Leben.",
+   "sub": "Das Steuerjahr ist das Kalenderjahr.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das gehört dazu",
+    "punkte": [
+     [
+      "Keine gemeinsame Haushaltsführung mehr"
+     ],
+     [
+      "Mindestens ein Partner will *nicht* zurück"
+     ],
+     [
+      "Auch in derselben Wohnung möglich"
+     ]
+    ]
+   },
+   "norm": "§ 26 Abs. 1 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Im Jahr der Trennung",
+   "h1": "Noch einmal",
+   "h2": "*zusammen* veranlagen.",
+   "sub": "Wenn ihr im Jahr noch zeitweise zusammengelebt habt.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Veranlagung",
+    "spalten": [
+     "Jahr",
+     "Möglich"
+    ],
+    "zeilen": [
+     [
+      "Jahr der Trennung",
+      "zusammen oder einzeln (*Wahlrecht*)"
+     ],
+     [
+      "Folgejahr",
+      "nur *einzeln*"
+     ]
+    ]
+   },
+   "norm": "§ 26 Abs. 1 EStG · § 26a EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Die Steuerklasse",
+   "h1": "Ab dem Folgejahr:",
+   "h2": "*Klasse I*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das ändert sich",
+    "punkte": [
+     [
+      "Vorher: III/V oder IV"
+     ],
+     [
+      "Danach: beide *Klasse I*"
+     ],
+     [
+      "Mit Kind im Haushalt: *Klasse II* prüfen"
+     ],
+     [
+      "Änderung beim *Finanzamt* melden"
+     ]
+    ]
+   },
+   "norm": "§ 38b EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Dein Plan",
+   "h1": "Das machst du",
+   "h2": "*jetzt*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Vier Schritte",
+    "punkte": [
+     [
+      "Trennungsdatum *notieren*"
+     ],
+     [
+      "Steuerklasse beim Finanzamt anpassen"
+     ],
+     [
+      "Beide Veranlagungen *vergleichen*"
+     ],
+     [
+      "Unterhalt: Abzug (Realsplitting) prüfen"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "FAMILIE",
+   "sub": "Meine *Checkliste Familie & Steuern* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Freunde im Trennungsjahr."
+  }
+ ]
+}

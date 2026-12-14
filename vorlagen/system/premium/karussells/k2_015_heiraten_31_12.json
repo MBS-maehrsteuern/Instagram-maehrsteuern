@@ -1,0 +1,143 @@
+{
+ "titel": "Karussell k2_015 · heiraten_31_12 (2026-12-31)",
+ "ausgabe": "../../../../posts/k2_015_2026-12-31_heiraten_31_12",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Top-Thema Familie · Heirat",
+   "h1": "Heiraten am 31.12.?",
+   "h2": "Dann zählt das *ganze Jahr* als Ehe.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Wann ist die Hochzeit?",
+    "links": {
+     "titel": "Ehe am 31.12.2026",
+     "wert": "Ganzes Jahr",
+     "text": "Zusammenveranlagung für *2026* möglich.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Ehe am 1.1.2027",
+     "wert": "Erst 2027",
+     "text": "2026 noch *einzeln* veranlagt.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Die Regel",
+   "h1": "Ehe im Jahr?",
+   "h2": "Dann *zusammen* veranlagen.",
+   "sub": "Es zählt das Jahr – nicht, wie lange die Ehe schon besteht.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Voraussetzungen",
+    "punkte": [
+     [
+      "Beide *unbeschränkt* steuerpflichtig"
+     ],
+     [
+      "Ehe besteht im Laufe des Jahres"
+     ],
+     [
+      "Ihr lebt nicht dauernd getrennt"
+     ]
+    ]
+   },
+   "norm": "§ 26 Abs. 1 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Das Splitting",
+   "h1": "Der Vorteil gilt",
+   "h2": "*rückwirkend*.",
+   "sub": "Rückwirkend ab dem 1. Januar.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "So wird gerechnet · Demo-Zahlen",
+    "spalten": [
+     "Schritt",
+     "Beispiel"
+    ],
+    "zeilen": [
+     [
+      "Gemeinsames Einkommen",
+      "80.000 €"
+     ],
+     [
+      "Halbieren",
+      "40.000 €"
+     ],
+     [
+      "Steuer darauf berechnen",
+      "= *S*"
+     ],
+     [
+      "Verdoppeln",
+      "= *2 × S*"
+     ]
+    ]
+   },
+   "norm": "§ 32a Abs. 5 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Wann lohnt es sich?",
+   "h1": "Je größer",
+   "h2": "der *Unterschied*,",
+   "sub": "… desto größer der Splittingvorteil.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Einkommen der Partner",
+    "links": {
+     "titel": "Sehr ungleich",
+     "wert": "Großer Vorteil",
+     "text": "Einer verdient viel, einer wenig.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Etwa gleich",
+     "wert": "Kaum Vorteil",
+     "text": "Beide verdienen ähnlich viel.",
+     "art": "schlecht"
+    }
+   }
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Wichtig",
+   "h1": "Es bleibt",
+   "h2": "ein *Wahlrecht*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das solltest du wissen",
+    "punkte": [
+     [
+      "Zusammenveranlagung ist *freiwillig*"
+     ],
+     [
+      "Einzelveranlagung geht auch"
+     ],
+     [
+      "Beide Varianten *vergleichen*"
+     ],
+     [
+      "Es zählt die *standesamtliche* Trauung"
+     ]
+    ]
+   },
+   "norm": "§ 26 EStG · § 26a EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "FAMILIE",
+   "sub": "Meine *Checkliste Familie & Steuern* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Paare, die bald heiraten."
+  }
+ ]
+}

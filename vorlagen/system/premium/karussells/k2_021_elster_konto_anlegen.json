@@ -1,0 +1,124 @@
+{
+ "titel": "Karussell k2_021 · elster_konto_anlegen",
+ "ausgabe": "../../../../posts/k2_021_2027-01-06_elster_konto_anlegen",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Praxis Arbeitnehmer · ELSTER",
+   "h1": "ELSTER-Konto: Die Freischaltung",
+   "h2": "dauert *länger* als die Erklärung.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Dein Zeitplan",
+    "links": {
+     "titel": "Konto im Januar",
+     "wert": "Puffer",
+     "text": "Der Code kommt, du startest *ruhig*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Erst im Februar",
+     "wert": "Warten",
+     "text": "Ohne Code *kein Start*.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Schritte"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Registrieren",
+   "h1": "Erst online",
+   "h2": "registrieren.",
+   "sub": "Das geht in wenigen Minuten.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Du brauchst",
+    "punkte": [
+     [
+      "Name und Geburtsdatum"
+     ],
+     [
+      "Eine E-Mail-Adresse"
+     ],
+     [
+      "Deine Steuer-ID zur Hand"
+     ]
+    ]
+   },
+   "norm": "§ 87a AO: elektronische Kommunikation"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Der Engpass",
+   "h1": "Dann kommt",
+   "h2": "ein *Brief*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Aktivierungscode",
+    "gross": "Per Post",
+    "text": "Der Code kommt als Brief – das dauert *Tage*. Vorher geht nichts weiter."
+   }
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Das Zertifikat",
+   "h1": "Danach die",
+   "h2": "*Zertifikatsdatei*.",
+   "sub": "Ohne diese Datei kommst du später nicht mehr rein.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das machst du mit dem Code",
+    "punkte": [
+     [
+      "Code im Konto eingeben"
+     ],
+     [
+      "Zertifikatsdatei herunterladen"
+     ],
+     [
+      "Datei und Passwort *sicher* speichern"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Dein Zeitplan",
+   "h1": "So startest du",
+   "h2": "im Februar *ruhig*.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Zeitplan",
+    "spalten": [
+     "Wann",
+     "Was"
+    ],
+    "zeilen": [
+     [
+      "Januar",
+      "Konto anlegen"
+     ],
+     [
+      "Wenn der Brief da ist",
+      "Code eingeben, Datei sichern"
+     ],
+     [
+      "Ab Februar",
+      "Erklärung *in Ruhe* machen"
+     ]
+    ]
+   },
+   "norm": "§ 150 AO: Steuererklärung nach amtlichem Muster, meist elektronisch"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ELSTER",
+   "sub": "Ich schick dir die *Startcheckliste fürs ELSTER-Konto* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

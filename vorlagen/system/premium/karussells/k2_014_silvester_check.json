@@ -1,0 +1,129 @@
+{
+ "titel": "Karussell k2_014 · silvester_check (2026-12-30)",
+ "ausgabe": "../../../../posts/k2_014_2026-12-30_silvester_check",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Praxis Arbeitnehmer · Jahresende",
+   "h1": "Silvester-Check: 5 Dinge,",
+   "h2": "die *bis 31.12.* noch gehen.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Bezahlt wann?",
+    "links": {
+     "titel": "Bis 31.12.",
+     "wert": "2026",
+     "text": "Zählt für *dieses* Steuerjahr.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Ab 1.1.",
+     "wert": "2027",
+     "text": "Zählt erst *nächstes* Jahr.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regel"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Die Regel",
+   "h1": "Es zählt der Tag",
+   "h2": "der *Zahlung*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Letzter Zahltag für 2026",
+    "gross": "31.12.",
+    "text": "Nicht das Datum auf der Rechnung – sondern wann du *zahlst*."
+   },
+   "norm": "§ 11 Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Beispiel · Demo-Zahlen",
+   "h1": "Gleiche Rechnung,",
+   "h2": "anderes *Jahr*.",
+   "sub": "Überweise ein paar Tage vorher – das Konto muss gedeckt sein.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung vom 28.12.",
+    "spalten": [
+     "Bezahlt am",
+     "Zählt für"
+    ],
+    "zeilen": [
+     [
+      "30.12.",
+      "*2026*"
+     ],
+     [
+      "03.01.",
+      "*2027*"
+     ]
+    ]
+   },
+   "norm": "§ 11 Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Die 5 Dinge",
+   "h1": "Diese 5",
+   "h2": "kannst du *jetzt* tun.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Bis 31.12. bezahlen",
+    "punkte": [
+     [
+      "Spenden überweisen"
+     ],
+     [
+      "Beiträge zahlen (z. B. Berufsverband)"
+     ],
+     [
+      "Arbeitsmittel oder Fortbildung begleichen"
+     ],
+     [
+      "Handwerkerrechnung *per Überweisung*"
+     ],
+     [
+      "Freistellungsauftrag bei der Bank prüfen"
+     ]
+    ]
+   },
+   "norm": "§ 10b · § 9 · § 35a EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Danach",
+   "h1": "Belege",
+   "h2": "*ablegen*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Ordne dein Steuerjahr",
+    "punkte": [
+     [
+      "Rechnung und Zahlungsnachweis *zusammen* ablegen"
+     ],
+     [
+      "Spendenquittung anfordern"
+     ],
+     [
+      "Kontoauszug mit der Liste abgleichen"
+     ],
+     [
+      "Belege aufbewahren – nur *auf Anforderung* vorlegen"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Meine *Abzugs-Liste* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Kollegen."
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "titel": "Karussell k2_017 · winterdienst_35a (2027-01-02)",
+ "ausgabe": "../../../../posts/k2_017_2027-01-02_winterdienst_35a",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Zuhause · Winterdienst",
+   "h1": "Winterdienst vor der Tür:",
+   "h2": "Das Finanzamt *zahlt mit*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Rechnung 300 € · Demo-Zahlen",
+    "links": {
+     "titel": "Per Überweisung",
+     "wert": "60 €",
+     "text": "20 % *direkt von der Steuer*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Bar bezahlt",
+     "wert": "0 €",
+     "text": "Ohne Überweisung *kein* Abzug.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Was zählt",
+   "h1": "Schneeräumen",
+   "h2": "ist *haushaltsnah*.",
+   "sub": "Du musst es nicht selbst vor der eigenen Tür tun.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das zählt dazu",
+    "punkte": [
+     [
+      "Schnee räumen und streuen"
+     ],
+     [
+      "Gehweg vor dem Haus – *auch öffentlich*"
+     ],
+     [
+      "Durch Firma oder Dienstleister"
+     ]
+    ]
+   },
+   "norm": "§ 35a Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Wie viel?",
+   "h1": "20 % der Rechnung",
+   "h2": "kommen *zurück*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Steuerermäßigung, höchstens 4.000 € im Jahr",
+    "gross": "20 %",
+    "text": "Direkt von der *Steuer* abgezogen – nicht vom Einkommen."
+   },
+   "norm": "§ 35a Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Rechnung 300 €?",
+   "h2": "Deine Steuer sinkt um *60 €*.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Rechnung Winterdienst",
+      "300 €"
+     ],
+     [
+      "20 % davon",
+      "60 €"
+     ],
+     [
+      "*Weniger Steuer*",
+      "60 €"
+     ]
+    ]
+   },
+   "norm": "§ 35a Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · So klappt's",
+   "h1": "Damit das Amt",
+   "h2": "*mitspielt*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Dein Check",
+    "punkte": [
+     [
+      "Rechnung mit *Arbeitskosten* getrennt"
+     ],
+     [
+      "Per *Überweisung* zahlen – nicht bar"
+     ],
+     [
+      "Mieter: Nebenkostenabrechnung + Bescheinigung"
+     ],
+     [
+      "Belege aufbewahren"
+     ]
+    ]
+   },
+   "norm": "§ 35a Abs. 5 EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Meine *Abzugs-Liste* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Nachbarn."
+  }
+ ]
+}

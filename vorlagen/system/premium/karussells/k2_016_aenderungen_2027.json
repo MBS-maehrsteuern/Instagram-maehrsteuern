@@ -1,0 +1,126 @@
+{
+ "titel": "Karussell k2_016 · aenderungen_2027 (2027-01-01)",
+ "ausgabe": "../../../../posts/k2_016_2027-01-01_aenderungen_2027",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Mythos · Neues Jahr 2027",
+   "h1": "Neues Jahr, neue Steuern?",
+   "h2": "Was sich *2027* wirklich ändert.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Stand heute",
+    "links": {
+     "titel": "Sicher",
+     "wert": "14,60 €",
+     "text": "Mindestlohn ab *1.1.2027*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Noch offen",
+     "wert": "Wartet",
+     "text": "Grundfreibetrag & Kindergeld: *noch nicht veröffentlicht*.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Fakten"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Mindestlohn",
+   "h1": "Der Mindestlohn",
+   "h2": "steigt *2027*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Mindestlohn je Stunde ab 1.1.2027",
+    "gross": "14,60 €",
+    "text": "Vorher 13,90 € – ein *Plus von 0,70 €*."
+   },
+   "norm": "§ 1 MiLoV5"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Minijob",
+   "h1": "Der Minijob",
+   "h2": "steigt *mit*.",
+   "sub": "Im Jahr: 633 € × 12 = 7.596 €.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Schritt",
+     "Ergebnis"
+    ],
+    "zeilen": [
+     [
+      "14,60 € × 130",
+      "1.898 €"
+     ],
+     [
+      "geteilt durch 3",
+      "632,67 €"
+     ],
+     [
+      "auf volle Euro *aufgerundet*",
+      "633 € im Monat"
+     ]
+    ]
+   },
+   "norm": "§ 8 Abs. 1a SGB IV"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Noch offen",
+   "h1": "Grundfreibetrag",
+   "h2": "& Kindergeld: *abwarten*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Stand heute",
+    "punkte": [
+     [
+      "Grundfreibetrag 2027: wird noch veröffentlicht"
+     ],
+     [
+      "Kindergeld 2027: wird noch veröffentlicht"
+     ],
+     [
+      "Nur *amtliche Zahlen* zählen – keine Gerüchte"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Dein Check",
+   "h1": "Das prüfst du",
+   "h2": "im *Januar*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Kurz-Check",
+    "punkte": [
+     [
+      "Stundenlohn mindestens *14,60 €*?"
+     ],
+     [
+      "Minijob: Verdienst unter *633 €* im Monat?"
+     ],
+     [
+      "Erste Lohnabrechnung *genau lesen*"
+     ],
+     [
+      "Neue Zahlen erst glauben, wenn *amtlich*"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "LOHN",
+   "sub": "Meine *Lohn-Checkliste* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Kollegen im Minijob."
+  }
+ ]
+}

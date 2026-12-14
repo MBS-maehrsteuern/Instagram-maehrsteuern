@@ -1,0 +1,132 @@
+{
+ "titel": "Karussell k2 003 · putzhilfe_minijob (Batch 1)",
+ "ausgabe": "../../../../posts/k2_003_2026-12-19_putzhilfe_minijob",
+ "folien": [
+  {
+   "kicker": "Zuhause · Haushaltshilfe",
+   "h1": "Putzhilfe schwarz bezahlt?",
+   "h2": "Legal wird sie *billiger*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Steuer-Ermäßigung",
+    "links": {
+     "titel": "Schwarz",
+     "wert": "0 €",
+     "text": "Kein Abzug, *kein Schutz*.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Als Minijob",
+     "wert": "bis 510 €",
+     "text": "kommen als *Steuerermäßigung* zurück.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Der Weg",
+   "h1": "Anmelden statt",
+   "h2": "bar zahlen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So geht es legal",
+    "punkte": [
+     [
+      "Haushaltshilfe als *Minijob* anmelden",
+      "bei der Minijob-Zentrale"
+     ],
+     [
+      "Die Abgaben werden per *Lastschrift* eingezogen"
+     ],
+     [
+      "Am Jahresende gibt es eine *Bescheinigung*",
+      "die brauchst du für die Steuer"
+     ]
+    ]
+   },
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Was zurückkommt",
+   "h1": "20 % der Kosten,",
+   "h2": "höchstens 510 €.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Steuerermäßigung im Jahr",
+    "gross": "20 %",
+    "text": "der Kosten – höchstens *510 €* im Jahr."
+   },
+   "norm": "§ 35a Abs. 1 EStG",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Kosten 2.000 €",
+   "h2": "im Jahr.",
+   "sub": "Erst ab 2.550 € Kosten ist der Höchstbetrag erreicht.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Kosten im Jahr",
+      "2.000 €"
+     ],
+     [
+      "20 % davon",
+      "400 €"
+     ],
+     [
+      "Höchstbetrag",
+      "510 €"
+     ],
+     [
+      "*Deine Steuer sinkt um*",
+      "400 €"
+     ]
+    ]
+   },
+   "norm": "§ 35a Abs. 1 EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Gut zu wissen",
+   "h1": "Direkt von",
+   "h2": "der *Steuer* abgezogen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So wirkt es",
+    "punkte": [
+     [
+      "Die 20 % mindern *direkt die Steuer*",
+      "kein Umweg über den Steuersatz"
+     ],
+     [
+      "Eintragen in der *Steuererklärung*",
+      "Anlage Haushaltsnahe Aufwendungen"
+     ],
+     [
+      "Es hilft nur, wenn du *Steuern zahlst*"
+     ]
+    ]
+   },
+   "norm": "§ 35a Abs. 1 EStG",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Ich schick dir meine *Abzugs-Liste* für die Steuererklärung per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

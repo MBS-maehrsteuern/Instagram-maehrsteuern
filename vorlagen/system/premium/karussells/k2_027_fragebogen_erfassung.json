@@ -1,0 +1,129 @@
+{
+ "titel": "Karussell k2_027 · fragebogen_erfassung",
+ "ausgabe": "../../../../posts/k2_027_2027-01-12_fragebogen_erfassung",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Post vom Finanzamt · Gründung",
+   "h1": "Gründest du? Eine *Schätzung*",
+   "h2": "bestimmt deine Vorauszahlungen.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Beim Fragebogen",
+    "links": {
+     "titel": "Zu niedrig geschätzt",
+     "wert": "Nachzahlung",
+     "text": "Später kommt die Rechnung *auf einmal*.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Realistisch",
+     "wert": "Ruhe",
+     "text": "Vorauszahlungen *passen*.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Schritte"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Nur online",
+   "h1": "Der Fragebogen",
+   "h2": "läuft über *ELSTER*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Elektronische Übermittlung",
+    "gross": "Online",
+    "text": "Papier ist die *Ausnahme*. Dafür brauchst du ein ELSTER-Konto."
+   },
+   "norm": "§ 138 Abs. 1b AO"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Was drinsteht",
+   "h1": "Das will",
+   "h2": "das Finanzamt wissen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Typische Angaben",
+    "punkte": [
+     [
+      "Art und Beginn der Tätigkeit"
+     ],
+     [
+      "Rechtsform"
+     ],
+     [
+      "Gewinnschätzung fürs Gründungsjahr"
+     ],
+     [
+      "Kleinunternehmer ja oder nein"
+     ],
+     [
+      "Bankverbindung"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Die Schätzung",
+   "h1": "Deine Zahl",
+   "h2": "wird zur Vorauszahlung.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Was passiert",
+    "spalten": [
+     "Schätzung",
+     "Folge"
+    ],
+    "zeilen": [
+     [
+      "zu hoch",
+      "hohe Vorauszahlung, Geld fehlt"
+     ],
+     [
+      "zu niedrig",
+      "Nachzahlung am Ende"
+     ],
+     [
+      "realistisch",
+      "wenig Überraschung"
+     ]
+    ]
+   },
+   "norm": "§ 37 EStG: Vorauszahlungen"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · So gehst du vor",
+   "h1": "Gewinn ist nicht",
+   "h2": "Umsatz.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Dein Check",
+    "punkte": [
+     [
+      "Einnahmen minus Ausgaben schätzen"
+     ],
+     [
+      "Kosten *realistisch* ansetzen"
+     ],
+     [
+      "Später anpassen lassen, wenn es anders läuft"
+     ]
+    ]
+   },
+   "norm": "§ 37 Abs. 3 EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "START",
+   "sub": "Ich schick dir die *Start-Checkliste für Gründer* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

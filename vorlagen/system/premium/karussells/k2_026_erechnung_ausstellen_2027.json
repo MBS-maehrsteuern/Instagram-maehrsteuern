@@ -1,0 +1,132 @@
+{
+ "titel": "Karussell k2_026 · erechnung_ausstellen_2027",
+ "ausgabe": "../../../../posts/k2_026_2027-01-11_erechnung_ausstellen_2027",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Steuerabteilung · E-Rechnung",
+   "h1": "E-Rechnung ausstellen:",
+   "h2": "Ab welchem *Umsatz*?",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Es kommt aufs Vorjahr an",
+    "links": {
+     "titel": "Vorjahr über 800.000 €",
+     "wert": "Ab 2027",
+     "text": "Du musst *jetzt* E-Rechnungen ausstellen.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Bis 800.000 €",
+     "wert": "Ab 2028",
+     "text": "Du hast noch *ein Jahr* Zeit.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für den Zeitplan"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Ausstellen ist neu",
+   "h1": "Empfangen musst du",
+   "h2": "schon lange.",
+   "sub": "Hier geht es nur ums Ausstellen.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Zwei Pflichten",
+    "gross": "Pflicht",
+    "text": "Empfangen gilt seit 1.1.2025 für alle. Das *Ausstellen* kommt gestaffelt."
+   },
+   "norm": "§ 27 Abs. 38 UStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Der Zeitplan",
+   "h1": "Vier Etappen",
+   "h2": "bis 2028.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Wer wann",
+    "spalten": [
+     "Zeitraum",
+     "Regel"
+    ],
+    "zeilen": [
+     [
+      "bis 31.12.2026",
+      "Papier und PDF noch erlaubt"
+     ],
+     [
+      "2027, Vorjahr über 800.000 €",
+      "E-Rechnung *Pflicht*"
+     ],
+     [
+      "2027, Vorjahr bis 800.000 €",
+      "Papier und PDF noch erlaubt"
+     ],
+     [
+      "ab 1.1.2028",
+      "für alle Pflicht"
+     ]
+    ]
+   },
+   "norm": "§ 27 Abs. 38 UStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Was zählt",
+   "h1": "Ein PDF ist",
+   "h2": "keine E-Rechnung.",
+   "sub": "Gilt für Umsätze zwischen inländischen Unternehmen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Eine E-Rechnung ist",
+    "punkte": [
+     [
+      "ein strukturierter Datensatz"
+     ],
+     [
+      "maschinenlesbar"
+     ],
+     [
+      "in einem *Standardformat*"
+     ]
+    ]
+   },
+   "norm": "§ 14 UStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Deine To-dos",
+   "h1": "Vier Schritte,",
+   "h2": "bevor es teuer wird.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Dein Plan",
+    "punkte": [
+     [
+      "Vorjahresumsatz prüfen"
+     ],
+     [
+      "Rechnungsprogramm prüfen"
+     ],
+     [
+      "Testrechnung verschicken"
+     ],
+     [
+      "Archivierung klären"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "TOOL",
+   "sub": "Mein Tool zeigt zu *jeder Zahl die Quelle* – ein Klick genügt. Demo per DM.",
+   "extra": "📌 *Speichern* für dein Team · 📤 *Schick's* an die Buchhaltung."
+  }
+ ]
+}

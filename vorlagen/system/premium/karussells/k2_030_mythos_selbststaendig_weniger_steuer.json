@@ -1,0 +1,126 @@
+{
+ "titel": "Karussell k2_030 · mythos_selbststaendig_weniger_steuer",
+ "ausgabe": "../../../../posts/k2_030_2027-01-15_mythos_selbststaendig_weniger_steuer",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Mythos · Selbstständig",
+   "h1": "Selbstständig = weniger Steuern?",
+   "h2": "Der *teure* Denkfehler.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Der Unterschied",
+    "links": {
+     "titel": "Angestellt",
+     "wert": "Automatisch",
+     "text": "Der Arbeitgeber führt für dich ab.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Selbstständig",
+     "wert": "Du selbst",
+     "text": "Du zahlst und sorgst *selbst* vor.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Gründe"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Gewinn, nicht Umsatz",
+   "h1": "Versteuert wird",
+   "h2": "der *Gewinn*.",
+   "sub": "Nur die 50.000 € sind die Grundlage.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Beispiel · Demo-Zahlen",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Umsatz",
+      "80.000 €"
+     ],
+     [
+      "Ausgaben",
+      "30.000 €"
+     ],
+     [
+      "*Gewinn*",
+      "50.000 €"
+     ]
+    ]
+   },
+   "norm": "§ 2 Abs. 2 Nr. 1 EStG; § 15 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Vorauszahlungen",
+   "h1": "Das Finanzamt",
+   "h2": "will *vorher* Geld.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Vorauszahlungen",
+    "gross": "4× im Jahr",
+    "text": "Die Steuer wird *im Voraus* in Raten fällig, nicht erst mit dem Bescheid."
+   },
+   "norm": "§ 37 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Vorsorge",
+   "h1": "Das zahlt kein",
+   "h2": "Arbeitgeber mehr.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das kommt dazu",
+    "punkte": [
+     [
+      "Krankenversicherung selbst"
+     ],
+     [
+      "Rente und Vorsorge selbst"
+     ],
+     [
+      "Rücklage für die Steuer"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Ehrlich rechnen",
+   "h1": "Rechne erst *netto*,",
+   "h2": "dann entscheide.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So gehst du vor",
+    "punkte": [
+     [
+      "Gewinn realistisch schätzen"
+     ],
+     [
+      "Steuer-Rücklage einplanen"
+     ],
+     [
+      "Vorsorge einrechnen"
+     ],
+     [
+      "Dann mit dem Gehalt vergleichen"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "START",
+   "sub": "Ich schick dir die *Start-Checkliste für Selbstständige* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

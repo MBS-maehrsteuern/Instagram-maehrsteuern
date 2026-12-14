@@ -1,0 +1,130 @@
+{
+ "titel": "Karussell k2_011 · sparbuch_kind (2026-12-27)",
+ "ausgabe": "../../../../posts/k2_011_2026-12-27_sparbuch_kind",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Familie · Kinder-Sparbuch",
+   "h1": "Sparbuch fürs Kind:",
+   "h2": "Zahlt es *Steuern* auf die Zinsen?",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Zinsen im Jahr · Demo-Zahlen",
+    "links": {
+     "titel": "300 € Zinsen",
+     "wert": "0 €",
+     "text": "Unter 1.000 €: *keine* Steuer.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "1.200 € Zinsen",
+     "wert": "200 €",
+     "text": "Nur der Rest ist *steuerpflichtig*.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Das Kind zählt selbst",
+   "h1": "Dein Kind hat",
+   "h2": "einen *eigenen* Freibetrag.",
+   "sub": "Es hat eine eigene Steuer-ID.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Sparer-Pauschbetrag je Person",
+    "gross": "1.000 €",
+    "text": "Zinsen bis dahin bleiben *steuerfrei* – auch beim Kind."
+   },
+   "norm": "§ 20 Abs. 9 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Wem gehört das Geld?",
+   "h1": "Die Zinsen gehören",
+   "h2": "dem *Kind*.",
+   "sub": "Auch wenn Mama oder Papa das Konto verwalten.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So ist es richtig",
+    "punkte": [
+     [
+      "Sparbuch auf den *Namen des Kindes*"
+     ],
+     [
+      "Geld ist verschenkt – es gehört dem Kind"
+     ],
+     [
+      "Freistellungsauftrag mit der *Steuer-ID des Kindes*"
+     ]
+    ]
+   },
+   "norm": "§ 20 Abs. 1 Nr. 7 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Zinsen 1.200 €?",
+   "h2": "Nur *200 €* zählen.",
+   "sub": "Nur auf diesen Rest fällt Abgeltungsteuer an.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Zinsen im Jahr",
+      "1.200 €"
+     ],
+     [
+      "− Sparer-Pauschbetrag",
+      "1.000 €"
+     ],
+     [
+      "*Steuerpflichtig*",
+      "200 €"
+     ]
+    ]
+   },
+   "norm": "§ 20 Abs. 9 EStG · § 32d Abs. 1 EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Dein Plan",
+   "h1": "Kein Steuerfall?",
+   "h2": "*Freistellungsauftrag* geben.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das solltest du tun",
+    "punkte": [
+     [
+      "Auftrag bei der Bank für das Kind"
+     ],
+     [
+      "Mehrere Banken: Summe *nie über dem Freibetrag*"
+     ],
+     [
+      "Zu viel Steuer abgezogen? Kommt über die *Steuererklärung* zurück"
+     ],
+     [
+      "Günstigerprüfung kann Abgeltungsteuer erstatten"
+     ]
+    ]
+   },
+   "norm": "§ 32d Abs. 6 EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "FAMILIE",
+   "sub": "Meine *Checkliste Familie & Steuern* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an andere Eltern."
+  }
+ ]
+}

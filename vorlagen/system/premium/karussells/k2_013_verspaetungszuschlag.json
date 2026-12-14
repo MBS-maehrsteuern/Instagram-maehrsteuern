@@ -1,0 +1,122 @@
+{
+ "titel": "Karussell k2_013 · verspaetungszuschlag (2026-12-29)",
+ "ausgabe": "../../../../posts/k2_013_2026-12-29_verspaetungszuschlag",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Post vom Finanzamt · Verspätung",
+   "h1": "Erklärung zu spät?",
+   "h2": "Das kostet *25 € pro Monat*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Demo-Zahlen · festgesetzte Steuer 2.000 €",
+    "links": {
+     "titel": "Rechtzeitig",
+     "wert": "0 €",
+     "text": "Kein Zuschlag.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "3 Monate zu spät",
+     "wert": "75 €",
+     "text": "Mind. 25 € je *angefangenen* Monat.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Hebel 1: Verspätungszuschlag",
+   "h1": "0,25 % pro Monat,",
+   "h2": "mindestens *25 €*.",
+   "sub": "Berechnet auf die festgesetzte Steuer.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Mindestzuschlag je angefangenen Monat",
+    "gross": "25 €",
+    "text": "oder *0,25 %* der festgesetzten Steuer – was höher ist."
+   },
+   "norm": "§ 152 Abs. 5 AO"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "3 Monate zu spät.",
+   "h2": "So *teuer* wird es.",
+   "sub": "Ein *angefangener* Monat zählt voll.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Verspätungszuschlag",
+    "spalten": [
+     "Fall",
+     "Zuschlag"
+    ],
+    "zeilen": [
+     [
+      "Steuer 2.000 € · 0,25 % = 5 €",
+      "3 × *25 €* = 75 €"
+     ],
+     [
+      "Steuer 20.000 € · 0,25 % = 50 €",
+      "3 × *50 €* = 150 €"
+     ]
+    ]
+   },
+   "norm": "§ 152 Abs. 5 AO"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Hebel 2 und 3",
+   "h1": "Zwangsgeld",
+   "h2": "und *Schätzung*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Wenn du gar nicht reagierst",
+    "punkte": [
+     [
+      "Zwangsgeld: erzwingt die Abgabe – nach *Androhung*"
+     ],
+     [
+      "Schätzung: das Amt schätzt deine Zahlen – oft *höher*"
+     ]
+    ]
+   },
+   "norm": "§ 329 AO · § 162 AO"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Das hilft",
+   "h1": "Jetzt",
+   "h2": "*handeln*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Dein Plan",
+    "punkte": [
+     [
+      "Erklärung *so schnell wie möglich* abgeben"
+     ],
+     [
+      "Mehr Zeit nötig? Fristverlängerung *vorher* beantragen"
+     ],
+     [
+      "Mahnung nicht ignorieren"
+     ],
+     [
+      "Geschätzt? Einspruch einlegen und Erklärung nachreichen"
+     ]
+    ]
+   },
+   "norm": "§ 109 AO · § 347 AO"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "FRIST",
+   "sub": "Meine *Fristen-Checkliste* kommt per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an Freunde, die Fristen verschlafen."
+  }
+ ]
+}

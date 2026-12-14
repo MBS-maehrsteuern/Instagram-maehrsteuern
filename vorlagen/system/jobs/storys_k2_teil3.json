@@ -1,0 +1,95 @@
+{
+ "ausgabe": "../../posts",
+ "bilder": [
+  {
+   "vorlage": "story",
+   "datei": "k2_021_2027-01-06_elster_konto_anlegen/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Praxis Arbeitnehmer · heute 17:45",
+   "titel": "Hast du schon ein *ELSTER-Konto*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_022_2027-01-07_pendlerpauschale_38_cent/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Top-Thema Job · heute 17:45",
+   "titel": "Pendelst du mehr als *zehn Kilometer* zur Arbeit?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_023_2027-01-08_mythos_chef_zahlt_richtig/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Mythos · heute 17:45",
+   "titel": "Hast du schon mal Geld über die *Erklärung* zurückbekommen?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_024_2027-01-09_vermietung_angehoerige/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Zuhause · heute 17:45",
+   "titel": "Vermietest du an jemanden aus der *Familie*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_025_2027-01-10_weg_belege_schlagen_meinung/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Mein Weg · heute 17:45",
+   "titel": "Hast du ein *Beleg-System*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_026_2027-01-11_erechnung_ausstellen_2027/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Steuerabteilung · heute 17:45",
+   "titel": "Stellt deine Firma schon *E-Rechnungen* aus?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_027_2027-01-12_fragebogen_erfassung/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Post vom Finanzamt · heute 17:45",
+   "titel": "Planst du eine *Gründung*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_028_2027-01-13_freiberufler_oder_gewerbe/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Praxis Selbstständige · heute 17:45",
+   "titel": "Bist du *Freiberufler* oder Gewerbetreibender?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_029_2027-01-14_tierliste_absetzbar/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Top-Thema Arbeitnehmer · heute 17:45",
+   "titel": "Würdest du *Pendeln* auf Stufe S setzen?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_030_2027-01-15_mythos_selbststaendig_weniger_steuer/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Mythos · heute 17:45",
+   "titel": "Würdest du dich *selbstständig* machen?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  }
+ ]
+}

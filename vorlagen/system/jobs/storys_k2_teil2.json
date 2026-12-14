@@ -1,0 +1,95 @@
+{
+ "ausgabe": "../../posts",
+ "bilder": [
+  {
+   "vorlage": "story",
+   "datei": "k2_011_2026-12-27_sparbuch_kind/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Familie · heute 17:45",
+   "titel": "Hat dein Kind ein eigenes *Sparbuch*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_012_2026-12-28_lohnabrechnung_5zeilen/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Job · heute 17:45",
+   "titel": "Prüfst du deine *Lohnabrechnung* jeden Monat?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_013_2026-12-29_verspaetungszuschlag/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Post vom Finanzamt · heute 17:45",
+   "titel": "Hast du je eine *Mahnung* zur Erklärung bekommen?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_014_2026-12-30_silvester_check/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Praxis Arbeitnehmer · heute 17:45",
+   "titel": "Erledigst du Steuer-Dinge erst im *Januar*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_015_2026-12-31_heiraten_31_12/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Top-Thema Familie · heute 17:45",
+   "titel": "Wusstest du, dass die *Hochzeit* fürs ganze Jahr zählt?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_016_2027-01-01_aenderungen_2027/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Mythos / Humor · heute 17:45",
+   "titel": "Gilt für dich ab Januar ein neuer *Lohn*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_017_2027-01-02_winterdienst_35a/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Zuhause · heute 17:45",
+   "titel": "Schippst du oder *zahlst* du jemanden?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_018_2027-01-03_trennungsjahr/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Familie · heute 17:45",
+   "titel": "Kennst du jemanden im *Trennungsjahr*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_019_2027-01-04_neuer_job_elstam/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Job · heute 17:45",
+   "titel": "Startest du dieses Jahr in einen neuen *Job*?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  },
+  {
+   "vorlage": "story",
+   "datei": "k2_020_2027-01-05_gewst_zwei_briefe/story_janein.png",
+   "typ": "antwort",
+   "kicker": "Post vom Finanzamt · heute 17:45",
+   "titel": "Kennst du den *Hebesatz* deiner Gemeinde?",
+   "text": "Mehr dazu im Karussell heute um 17:45.",
+   "antwort": "Tipp unten auf ein Emoji:\n👏 = ja · 😮 = nein"
+  }
+ ]
+}

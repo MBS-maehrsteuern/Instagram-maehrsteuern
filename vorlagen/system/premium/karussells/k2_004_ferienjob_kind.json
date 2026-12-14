@@ -1,0 +1,145 @@
+{
+ "titel": "Karussell k2 004 · ferienjob_kind (Batch 1)",
+ "ausgabe": "../../../../posts/k2_004_2026-12-20_ferienjob_kind",
+ "folien": [
+  {
+   "kicker": "Familie · Ferienjob",
+   "h1": "Kind jobbt in den Ferien:",
+   "h2": "Zahlt es *Steuern*?",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Ferienjob",
+    "links": {
+     "titel": "Das Kind",
+     "wert": "Meist frei",
+     "text": "Bei kleinem Lohn oft *keine Lohnsteuer*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Die Eltern",
+     "wert": "Kindergeld",
+     "text": "In der *Erstausbildung* egal, was das Kind verdient.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Details",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Lohnsteuer",
+   "h1": "Kleiner Lohn,",
+   "h2": "oft keine Steuer.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Beim Ferienjob",
+    "spalten": [
+     "Frage",
+     "Antwort"
+    ],
+    "zeilen": [
+     [
+      "Wer rechnet?",
+      "der Arbeitgeber"
+     ],
+     [
+      "Was braucht er?",
+      "Steuer-ID und Geburtsdatum"
+     ],
+     [
+      "Bei kleinem Lohn?",
+      "oft *0 €* Lohnsteuer"
+     ]
+    ]
+   },
+   "norm": "§ 39b EStG",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Kurzer Job",
+   "h1": "Kurz gejobbt,",
+   "h2": "pauschal versteuert.",
+   "sub": "Dann trägt meist der *Arbeitgeber* die pauschale Steuer.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Pauschal möglich, wenn",
+    "spalten": [
+     "Grenze",
+     "Wert"
+    ],
+    "zeilen": [
+     [
+      "Dauer",
+      "höchstens 18 Arbeitstage am Stück"
+     ],
+     [
+      "Lohn je Arbeitstag",
+      "im Schnitt höchstens 150 €"
+     ],
+     [
+      "Stundenlohn",
+      "höchstens 19 €"
+     ]
+    ]
+   },
+   "norm": "§ 40a Abs. 1 S. 2, Abs. 4 Nr. 1 EStG",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Kindergeld",
+   "h1": "Das Kindergeld",
+   "h2": "bleibt.",
+   "sub": "In der Erstausbildung zählt der *Verdienst* des Kindes nicht.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Es läuft weiter, wenn",
+    "punkte": [
+     [
+      "Das Kind in *Schule oder Erstausbildung* ist"
+     ],
+     [
+      "Es unter der *Altersgrenze* liegt"
+     ],
+     [
+      "Der Ferienjob ändert *nichts* daran"
+     ]
+    ]
+   },
+   "norm": "§ 32 Abs. 4 EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Stolperfallen",
+   "h1": "Drei Fälle,",
+   "h2": "in denen du hinschauen musst.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Vorsicht bei",
+    "punkte": [
+     [
+      "*Zweitausbildung*",
+      "dann zählt die Erwerbstätigkeit mit"
+     ],
+     [
+      "*Mehrere Jobs* im Jahr",
+      "der Lohn wird zusammengerechnet"
+     ],
+     [
+      "Doch Lohnsteuer abgezogen?",
+      "Steuererklärung des Kindes holt sie *zurück*"
+     ]
+    ]
+   },
+   "norm": "§ 32 Abs. 4 EStG",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "FAMILIE",
+   "sub": "Ich schick dir meine *Familien-Checkliste*: Ferienjob, Kindergeld und Steuer-ID.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

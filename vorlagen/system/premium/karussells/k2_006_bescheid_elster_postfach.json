@@ -1,0 +1,120 @@
+{
+ "titel": "Karussell k2 006 · bescheid_elster_postfach (Batch 1)",
+ "ausgabe": "../../../../posts/k2_006_2026-12-22_bescheid_elster_postfach",
+ "folien": [
+  {
+   "kicker": "Post vom Finanzamt · ELSTER",
+   "h1": "Bescheid im Postfach:",
+   "h2": "Die Frist läuft *schon*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "ELSTER-Postfach",
+    "links": {
+     "titel": "Du öffnest nicht",
+     "wert": "Frist läuft",
+     "text": "Ab dem *4. Tag* gilt der Bescheid als bekannt.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Du schaust rein",
+     "wert": "Zeit",
+     "text": "Mehr Zeit für *Prüfung* und Einspruch.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Die Regel",
+   "h1": "Am 4. Tag",
+   "h2": "gilt er als bekannt.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Bekanntgabe",
+    "gross": "4. Tag",
+    "text": "nach der *Benachrichtigung* – egal, ob du ihn schon gelesen hast."
+   },
+   "norm": "§ 122a Abs. 4 AO",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Dann läuft",
+   "h1": "Ein Monat",
+   "h2": "für den Einspruch.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Einspruchsfrist",
+    "gross": "1 Monat",
+    "text": "ab Bekanntgabe. Eine *Ausschlussfrist* – sie lässt sich nicht verlängern."
+   },
+   "norm": "§ 355 Abs. 1 AO",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Rechenbeispiel · Demo-Daten",
+   "h1": "Mail am 10.12.,",
+   "h2": "Frist bis 14.1.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Fristen",
+    "spalten": [
+     "Schritt",
+     "Datum"
+    ],
+    "zeilen": [
+     [
+      "Benachrichtigung",
+      "10.12.2026"
+     ],
+     [
+      "Bekannt gegeben (4. Tag)",
+      "14.12.2026"
+     ],
+     [
+      "*Einspruch bis*",
+      "14.01.2027"
+     ]
+    ]
+   },
+   "norm": "§ 122a Abs. 4 AO · § 355 Abs. 1 AO",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Dein Check",
+   "h1": "Postfach",
+   "h2": "*regelmäßig* ansehen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So verpasst du nichts",
+    "punkte": [
+     [
+      "E-Mail-Benachrichtigung *anschalten*"
+     ],
+     [
+      "Einmal pro Woche ins Postfach schauen"
+     ],
+     [
+      "Frist sofort im *Kalender* eintragen",
+      "Bekanntgabe plus 1 Monat"
+     ],
+     [
+      "Fristende am Wochenende?",
+      "dann zählt der *nächste Werktag*"
+     ]
+    ]
+   },
+   "norm": "§ 108 Abs. 3 AO",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "FRIST",
+   "sub": "Ich schick dir meine *Fristen-Liste*: Bekanntgabe, Einspruch, Wochenende.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

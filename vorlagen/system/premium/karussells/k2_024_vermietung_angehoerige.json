@@ -1,0 +1,132 @@
+{
+ "titel": "Karussell k2_024 · vermietung_angehoerige",
+ "ausgabe": "../../../../posts/k2_024_2027-01-09_vermietung_angehoerige",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Zuhause · Vermietung an Angehörige",
+   "h1": "Wohnung an die Tochter?",
+   "h2": "Ab *66 %* bleibt der Abzug.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Miete im Verhältnis zur ortsüblichen",
+    "gross": "66 %",
+    "text": "Ab zwei Dritteln der ortsüblichen Miete: voller *Werbungskostenabzug*."
+   },
+   "wisch": "Wisch für die Stufen"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Der Maßstab",
+   "h1": "Verglichen wird mit der",
+   "h2": "*ortsüblichen* Miete.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das heißt",
+    "punkte": [
+     [
+      "Vergleich mit gleichartigen Wohnungen vor Ort"
+     ],
+     [
+      "Nicht dein Wunschpreis zählt"
+     ],
+     [
+      "Den Vergleich *schriftlich* festhalten"
+     ]
+    ]
+   },
+   "norm": "§ 21 Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Drei Stufen",
+   "h1": "Je niedriger die Miete,",
+   "h2": "desto *strenger*.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Anteil an der ortsüblichen Miete",
+    "spalten": [
+     "Anteil",
+     "Folge"
+    ],
+    "zeilen": [
+     [
+      "ab 66 %",
+      "voller Abzug"
+     ],
+     [
+      "50 % bis unter 66 %",
+      "Prüfung der Totalüberschussprognose"
+     ],
+     [
+      "unter 50 %",
+      "Aufteilung: nur anteiliger Abzug"
+     ]
+    ]
+   },
+   "norm": "§ 21 Abs. 2 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Ortsüblich 800 €,",
+   "h2": "Miete nur 360 €.",
+   "sub": "Bei 600 € Miete (75 %) wäre der volle Abzug möglich.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung bei 6.000 € Kosten im Jahr",
+    "spalten": [
+     "Schritt",
+     "Ergebnis"
+    ],
+    "zeilen": [
+     [
+      "360 € von 800 €",
+      "45 %"
+     ],
+     [
+      "unter 50 %",
+      "aufteilen"
+     ],
+     [
+      "45 % von 6.000 €",
+      "*2.700 €* abziehbar"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · So sicherst du dich ab",
+   "h1": "Vier Dinge,",
+   "h2": "die helfen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Dein Check",
+    "punkte": [
+     [
+      "Mietvertrag, am besten schriftlich"
+     ],
+     [
+      "Miete wirklich überweisen"
+     ],
+     [
+      "Ortsübliche Miete belegen"
+     ],
+     [
+      "Prozentwert jedes Jahr prüfen"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "VERMIETUNG",
+   "sub": "Ich schick dir die *Checkliste zur Vermietung* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

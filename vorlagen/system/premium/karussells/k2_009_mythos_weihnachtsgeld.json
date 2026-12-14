@@ -1,0 +1,135 @@
+{
+ "titel": "Karussell k2 009 · mythos_weihnachtsgeld (Batch 1)",
+ "ausgabe": "../../../../posts/k2_009_2026-12-25_mythos_weihnachtsgeld",
+ "folien": [
+  {
+   "kicker": "Mythos · Weihnachtsgeld",
+   "h1": "Weihnachtsgeld höher besteuert?",
+   "h2": "Stimmt *nicht*.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Mythos oder Wahrheit",
+    "links": {
+     "titel": "Der Mythos",
+     "wert": "Eigener Satz",
+     "text": "Weihnachtsgeld hat einen *Sondersteuersatz*.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Die Wahrheit",
+     "wert": "Normaler Lohn",
+     "text": "Es zählt zum *Jahreslohn* wie jedes Gehalt.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Erklärung",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Was es ist",
+   "h1": "Ein sonstiger Bezug,",
+   "h2": "kein Sonderfall.",
+   "sub": "Einmalzahlungen gehören zum *Jahreslohn*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Gleiches Prinzip",
+    "punkte": [
+     [
+      "Weihnachts- und Urlaubsgeld"
+     ],
+     [
+      "Bonus und Prämie"
+     ],
+     [
+      "Alles, was *einmalig* gezahlt wird"
+     ]
+    ]
+   },
+   "norm": "§ 39b Abs. 3 EStG",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Wie abgezogen wird",
+   "h1": "So rechnet",
+   "h2": "der Arbeitgeber.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Beim Weihnachtsgeld",
+    "punkte": [
+     [
+      "Jahreslohn *ohne* Bonus hochrechnen"
+     ],
+     [
+      "Jahreslohn *mit* Bonus hochrechnen"
+     ],
+     [
+      "Der *Unterschied* ist der Abzug dafür"
+     ]
+    ]
+   },
+   "norm": "§ 39b Abs. 3 EStG",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Warum es mehr wirkt",
+   "h1": "Der Zuschlag trifft",
+   "h2": "den *höheren* Satz.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Darum wirkt es höher",
+    "punkte": [
+     [
+      "Zusätzlicher Lohn trifft den *höheren Steuersatz*"
+     ],
+     [
+      "Jede Gehaltserhöhung wirkt *genauso*"
+     ],
+     [
+      "Netto bleibt trotzdem *mehr* als vorher"
+     ]
+    ]
+   },
+   "norm": "§ 32a EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Beispiel · Demo-Zahlen",
+   "h1": "Am Jahresende",
+   "h2": "zählt die *Summe*.",
+   "sub": "Egal, in welchem Monat gezahlt wird: Die *Erklärung* gleicht aus.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "Gehalt, 12 Monate",
+      "36.000 €"
+     ],
+     [
+      "Weihnachtsgeld",
+      "2.000 €"
+     ],
+     [
+      "*Die Steuer richtet sich nach*",
+      "38.000 €"
+     ]
+    ]
+   },
+   "norm": "§ 39b Abs. 3 EStG · § 25 EStG",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "LOHN",
+   "sub": "Ich schick dir meine *Lohn-Liste*: Feier, Gesundheit und Weihnachtsgeld.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "titel": "Karussell k2_022 · pendlerpauschale_38_cent",
+ "ausgabe": "../../../../posts/k2_022_2027-01-07_pendlerpauschale_38_cent",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Top-Thema Job · Pendeln",
+   "h1": "Du pendelst zur Arbeit?",
+   "h2": "*38 Cent* ab Kilometer 1.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Entfernungspauschale",
+    "gross": "0,38 €",
+    "text": "je Entfernungskilometer – ab dem *ersten* Kilometer."
+   },
+   "wisch": "Wisch für die Rechnung"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Nur der einfache Weg",
+   "h1": "Der Hinweg zählt,",
+   "h2": "nicht hin und zurück.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "So wird gezählt",
+    "gross": "1× Weg",
+    "text": "Du zählst die *kürzeste Strecke* zur Arbeit – einmal pro Arbeitstag."
+   },
+   "norm": "§ 9 Abs. 1 S. 3 Nr. 4 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "15 km, 220 Tage:",
+   "h2": "das kommt raus.",
+   "sub": "Hier liegst du knapp *über* der Pauschale.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "15 km × 0,38 €",
+      "5,70 € je Tag"
+     ],
+     [
+      "5,70 € × 220 Tage",
+      "*1.254 €*"
+     ],
+     [
+      "Pauschale ohnehin",
+      "1.230 €"
+     ]
+    ]
+   },
+   "norm": "§ 9 Abs. 1 S. 3 Nr. 4, § 9a EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Die Obergrenze",
+   "h1": "Im Jahr gilt",
+   "h2": "eine Grenze.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Höchstbetrag",
+    "gross": "4.500 €",
+    "text": "im Jahr. Wer mit dem *Auto* fährt, darf mehr ansetzen."
+   },
+   "norm": "§ 9 Abs. 1 S. 3 Nr. 4 EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Wo du es einträgst",
+   "h1": "Nur Tage,",
+   "h2": "an denen du *fährst*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "In der Erklärung (Anlage N)",
+    "punkte": [
+     [
+      "Einfache Entfernung in km"
+     ],
+     [
+      "Anzahl der Arbeitstage im Büro"
+     ],
+     [
+      "Tage im Homeoffice *nicht* mitzählen"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Ich schick dir die *Abzugs-Checkliste für Arbeitnehmer* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

@@ -3661,11 +3661,11 @@
       "video": "reel.mp4",
       "titelbild": "titelbild.png",
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "pausiert",
       "stimme": true,
       "hook": "zahl",
       "begleit": false,
-      "hinweis": "14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-13 → 2026-12-11 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-12-04 → 2027-01-13 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-11-30 → 2026-12-04 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (122_lofi_hiphop, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-14. · 25.10. nachm.: 1 Reel + 1 Karussell pro Tag bis 08.11. (Loris), jetzt 2026-11-08 17:45. · 25.10. ~12:30: Reihenfolge nach Wochentag/Stimmung neu (Loris), jetzt 2026-11-02 11:45. · 25.10.: volle Freigabe Loris (Premium-Look mit Stimme), Raster 2026-11-02 11:45. · 24.10.: mit Loris' Stimme (Aufnahme 21.10.) neu gebaut nach Wissen 24.10. (Hook ab Frame 1, Bau schnitt/p32_reel_stimme_bauen.py, Vorschau vorschau_stimme.png), alte Fassung reel_ohne_stimme.mp4. Wartet auf go. · 14.10. Nachtlauf: aus Bibliothek (R3 gegengelesen), Reel ohne Stimme 14,6 s (Titelbild reel_mindeststeuer + 3 Karten nach karussell/mindeststeuer + Abspann TOOL), Musik 12_pop_electronic. Schnitt: vorlagen/system/schnitt/p32_reel_mindeststeuer.json",
+      "hinweis": "14.12.: pausiert bis zur Ton-Abnahme durch Loris; Slot geht an Karussell-Batch 1. 14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-13 → 2026-12-11 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-12-04 → 2027-01-13 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-11-30 → 2026-12-04 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (122_lofi_hiphop, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-14. · 25.10. nachm.: 1 Reel + 1 Karussell pro Tag bis 08.11. (Loris), jetzt 2026-11-08 17:45. · 25.10. ~12:30: Reihenfolge nach Wochentag/Stimmung neu (Loris), jetzt 2026-11-02 11:45. · 25.10.: volle Freigabe Loris (Premium-Look mit Stimme), Raster 2026-11-02 11:45. · 24.10.: mit Loris' Stimme (Aufnahme 21.10.) neu gebaut nach Wissen 24.10. (Hook ab Frame 1, Bau schnitt/p32_reel_stimme_bauen.py, Vorschau vorschau_stimme.png), alte Fassung reel_ohne_stimme.mp4. Wartet auf go. · 14.10. Nachtlauf: aus Bibliothek (R3 gegengelesen), Reel ohne Stimme 14,6 s (Titelbild reel_mindeststeuer + 3 Karten nach karussell/mindeststeuer + Abspann TOOL), Musik 12_pop_electronic. Schnitt: vorlagen/system/schnitt/p32_reel_mindeststeuer.json",
       "trichter": "unten",
       "musik": "122_lofi_hiphop.mp3"
     },
@@ -3677,11 +3677,11 @@
       "video": "reel.mp4",
       "titelbild": "titelbild.png",
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "pausiert",
       "stimme": true,
       "hook": "fall",
       "begleit": false,
-      "hinweis": "14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-14 → 2026-12-12 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-12-05 → 2027-01-14 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-12-03 → 2026-12-05 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (115_marimba_corporate, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-16. · 25.10. nachm.: 1 Reel + 1 Karussell pro Tag bis 08.11. (Loris), jetzt 2026-11-07 17:45. · 25.10. ~12:30: Reihenfolge nach Wochentag/Stimmung neu (Loris), jetzt 2026-11-02 17:45. · 25.10.: volle Freigabe Loris (Premium-Look mit Stimme), Raster 2026-11-01 11:45. · 24.10.: mit Loris' Stimme (Aufnahme 21.10.) neu gebaut nach Wissen 24.10. (Hook ab Frame 1, Bau schnitt/p33_reel_stimme_bauen.py, Vorschau vorschau_stimme.png), alte Fassung reel_ohne_stimme.mp4. Wartet auf go. · 24.10.: auf Mo 26.10. getauscht mit Bewirtung (go Loris), Umbau nach Wissen 24.10. offen. · 14.10. Nachtlauf: aus Bibliothek (R4 gegengelesen), Reel ohne Stimme 14,4 s (3 Normen als Formel: § 8 Nr. 1 GewStG, § 4 Abs. 5 S. 1 Nr. 1 EStG, § 8b Abs. 5 KStG; Abspann abspann_paragraf; Titelbild neu mit „Drei Normen“ statt „Fünf“). Raster Sa mittags = Stimme → Abweichung (keine Aufnahme). Schnitt: vorlagen/system/schnitt/p33_reel_paragraf_formel.json · 26.10. abends: Trichter-Mix (Wissen 21, Ziel Follower) → 2026-12-03.",
+      "hinweis": "14.12.: pausiert bis zur Ton-Abnahme durch Loris; Slot geht an Karussell-Batch 1. 14.11.: Loris „Go … alles umsetzen“ – vorgezogen 2027-01-14 → 2026-12-12 (Insider/Fertiges statt Offensive). · 07.11.: umgeplant 2026-12-05 → 2027-01-14 (Content-Offensive zuerst, Loris: höchster Zielgruppen-Match zuerst). · 06.11.: umgeplant 2026-12-03 → 2026-12-05 (Loris „Go“: Insider-Themen zuerst, Zielgruppe jetzt 54 % Frauen, 35–54 J.; GmbH/Excel nach hinten). · 30.10.: Musik neu (115_marimba_corporate, hell/rhythmisch – Loris: keine düstere Musik), einmalig neu abgemischt. · 26.10. abends: Reihenfolge Insider-Serie zuerst (Loris). · 25.10. nachm.: Takt 1 Beitrag/Tag 17:45, Reels täglich, Karussell Mi+So (Loris nach Auswertung), jetzt 2026-11-16. · 25.10. nachm.: 1 Reel + 1 Karussell pro Tag bis 08.11. (Loris), jetzt 2026-11-07 17:45. · 25.10. ~12:30: Reihenfolge nach Wochentag/Stimmung neu (Loris), jetzt 2026-11-02 17:45. · 25.10.: volle Freigabe Loris (Premium-Look mit Stimme), Raster 2026-11-01 11:45. · 24.10.: mit Loris' Stimme (Aufnahme 21.10.) neu gebaut nach Wissen 24.10. (Hook ab Frame 1, Bau schnitt/p33_reel_stimme_bauen.py, Vorschau vorschau_stimme.png), alte Fassung reel_ohne_stimme.mp4. Wartet auf go. · 24.10.: auf Mo 26.10. getauscht mit Bewirtung (go Loris), Umbau nach Wissen 24.10. offen. · 14.10. Nachtlauf: aus Bibliothek (R4 gegengelesen), Reel ohne Stimme 14,4 s (3 Normen als Formel: § 8 Nr. 1 GewStG, § 4 Abs. 5 S. 1 Nr. 1 EStG, § 8b Abs. 5 KStG; Abspann abspann_paragraf; Titelbild neu mit „Drei Normen“ statt „Fünf“). Raster Sa mittags = Stimme → Abweichung (keine Aufnahme). Schnitt: vorlagen/system/schnitt/p33_reel_paragraf_formel.json · 26.10. abends: Trichter-Mix (Wissen 21, Ziel Follower) → 2026-12-03.",
       "trichter": "unten",
       "musik": "115_marimba_corporate.mp3"
     },
@@ -4057,8 +4057,8 @@
       "bilder": [
         "story_janein.png"
       ],
-      "status": "freigegeben",
-      "hinweis": "18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json)."
+      "status": "pausiert",
+      "hinweis": "14.12.: pausiert bis zur Ton-Abnahme durch Loris; Slot geht an Karussell-Batch 1. 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json)."
     },
     {
       "id": "33-story-janein",
@@ -4068,8 +4068,8 @@
       "bilder": [
         "story_janein.png"
       ],
-      "status": "freigegeben",
-      "hinweis": "18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json)."
+      "status": "pausiert",
+      "hinweis": "14.12.: pausiert bis zur Ton-Abnahme durch Loris; Slot geht an Karussell-Batch 1. 18.11.: Loris „Storys … wieder auf Autopilot“ – Ja/Nein-Teaser mit Ein-Tipp-Reaktion (👏/😮) zum Feed-Beitrag des Tages (Job vorlagen/system/jobs/storys_janein_2026-11-18.json)."
     },
     {
       "id": "59-story-janein",
@@ -4116,6 +4116,936 @@
       "link": "https://www.instagram.com/p/DgamQMhINYz/",
       "veroeffentlicht_am": "2026-12-01 19:14",
       "erster_kommentar_id": "17957447643302895"
+    },
+    {
+      "id": "k2-001-story-janein",
+      "zeit": "2026-12-15 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_001_2026-12-15_vorlaeufig_vermerk",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-001-karussell-vorlaeufig_vermerk",
+      "zeit": "2026-12-15 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_001_2026-12-15_vorlaeufig_vermerk",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 165 Abs. 1, 2 AO (Vorläufigkeit, Änderung von Amts wegen), § 164 AO (Vorbehalt), § 355 Abs. 1 AO (Einspruchsfrist 1 Monat, Rechtsstand ao.einspruch.frist_monate). Keine konkreten Vermerk-Themen genannt, weil BMF-Liste nicht geprüft."
+    },
+    {
+      "id": "k2-002-story-janein",
+      "zeit": "2026-12-16 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_002_2026-12-16_weihnachtsfeier_freibetrag",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-002-karussell-weihnachtsfeier_freibetrag",
+      "zeit": "2026-12-16 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_002_2026-12-16_weihnachtsfeier_freibetrag",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 19 Abs. 1 S. 1 Nr. 1a EStG: 110 € je Teilnehmer, max. 2 Veranstaltungen (Gesicherte Werte, Brief); Gesamtkosten inkl. USt geteilt durch Teilnehmer (R 19.5 LStR, nicht im Rechtsstand); Pauschalierung § 40 Abs. 2 S. 1 Nr. 2 EStG ohne Satz genannt. Rechnung 6.000/40=150, 150-110=40."
+    },
+    {
+      "id": "k2-003-story-janein",
+      "zeit": "2026-12-19 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_003_2026-12-19_putzhilfe_minijob",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-003-karussell-putzhilfe_minijob",
+      "zeit": "2026-12-19 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_003_2026-12-19_putzhilfe_minijob",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 35a Abs. 1 EStG: 20 %, max. 510 € (Gesicherte Werte). Rechnung 2.000*20 %=400; 510/0,2=2.550. Bescheinigung der Minijob-Zentrale: Fachwissen, nicht im Rechtsstand."
+    },
+    {
+      "id": "k2-004-story-janein",
+      "zeit": "2026-12-20 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_004_2026-12-20_ferienjob_kind",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-004-karussell-ferienjob_kind",
+      "zeit": "2026-12-20 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_004_2026-12-20_ferienjob_kind",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 40a Abs. 1 S. 2 und Abs. 4 Nr. 1 EStG (18 Tage, 150 €/Tag, 19 €/h: Rechtsstand lst.pauschal.kurzfristig_grenzen); § 32 Abs. 4 EStG Erstausbildung ohne Einkommensgrenze (Altersgrenze bewusst nicht genannt); Zahl der Lohnsteuer-Freigrenze nicht genannt. Folie 1: beide Seiten 'gut'."
+    },
+    {
+      "id": "k2-005-story-janein",
+      "zeit": "2026-12-21 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_005_2026-12-21_gesundheit_600",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-005-karussell-gesundheit_600",
+      "zeit": "2026-12-21 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_005_2026-12-21_gesundheit_600",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 3 Nr. 34 EStG: 600 € je Kalenderjahr (Gesicherte Werte); Zusätzlichkeit § 8 Abs. 4 EStG (Fachwissen); Zertifizierung für externe Kurse (§ 20/20b SGB V) vereinfacht. Hinweis: gilt auch 2027 mit 600 €, im Plan aber 'noch 2026' wegen Jahresende."
+    },
+    {
+      "id": "k2-006-story-janein",
+      "zeit": "2026-12-22 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_006_2026-12-22_bescheid_elster_postfach",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-006-karussell-bescheid_elster_postfach",
+      "zeit": "2026-12-22 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_006_2026-12-22_bescheid_elster_postfach",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 122a Abs. 4 AO 4. Tag und § 355 Abs. 1 AO 1 Monat (Rechtsstand ao.bekanntgabe.elektronisch_tage, ao.einspruch.frist_monate); § 108 Abs. 3 AO Wochenende. Demo: 10.12.2026 Do + 4 = 14.12. Mo; +1 Monat = 14.01.2027 Do. Hinweis Rechtsstand: § 122a n. F. (Opt-out) ab 2027, Vier-Tage-Fiktion unverändert."
+    },
+    {
+      "id": "k2-007-story-janein",
+      "zeit": "2026-12-23 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_007_2026-12-23_steuer_ordner_2026",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-007-karussell-steuer_ordner_2026",
+      "zeit": "2026-12-23 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_007_2026-12-23_steuer_ordner_2026",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: Belegvorhaltepflicht ab VZ 2017, § 150 Abs. 7 AO (Absatz-Nummer aus Themenplan übernommen, nicht im Rechtsstand: bitte prüfen); keine Aufbewahrungsfristen genannt; 7 Fächer sind eigene Gliederung, § 35a Rechnung+Überweisung (Abs. 5 S. 3)."
+    },
+    {
+      "id": "k2-008-story-janein",
+      "zeit": "2026-12-24 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_008_2026-12-24_kundengeschenke_50",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-008-karussell-kundengeschenke_50",
+      "zeit": "2026-12-24 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_008_2026-12-24_kundengeschenke_50",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "unten",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 4 Abs. 5 S. 1 Nr. 1 EStG 50 € Freigrenze (Rechtsstand abzug.geschenk.grenze); § 37b Abs. 1 EStG 30 %, 10.000 € (Rechtsstand lst.pauschal.sachzuwendung*). UNSICHER: Pauschalsteuer ändert NICHTS am Abzugsverbot (BMF-Schreiben zu § 37b, nicht gelesen); Satz 'Schenker übernimmt Steuer des Empfängers' nach Fachwissen."
+    },
+    {
+      "id": "k2-009-story-janein",
+      "zeit": "2026-12-25 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_009_2026-12-25_mythos_weihnachtsgeld",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-009-karussell-mythos_weihnachtsgeld",
+      "zeit": "2026-12-25 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_009_2026-12-25_mythos_weihnachtsgeld",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 39b Abs. 3 EStG (sonstige Bezüge: Differenz Jahresarbeitslohn mit/ohne Bezug), § 32a EStG Progression, Veranlagung § 25 EStG. Keine Steuerwerte; Demo-Summe 36.000+2.000=38.000. Formulierung 'Erklärung gleicht aus' wie im Plan, gilt nur bei Veranlagung (nicht bei jedem Arbeitnehmer Pflicht)."
+    },
+    {
+      "id": "k2-010-story-janein",
+      "zeit": "2026-12-26 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_010_2026-12-26_gold_haltefrist",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-010-karussell-gold_haltefrist",
+      "zeit": "2026-12-26 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_010_2026-12-26_gold_haltefrist",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 23 Abs. 1 S. 1 Nr. 2 EStG 1 Jahr, § 23 Abs. 1 S. 3 EStG Besitzzeit Schenker (Gesicherte Werte); Erblasser nach S. 3 (Fachwissen); Freigrenze und Verlustverrechnung nur qualitativ. Demo: Kauf 10.05.2024, Frist bis 10.05.2025, verkaufbar ab 11.05.2025 (Fristberechnung §§ 187/188 BGB analog, bitte prüfen)."
+    },
+    {
+      "id": "k2-011-story-janein",
+      "zeit": "2026-12-27 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_011_2026-12-27_sparbuch_kind",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-011-karussell-sparbuch_kind",
+      "zeit": "2026-12-27 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_011_2026-12-27_sparbuch_kind",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 20 Abs. 9 S. 1 EStG Sparer-Pauschbetrag 1.000 € (Rechtsstand est.sparer_pauschbetrag), § 32d EStG (Abgeltungsteuer, kein Prozentsatz genannt, da nicht im Rechtsstand), § 32d Abs. 6 Günstigerprüfung. Rechenbeispiel 1.200 − 1.000 = 200 € steuerpflichtig (Demo-Zahlen)."
+    },
+    {
+      "id": "k2-012-story-janein",
+      "zeit": "2026-12-28 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_012_2026-12-28_lohnabrechnung_5zeilen",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-012-karussell-lohnabrechnung_5zeilen",
+      "zeit": "2026-12-28 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_012_2026-12-28_lohnabrechnung_5zeilen",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 39 EStG (Lohnsteuerabzugsmerkmale/ELStAM, Änderung durch Finanzamt), § 41c EStG (Änderung des Lohnsteuerabzugs durch den Arbeitgeber), § 8 Abs. 2 S. 11 EStG Sachbezug-Freigrenze 50 €/Monat (Rechtsstand lst.sachbezug.freigrenze_monat). Formulierung zur Rückwirkung bewusst allgemein (nach Lohnsteuerbescheinigung nur Steuererklärung)."
+    },
+    {
+      "id": "k2-013-story-janein",
+      "zeit": "2026-12-29 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_013_2026-12-29_verspaetungszuschlag",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-013-karussell-verspaetungszuschlag",
+      "zeit": "2026-12-29 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_013_2026-12-29_verspaetungszuschlag",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 152 Abs. 5 AO (0,25 % der festgesetzten Steuer, mind. 25 € je angefangenen Monat – gesicherter Wert), § 329 AO Zwangsgeld, § 162 AO Schätzung, § 109 AO Fristverlängerung, § 347 AO Einspruch. Beispiele: 2.000 € → 5 € < 25 € → 3 × 25 = 75 €; 20.000 € → 50 € → 3 × 50 = 150 € (Demo-Zahlen). Höhe des Zwangsgelds bewusst nicht genannt."
+    },
+    {
+      "id": "k2-014-story-janein",
+      "zeit": "2026-12-30 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_014_2026-12-30_silvester_check",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-014-karussell-silvester_check",
+      "zeit": "2026-12-30 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_014_2026-12-30_silvester_check",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 11 Abs. 2 EStG (Abflussprinzip: Zahlungstag zählt), § 10b EStG Spenden, § 9 EStG Werbungskosten, § 35a EStG Zahlung per Überweisung. Keine Beträge genannt. Ausnahme regelmäßig wiederkehrende Ausgaben (§ 11 Abs. 2 S. 2) bewusst weggelassen."
+    },
+    {
+      "id": "k2-015-story-janein",
+      "zeit": "2026-12-31 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_015_2026-12-31_heiraten_31_12",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-015-karussell-heiraten_31_12",
+      "zeit": "2026-12-31 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_015_2026-12-31_heiraten_31_12",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 26 Abs. 1 EStG (Zusammenveranlagung, wenn die Ehe im VZ besteht), § 26a Einzelveranlagung als Wahlrecht, § 32a Abs. 5 EStG Splittingverfahren (halbieren, Steuer berechnen, verdoppeln). Keine Euro-Beträge für die Steuer (Demo nur Rechenweg)."
+    },
+    {
+      "id": "k2-016-story-janein",
+      "zeit": "2027-01-01 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_016_2027-01-01_aenderungen_2027",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-016-karussell-aenderungen_2027",
+      "zeit": "2027-01-01 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_016_2027-01-01_aenderungen_2027",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: Mindestlohn 2027 14,60 € (§ 1 MiLoV5, gesicherter Wert); Minijob-Grenze 14,60 × 130 / 3 = 1.898 / 3 = 632,67 € → aufgerundet 633 €/Monat; Jahr 633 × 12 = 7.596 €. Grundfreibetrag/Kindergeld 2027 nur 'wird noch veröffentlicht'. Vorjahr zur Gegenprobe: 13,90 × 130 / 3 = 602,33 → 603 € (Rechtsstand 2026)."
+    },
+    {
+      "id": "k2-017-story-janein",
+      "zeit": "2027-01-02 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_017_2027-01-02_winterdienst_35a",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-017-karussell-winterdienst_35a",
+      "zeit": "2027-01-02 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_017_2027-01-02_winterdienst_35a",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 35a Abs. 2 EStG haushaltsnahe Dienstleistungen 20 %, höchstens 4.000 € Ermäßigung (gesicherter Wert); § 35a Abs. 5 EStG Rechnung + unbare Zahlung. Beispiel 300 € × 20 % = 60 € (Demo-Zahlen). Winterdienst auf öffentlichem Gehweg: Verwaltungsauffassung (BMF-Schreiben zu § 35a), keine Rz. genannt."
+    },
+    {
+      "id": "k2-018-story-janein",
+      "zeit": "2027-01-03 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_018_2027-01-03_trennungsjahr",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-018-karussell-trennungsjahr",
+      "zeit": "2027-01-03 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_018_2027-01-03_trennungsjahr",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 26 Abs. 1 EStG (nicht dauernd getrennt leben; im Jahr der Trennung Zusammenveranlagung möglich, wenn im VZ zeitweise zusammengelebt), § 26a Einzelveranlagung, § 38b EStG Steuerklasse I bzw. II. BITTE FACHLICH GEGENLESEN (Trennungsjahr, H 26 EStH)."
+    },
+    {
+      "id": "k2-019-story-janein",
+      "zeit": "2027-01-04 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_019_2027-01-04_neuer_job_elstam",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-019-karussell-neuer_job_elstam",
+      "zeit": "2027-01-04 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_019_2027-01-04_neuer_job_elstam",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 39e Abs. 4 EStG (Steuer-ID, Geburtsdatum, Haupt-/Nebenarbeitsverhältnis), § 39c EStG (Klasse VI ohne Angaben), § 38b EStG (Nebenjob = Klasse VI). Korrektur gegenüber Themenplan: Religion wird NICHT abgefragt, sie steht in den ELStAM."
+    },
+    {
+      "id": "k2-020-story-janein",
+      "zeit": "2027-01-05 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_020_2027-01-05_gewst_zwei_briefe",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-020-karussell-gewst_zwei_briefe",
+      "zeit": "2027-01-05 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_020_2027-01-05_gewst_zwei_briefe",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 14 GewStG Messbetrag, § 16 GewStG Hebesatz, § 11 GewStG Freibetrag 24.500 € und Messzahl 3,5 % (Rechtsstand gewst.freibetrag.personen / gewst.messzahl), § 184 AO, § 351 Abs. 2 AO, § 355 AO. Rechnung 100.000 − 24.500 = 75.500 × 3,5 % = 2.642,50 × 400 % = 10.570 € (Demo, ohne Hinzurechnungen)."
+    },
+    {
+      "id": "k2-021-story-janein",
+      "zeit": "2027-01-06 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_021_2027-01-06_elster_konto_anlegen",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-021-karussell-elster_konto_anlegen",
+      "zeit": "2027-01-06 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_021_2027-01-06_elster_konto_anlegen",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 87a AO (elektronische Kommunikation), § 150 AO (Erklärung nach amtlichem Muster); keine Zahlen/Fristen genannt, nur qualitativ (Tage)."
+    },
+    {
+      "id": "k2-022-story-janein",
+      "zeit": "2027-01-07 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_022_2027-01-07_pendlerpauschale_38_cent",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-022-karussell-pendlerpauschale_38_cent",
+      "zeit": "2027-01-07 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_022_2027-01-07_pendlerpauschale_38_cent",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 9 Abs. 1 S. 3 Nr. 4 EStG, 0,38 €/km ab km 1 und 4.500 € laut Rechtsstand (lst.entfernungspauschale_km/_hoechst), § 9a 1.230 €. Rechnung 15 × 0,38 = 5,70; × 220 = 1.254."
+    },
+    {
+      "id": "k2-023-story-janein",
+      "zeit": "2027-01-08 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_023_2027-01-08_mythos_chef_zahlt_richtig",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-023-karussell-mythos_chef_zahlt_richtig",
+      "zeit": "2027-01-08 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_023_2027-01-08_mythos_chef_zahlt_richtig",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 38 Abs. 2 EStG (Arbeitnehmer Steuerschuldner, AG behält ein), § 46 EStG (Veranlagung); keine Zahlen."
+    },
+    {
+      "id": "k2-024-story-janein",
+      "zeit": "2027-01-09 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_024_2027-01-09_vermietung_angehoerige",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-024-karussell-vermietung_angehoerige",
+      "zeit": "2027-01-09 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_024_2027-01-09_vermietung_angehoerige",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 21 Abs. 2 EStG: ab 66 % voller Abzug, 50-66 % Totalüberschussprognose, unter 50 % Aufteilung (gesicherter Wert laut Brief). Rechnung 360/800 = 45 %; 0,45 × 6.000 = 2.700. NEUES STICHWORT VERMIETUNG."
+    },
+    {
+      "id": "k2-025-story-janein",
+      "zeit": "2027-01-10 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_025_2027-01-10_weg_belege_schlagen_meinung",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-025-karussell-weg_belege_schlagen_meinung",
+      "zeit": "2027-01-10 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_025_2027-01-10_weg_belege_schlagen_meinung",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 90 AO (Mitwirkung), § 158 AO (Beweiskraft der Buchführung); allgemein formuliert, kein Einzelfall, keine Interna. Loris bitte Hook-Wortlaut bestätigen."
+    },
+    {
+      "id": "k2-026-story-janein",
+      "zeit": "2027-01-11 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_026_2027-01-11_erechnung_ausstellen_2027",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-026-karussell-erechnung_ausstellen_2027",
+      "zeit": "2027-01-11 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_026_2027-01-11_erechnung_ausstellen_2027",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "unten",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: E-Rechnung Ausstellen ab 1.1.2027 bei Vorjahresumsatz > 800.000 €, sonst ab 1.1.2028 (§ 27 Abs. 38 UStG; gesicherter Wert, deckt sich mit 2027.json ust.erechnung.uebergang). 'Empfang seit 1.1.2025 für alle' ist Allgemeinwissen, nicht im Brief."
+    },
+    {
+      "id": "k2-027-story-janein",
+      "zeit": "2027-01-12 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_027_2027-01-12_fragebogen_erfassung",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-027-karussell-fragebogen_erfassung",
+      "zeit": "2027-01-12 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_027_2027-01-12_fragebogen_erfassung",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 138 Abs. 1b AO (elektronischer Fragebogen), § 37 EStG (Vorauszahlungen, Anpassung Abs. 3); keine Zahlen, keine Frist. NEUES STICHWORT START."
+    },
+    {
+      "id": "k2-028-story-janein",
+      "zeit": "2027-01-13 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_028_2027-01-13_freiberufler_oder_gewerbe",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-028-karussell-freiberufler_oder_gewerbe",
+      "zeit": "2027-01-13 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_028_2027-01-13_freiberufler_oder_gewerbe",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "mitte",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 18 Abs. 1 Nr. 1 EStG (Katalog, ähnliche Berufe, Eigenverantwortung), § 2 GewStG (GewSt nur Gewerbebetrieb), § 15 Abs. 3 Nr. 1 EStG (Abfärbung, hier nur grob). Unsicher: Abfärbung bei Einzelunternehmern nur qualitativ."
+    },
+    {
+      "id": "k2-029-story-janein",
+      "zeit": "2027-01-14 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_029_2027-01-14_tierliste_absetzbar",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-029-karussell-tierliste_absetzbar",
+      "zeit": "2027-01-14 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_029_2027-01-14_tierliste_absetzbar",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 9 Abs. 1 S. 3 Nr. 4 EStG (0,38 €), § 35a Abs. 3 EStG (20 %, max. 1.200 €; Rechnung+Überweisung nach § 35a Abs. 5 S. 3 aus Allgemeinwissen), § 9a EStG 1.230 €. Einordnung S-F ist Wertung."
+    },
+    {
+      "id": "k2-030-story-janein",
+      "zeit": "2027-01-15 12:15",
+      "typ": "story",
+      "ordner": "posts/k2_030_2027-01-15_mythos_selbststaendig_weniger_steuer",
+      "bilder": [
+        "story_janein.png"
+      ],
+      "status": "freigegeben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags)."
+    },
+    {
+      "id": "k2-030-karussell-mythos_selbststaendig_weniger_steuer",
+      "zeit": "2027-01-15 17:45",
+      "typ": "karussell",
+      "ordner": "posts/k2_030_2027-01-15_mythos_selbststaendig_weniger_steuer",
+      "bilder": [
+        "folie_01.png",
+        "folie_02.png",
+        "folie_03.png",
+        "folie_04.png",
+        "folie_05.png",
+        "folie_06.png"
+      ],
+      "text": "bildunterschrift.txt",
+      "status": "freigegeben",
+      "stimme": false,
+      "hook": "frage",
+      "trichter": "oben",
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 2 Abs. 2 Nr. 1 EStG (Gewinn als Einkunft), § 15 EStG, § 37 EStG (Vorauszahlungen, vierteljährlich = Allgemeinwissen, Daten nicht genannt). Demo 80.000 - 30.000 = 50.000."
     }
   ]
 }

@@ -1,0 +1,140 @@
+{
+ "titel": "Karussell k2 010 · gold_haltefrist (Batch 1)",
+ "ausgabe": "../../../../posts/k2_010_2026-12-26_gold_haltefrist",
+ "folien": [
+  {
+   "kicker": "Zuhause · Verkaufen",
+   "h1": "Geschenkte Goldmünze:",
+   "h2": "Wann ist der Gewinn *frei*?",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Der Gewinn",
+    "links": {
+     "titel": "Nach 1 Jahr",
+     "wert": "Steuerfrei",
+     "text": "Der Gewinn bleibt *komplett frei*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Davor",
+     "wert": "Zählt",
+     "text": "Der Gewinn wird *versteuert*.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Die Regel",
+   "h1": "Ein Jahr",
+   "h2": "Haltefrist.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Zwischen Kauf und Verkauf",
+    "gross": "1 Jahr",
+    "text": "danach ist der Gewinn bei Gold, Münzen und Schmuck *steuerfrei*."
+   },
+   "norm": "§ 23 Abs. 1 S. 1 Nr. 2 EStG",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Geschenkt oder geerbt",
+   "h1": "Bei Schenkung",
+   "h2": "zählt der *Schenker*.",
+   "sub": "Du übernimmst die *Besitzzeit* der Vorgänger-Person.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Wann beginnt die Frist?",
+    "spalten": [
+     "Fall",
+     "Fristbeginn"
+    ],
+    "zeilen": [
+     [
+      "Selbst gekauft",
+      "dein Kauftag"
+     ],
+     [
+      "Geschenkt",
+      "Kauftag des *Schenkers*"
+     ],
+     [
+      "Geerbt",
+      "Kauftag des *Erblassers*"
+     ]
+    ]
+   },
+   "norm": "§ 23 Abs. 1 S. 3 EStG",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Rechenbeispiel · Demo-Daten",
+   "h1": "Münze 2024 gekauft,",
+   "h2": "2025 geschenkt.",
+   "sub": "Du besitzt sie nur *wenige Monate* – es zählt trotzdem.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Fristen",
+    "spalten": [
+     "Schritt",
+     "Datum"
+    ],
+    "zeilen": [
+     [
+      "Schenker kauft die Münze",
+      "10.05.2024"
+     ],
+     [
+      "Du bekommst sie geschenkt",
+      "01.03.2025"
+     ],
+     [
+      "Frist endet",
+      "10.05.2025"
+     ],
+     [
+      "*Steuerfrei verkaufen ab*",
+      "11.05.2025"
+     ]
+    ]
+   },
+   "norm": "§ 23 Abs. 1 S. 3 EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Vorsicht",
+   "h1": "Davor verkauft?",
+   "h2": "Dann zählt der Gewinn.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Gut zu wissen",
+    "punkte": [
+     [
+      "Gewinn vor Fristende ist *steuerpflichtig*"
+     ],
+     [
+      "Kleine Gewinne bleiben unter einer *Freigrenze* frei"
+     ],
+     [
+      "Verluste nur mit *solchen* Gewinnen verrechenbar"
+     ],
+     [
+      "Kaufbeleg *aufheben* – auch vom Schenker"
+     ]
+    ]
+   },
+   "norm": "§ 23 EStG",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "VERKAUF",
+   "sub": "Ich schick dir meine *Verkaufs-Checkliste*: Haltefristen auf einen Blick.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

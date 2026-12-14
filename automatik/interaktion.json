@@ -292,7 +292,16 @@
       "DIVIDENDE",
       "MINDESTSTEUER",
       "PENSION",
-      "MYTHEN"
+      "MYTHEN",
+      "BESCHEID",
+      "LOHN",
+      "FAMILIE",
+      "FRIST",
+      "BELEG",
+      "VERKAUF",
+      "ELSTER",
+      "VERMIETUNG",
+      "START"
     ],
     "beitraege_pruefen": 12,
     "stichwort_antworten": {
@@ -498,6 +507,78 @@
       },
       "MYTHEN": {
         "dm": "Hey 👋 danke für deinen Kommentar! Hier die Kurzfassung zum Speichern:\n\n6 Steuer-Irrtümer im Jahresabschluss, die nicht (mehr) stimmen. 🧐\n\nZum Beispiel: Gewerbesteuer ist seit 2008 keine Betriebsausgabe, Geschenke dürfen bis 50 € je Empfänger und Jahr sein, und Belege müssen seit 2025 nur noch 8 Jahre aufgehoben werden. Die anderen drei stehen im Karussell.\n\n§ 4 Abs. 5b, § 4 Abs. 5 S. 1 Nr. 1 EStG, § 147 Abs. 3 AO (länger nur, solange die Festsetzungsfrist läuft), § 274a HGB, § 5 Abs. 4a EStG · Gesetzeswerte, Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "BESCHEID": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Bescheid-Checkliste 📬\n\n1) Frist: Einspruch innerhalb von 1 Monat nach Bekanntgabe (§ 355 AO).\n2) Vermerke suchen: „Vorläufig“ heißt, ein Punkt wird später von selbst geändert. „Vorbehalt der Nachprüfung“ heißt, alles kann noch geändert werden.\n3) Erläuterungen lesen: Wo weicht der Bescheid von deiner Erklärung ab?\n4) Bescheid aufbewahren, Datum und Zahlungstermin notieren.\n\n§ 165, § 164, § 355 AO · Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "LOHN": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Lohn-Liste 💶\n\n1) Betriebsfeier: 110 € je Teilnehmer, höchstens 2 Feiern im Jahr. Nur der Mehrbetrag wird Lohn.\n2) Gesundheit: bis 600 € je Jahr zusätzlich zum Gehalt steuerfrei.\n3) Weihnachtsgeld ist normaler Lohn, kein eigener Steuersatz. Im Dezember wird nur mehr abgezogen, die Steuererklärung gleicht aus.\n\n§ 19 Abs. 1 S. 1 Nr. 1a, § 3 Nr. 34, § 39b Abs. 3 EStG · Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "FAMILIE": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Familien-Checkliste 👨‍👩‍👧\n\n1) Ferienjob: Bei kleinem Lohn oft keine Lohnsteuer. Der Arbeitgeber braucht Steuer-ID und Geburtsdatum.\n2) Kurzer Job: bis 18 Arbeitstage am Stück kann pauschal versteuert werden.\n3) Kindergeld: In Schule und Erstausbildung zählt der Verdienst des Kindes nicht.\n4) Doch Lohnsteuer abgezogen? Das Kind kann die Steuererklärung machen.\n\n§ 32 Abs. 4, § 39b, § 40a EStG · Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "FRIST": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Fristen-Liste ⏳\n\n1) Elektronischer Bescheid: gilt am 4. Tag nach der Benachrichtigung als bekannt (§ 122a AO).\n2) Einspruch: 1 Monat ab Bekanntgabe, nicht verlängerbar (§ 355 AO).\n3) Fristende am Wochenende oder Feiertag: Es zählt der nächste Werktag (§ 108 AO).\n4) Datum sofort im Kalender eintragen.\n\n§ 122a, § 355, § 108 AO · Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "BELEG": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Ordner-Vorlage 🗂️\n\n1) Einkommen\n2) Werbungskosten\n3) Vorsorge\n4) Spenden\n5) Gesundheit\n6) Haushalt und Handwerker\n7) Finanzamt\n\nBelege müssen nicht eingesendet werden. Du hebst sie auf und legst sie nur auf Anforderung vor.\n\nBelegvorhaltepflicht seit 2017 · Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "VERKAUF": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Verkaufs-Checkliste 🪙\n\n1) Gold, Münzen, Schmuck: Gewinn nach 1 Jahr Haltefrist steuerfrei.\n2) Geschenkt oder geerbt: Die Frist des Vorbesitzers zählt mit.\n3) Grundstücke: Frist 10 Jahre.\n4) Wertpapiere: eigene Regeln, nicht die Jahresfrist.\n5) Kaufbeleg aufheben.\n\n§ 23 EStG · Stand 2026\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "ELSTER": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine ELSTER-Startcheckliste:\n\n1) Konto online registrieren (Name, Geburtsdatum, E-Mail, Steuer-ID)\n2) Aktivierungscode per Post abwarten – das dauert Tage\n3) Code eingeben, Zertifikatsdatei herunterladen\n4) Datei und Passwort sicher speichern, Kopie anlegen\n5) Erst danach die Erklärung starten\n\nTipp: Konto früh anlegen, nicht erst kurz vor der Abgabe.\n\n§ 87a AO, § 150 AO · Stand 2027\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "VERMIETUNG": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Checkliste zur Vermietung:\n\n1) Einnahmen und Nebenkosten sauber erfassen\n2) Werbungskosten sammeln (Zinsen, Reparaturen, Abschreibung) mit Belegen\n3) Bei Angehörigen: ortsübliche Miete belegen\n4) Miete im Verhältnis prüfen: ab 66 % voller Abzug, 50–66 % Prognose, unter 50 % Aufteilung\n5) Mietvertrag und Zahlungen dokumentieren\n6) Alles in die Anlage V eintragen\n\n§ 21 EStG · Stand 2027\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
+        "oeffentlich": [
+          "Ist raus – schau in deine Nachrichten 📩",
+          "Hab's dir geschickt, schau in deine DMs 📩",
+          "Ist unterwegs – check deine Nachrichten 📩"
+        ]
+      },
+      "START": {
+        "dm": "Hey 👋 danke für deinen Kommentar! Hier deine Start-Checkliste für Gründer und Selbstständige:\n\n1) Fragebogen zur steuerlichen Erfassung online (ELSTER) ausfüllen\n2) Gewinn realistisch schätzen – er bestimmt die Vorauszahlungen\n3) Prüfen: Freiberufler oder Gewerbe?\n4) Steuer-Rücklage und Vorsorge einplanen\n5) Kleinunternehmer-Regel bewusst wählen\n6) Einnahmen, Ausgaben und Belege von Anfang an trennen\n\n§ 138 Abs. 1b AO, § 37 EStG, § 18 EStG · Stand 2027\n\nAllgemeine Info, keine Steuerberatung. Frag mich gern hier, wenn etwas unklar ist. – Loris",
         "oeffentlich": [
           "Ist raus – schau in deine Nachrichten 📩",
           "Hab's dir geschickt, schau in deine DMs 📩",

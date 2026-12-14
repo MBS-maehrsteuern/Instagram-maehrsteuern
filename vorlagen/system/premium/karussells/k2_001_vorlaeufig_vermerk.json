@@ -1,0 +1,139 @@
+{
+ "titel": "Karussell k2 001 · vorlaeufig_vermerk (Batch 1)",
+ "ausgabe": "../../../../posts/k2_001_2026-12-15_vorlaeufig_vermerk",
+ "folien": [
+  {
+   "kicker": "Post vom Finanzamt · Vorläufig",
+   "h1": "„Vorläufig“ im Bescheid?",
+   "h2": "Meist musst du *nichts tun.*",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Der Vermerk im Steuerbescheid",
+    "links": {
+     "titel": "Du denkst",
+     "wert": "Panik",
+     "text": "Da ist ein Fehler, ich muss *handeln*.",
+     "art": "schlecht"
+    },
+    "rechts": {
+     "titel": "Meist gilt",
+     "wert": "Ruhe",
+     "text": "Das Finanzamt ändert *von selbst*.",
+     "art": "gut"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Was es heißt",
+   "h1": "Ein Punkt ist",
+   "h2": "noch offen.",
+   "sub": "Nur *ein* Punkt wartet – nicht der ganze Bescheid.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Typische Gründe",
+    "punkte": [
+     [
+      "Ein Gericht klärt gerade eine *Rechtsfrage*"
+     ],
+     [
+      "Ein Sachverhalt ist noch *ungewiss*"
+     ],
+     [
+      "Das Amt wartet auf die Entscheidung"
+     ]
+    ]
+   },
+   "norm": "§ 165 Abs. 1 AO",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Was dann passiert",
+   "h1": "Ist es geklärt,",
+   "h2": "ändert das Amt.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Nach der Entscheidung",
+    "spalten": [
+     "Ausgang",
+     "Folge"
+    ],
+    "zeilen": [
+     [
+      "zu deinen Gunsten",
+      "weniger Steuer, *Erstattung*"
+     ],
+     [
+      "zu deinen Lasten",
+      "*Nachzahlung*"
+     ],
+     [
+      "Dein Aufwand",
+      "kein Antrag nötig"
+     ]
+    ]
+   },
+   "norm": "§ 165 Abs. 2 S. 2 AO",
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Nicht verwechseln",
+   "h1": "Vorläufig ist",
+   "h2": "nicht Vorbehalt.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Zwei Vermerke",
+    "spalten": [
+     "Vermerk",
+     "Bedeutung"
+    ],
+    "zeilen": [
+     [
+      "Vorläufig",
+      "*ein* Punkt wartet auf Klärung"
+     ],
+     [
+      "Vorbehalt der Nachprüfung",
+      "*alles* kann noch geändert werden"
+     ]
+    ]
+   },
+   "norm": "§ 165 AO · § 164 AO",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Dein Check",
+   "h1": "Drei Dinge",
+   "h2": "machst du trotzdem.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Bei jedem Bescheid",
+    "punkte": [
+     [
+      "Vermerk in den *Erläuterungen* suchen",
+      "steht meist am Ende"
+     ],
+     [
+      "Den *Rest* prüfen",
+      "dafür läuft die Einspruchsfrist"
+     ],
+     [
+      "Bescheid *aufbewahren*"
+     ]
+    ]
+   },
+   "norm": "§ 355 Abs. 1 AO",
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "BESCHEID",
+   "sub": "Ich schick dir meine *Bescheid-Checkliste*: Frist, Vermerke, Abweichungen.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "titel": "Karussell k2_029 · tierliste_absetzbar",
+ "ausgabe": "../../../../posts/k2_029_2027-01-14_tierliste_absetzbar",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Top-Thema Arbeitnehmer · Tierliste",
+   "h1": "Steuer-Tierliste:",
+   "h2": "Was lohnt *wirklich*?",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Von S bis F",
+    "spalten": [
+     "Stufe",
+     "Thema"
+    ],
+    "zeilen": [
+     [
+      "S",
+      "Pendeln"
+     ],
+     [
+      "A",
+      "Handwerker"
+     ],
+     [
+      "B",
+      "Arbeitsmittel"
+     ],
+     [
+      "F",
+      "Kleinkram allein"
+     ]
+    ]
+   },
+   "wisch": "Wisch für die Gründe"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Stufe S",
+   "h1": "Pendeln",
+   "h2": "ist *S-Klasse*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Entfernungspauschale",
+    "gross": "0,38 €",
+    "text": "je Entfernungskilometer, ab *Kilometer 1* – fast immer ein Gewinn."
+   },
+   "norm": "§ 9 Abs. 1 S. 3 Nr. 4 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Stufe A",
+   "h1": "Handwerker",
+   "h2": "direkt von der Steuer.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Nur Arbeitskosten",
+    "gross": "20 %",
+    "text": "bis höchstens *1.200 €* im Jahr. Du brauchst Rechnung und Überweisung."
+   },
+   "norm": "§ 35a Abs. 3 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Stufe B",
+   "h1": "Arbeitsmittel",
+   "h2": "kommen auf die *Summe* an.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Pauschale ohnehin",
+    "gross": "1.230 €",
+    "text": "Erst wenn alle Werbungskosten *zusammen* darüber liegen, bringt es etwas."
+   },
+   "norm": "§ 9, § 9a EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Stufe F",
+   "h1": "Kleinkram",
+   "h2": "allein? Meist *nichts*.",
+   "sub": "Sammeln lohnt trotzdem – es zählt die *Summe*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Verpufft oft",
+    "punkte": [
+     [
+      "Einzelne Kleinbeträge"
+     ],
+     [
+      "Ausgaben unter der Pauschale"
+     ],
+     [
+      "Alles ohne Beleg"
+     ]
+    ]
+   },
+   "norm": "§ 9a EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Ich schick dir die *Abzugs-Checkliste für Arbeitnehmer* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

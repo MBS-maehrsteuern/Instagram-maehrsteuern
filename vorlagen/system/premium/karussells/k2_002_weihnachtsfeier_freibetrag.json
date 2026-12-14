@@ -1,0 +1,127 @@
+{
+ "titel": "Karussell k2 002 · weihnachtsfeier_freibetrag (Batch 1)",
+ "ausgabe": "../../../../posts/k2_002_2026-12-16_weihnachtsfeier_freibetrag",
+ "folien": [
+  {
+   "kicker": "Weihnachtsfeier · Lohn",
+   "h1": "Weihnachtsfeier vom Chef:",
+   "h2": "Wann zahlst *du* Steuern?",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Der Freibetrag",
+    "links": {
+     "titel": "Bis 110 €",
+     "wert": "Frei",
+     "text": "Kein Lohn, *keine Steuer*.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Darüber",
+     "wert": "Mehrbetrag",
+     "text": "Nur der *Überschuss* wird Lohn.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die Regeln",
+   "datei": "folie_01.png"
+  },
+  {
+   "kicker": "01 · Die Grenze",
+   "h1": "110 € je Teilnehmer",
+   "h2": "und Feier.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Freibetrag",
+    "gross": "110 €",
+    "text": "je *Teilnehmer* – bei höchstens *zwei* Feiern im Jahr."
+   },
+   "norm": "§ 19 Abs. 1 S. 1 Nr. 1a EStG",
+   "datei": "folie_02.png"
+  },
+  {
+   "kicker": "02 · Was zählt",
+   "h1": "Alle Kosten,",
+   "h2": "geteilt durch Köpfe.",
+   "sub": "Ein Teilnehmer ist, wer *mitfeiert*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Pro Kopf zählt",
+    "punkte": [
+     [
+      "Gesamtkosten der Feier *inklusive USt*"
+     ],
+     [
+      "geteilt durch die *Teilnehmer*"
+     ],
+     [
+      "Essen, Raum, Musik, Programm"
+     ]
+    ]
+   },
+   "datei": "folie_03.png"
+  },
+  {
+   "kicker": "03 · Rechenbeispiel · Demo-Zahlen",
+   "h1": "Feier für 40 Personen,",
+   "h2": "6.000 € Kosten.",
+   "sub": "Die 40 € sind Lohn. Der Chef kann sie *pauschal* versteuern.",
+   "panel": {
+    "typ": "tabelle",
+    "kopf": "Rechnung",
+    "spalten": [
+     "Posten",
+     "Betrag"
+    ],
+    "zeilen": [
+     [
+      "6.000 € : 40 Personen",
+      "150 € je Kopf"
+     ],
+     [
+      "Freibetrag",
+      "110 €"
+     ],
+     [
+      "*Mehrbetrag je Kopf*",
+      "40 €"
+     ]
+    ]
+   },
+   "norm": "§ 19 Abs. 1 S. 1 Nr. 1a EStG · § 40 Abs. 2 S. 1 Nr. 2 EStG",
+   "datei": "folie_04.png"
+  },
+  {
+   "kicker": "04 · Bedingungen",
+   "h1": "Drei Bedingungen",
+   "h2": "für den Freibetrag.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Der Freibetrag gilt, wenn",
+    "punkte": [
+     [
+      "Die Feier *allen* Beschäftigten offensteht"
+     ],
+     [
+      "oder einer ganzen Abteilung"
+     ],
+     [
+      "Höchstens *zwei* Feiern im Jahr"
+     ],
+     [
+      "Es ein *Fest für die Belegschaft* ist"
+     ]
+    ]
+   },
+   "datei": "folie_05.png"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "LOHN",
+   "sub": "Ich schick dir meine *Lohn-Liste*: Was bei Feier, Gesundheit und Weihnachtsgeld gilt.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

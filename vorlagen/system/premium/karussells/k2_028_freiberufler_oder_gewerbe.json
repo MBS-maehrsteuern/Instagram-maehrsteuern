@@ -1,0 +1,117 @@
+{
+ "titel": "Karussell k2_028 · freiberufler_oder_gewerbe",
+ "ausgabe": "../../../../posts/k2_028_2027-01-13_freiberufler_oder_gewerbe",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Praxis Selbstständige · Gewerbesteuer",
+   "h1": "Freiberufler oder Gewerbe?",
+   "h2": "*4 Fragen* entscheiden.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Das steht auf dem Spiel",
+    "links": {
+     "titel": "Freiberufler",
+     "wert": "Keine GewSt",
+     "text": "Gewerbesteuer fällt *nicht* an.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Gewerbebetrieb",
+     "wert": "GewSt",
+     "text": "Gewerbesteuer ist *möglich*.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für die vier Fragen"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Katalogberuf?",
+   "h1": "Steht dein Beruf",
+   "h2": "im *Katalog*?",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Beispiele aus dem Gesetz",
+    "punkte": [
+     [
+      "Ärzte und Rechtsanwälte"
+     ],
+     [
+      "Architekten und Ingenieure"
+     ],
+     [
+      "Steuerberater"
+     ]
+    ]
+   },
+   "norm": "§ 18 Abs. 1 Nr. 1 S. 2 EStG"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Ähnlicher Beruf?",
+   "h1": "Nicht im Katalog?",
+   "h2": "Dann zählt die *Tätigkeit*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Entscheidend ist",
+    "gross": "Tätigkeit",
+    "text": "Nicht der Titel auf der Visitenkarte, sondern das, was du *tatsächlich* tust."
+   },
+   "norm": "§ 18 Abs. 1 Nr. 1 EStG"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Eigenverantwortlich?",
+   "h1": "Arbeitest du",
+   "h2": "*selbst* fachlich?",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Das spricht für frei",
+    "punkte": [
+     [
+      "Du leitest und entscheidest selbst"
+     ],
+     [
+      "Du arbeitest fachlich mit"
+     ],
+     [
+      "Mitarbeiter unterstützen nur"
+     ]
+    ]
+   },
+   "norm": "§ 18 Abs. 1 Nr. 1 S. 3 EStG"
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Mischtätigkeit?",
+   "h1": "Gewerbliches",
+   "h2": "nebenbei?",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Aufpassen bei",
+    "punkte": [
+     [
+      "Gesellschaften: gewerbliche Anteile können *abfärben*"
+     ],
+     [
+      "Einzelunternehmern: jede Tätigkeit wird getrennt beurteilt"
+     ],
+     [
+      "Im Zweifel *vorher* klären"
+     ]
+    ]
+   },
+   "norm": "§ 15 Abs. 3 Nr. 1 EStG"
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "START",
+   "sub": "Ich schick dir die *Start-Checkliste für Selbstständige* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}

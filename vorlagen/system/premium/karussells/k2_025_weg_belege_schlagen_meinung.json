@@ -1,0 +1,119 @@
+{
+ "titel": "Karussell k2_025 · weg_belege_schlagen_meinung",
+ "ausgabe": "../../../../posts/k2_025_2027-01-10_weg_belege_schlagen_meinung",
+ "folien": [
+  {
+   "datei": "folie_01.png",
+   "kicker": "Mein Weg · Belege",
+   "h1": "Aus meiner Zeit im Finanzamt:",
+   "h2": "*Belege* schlagen Meinung.",
+   "panel": {
+    "typ": "vergleich",
+    "kopf": "Allgemein gesagt",
+    "links": {
+     "titel": "Mit Beleg",
+     "wert": "Anerkannt",
+     "text": "Was *belegt* ist, wird anerkannt.",
+     "art": "gut"
+    },
+    "rechts": {
+     "titel": "Nur erklärt",
+     "wert": "Diskussion",
+     "text": "Was nur *erklärt* wird, wird besprochen.",
+     "art": "schlecht"
+    }
+   },
+   "wisch": "Wisch für den Grund"
+  },
+  {
+   "datei": "folie_02.png",
+   "kicker": "01 · Du musst mitwirken",
+   "h1": "Das Finanzamt fragt,",
+   "h2": "du *belegst*.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Beteiligte müssen",
+    "punkte": [
+     [
+      "den Sachverhalt aufklären helfen"
+     ],
+     [
+      "Auskünfte geben"
+     ],
+     [
+      "Unterlagen vorlegen, wenn gefragt"
+     ]
+    ]
+   },
+   "norm": "§ 90 AO: Mitwirkungspflicht"
+  },
+  {
+   "datei": "folie_03.png",
+   "kicker": "02 · Die Vermutung",
+   "h1": "Gute Aufzeichnungen",
+   "h2": "gelten als *richtig*.",
+   "panel": {
+    "typ": "zahl",
+    "kopf": "Ordnungsmäßige Buchführung",
+    "gross": "Gilt",
+    "text": "Sie ist der Besteuerung zugrunde zu legen – wenn es *keinen Grund zur Beanstandung* gibt."
+   },
+   "norm": "§ 158 AO"
+  },
+  {
+   "datei": "folie_04.png",
+   "kicker": "03 · Der gute Beleg",
+   "h1": "Vier Angaben",
+   "h2": "gehören drauf.",
+   "sub": "Den *Zweck* schreibst du selbst dazu.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "Ein Beleg zeigt",
+    "punkte": [
+     [
+      "Datum"
+     ],
+     [
+      "Betrag"
+     ],
+     [
+      "Was wurde geleistet?"
+     ],
+     [
+      "Wer hat geleistet?"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_05.png",
+   "kicker": "04 · Dein Beleg-System",
+   "h1": "Drei Gewohnheiten",
+   "h2": "reichen.",
+   "panel": {
+    "typ": "liste",
+    "kopf": "So bleibt es einfach",
+    "punkte": [
+     [
+      "Sofort fotografieren"
+     ],
+     [
+      "Pro Monat ein Ordner"
+     ],
+     [
+      "Zweck in einem Satz notieren"
+     ]
+    ]
+   }
+  },
+  {
+   "datei": "folie_06.png",
+   "typ": "cta",
+   "kicker": "Dein nächster Schritt",
+   "h1": "Kommentiere",
+   "wort": "ABZUG",
+   "sub": "Ich schick dir die *Abzugs-Checkliste mit Beleg-Tipps* per DM.",
+   "extra": "📌 *Speichern* für später · 📤 *Schick's* an jemanden, den das betrifft."
+  }
+ ]
+}
