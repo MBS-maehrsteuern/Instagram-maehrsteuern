@@ -4145,11 +4145,15 @@
         "folie_06.png"
       ],
       "text": "bildunterschrift.txt",
-      "status": "freigegeben",
+      "status": "veroeffentlicht",
       "stimme": false,
       "hook": "frage",
       "trichter": "oben",
-      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 165 Abs. 1, 2 AO (Vorläufigkeit, Änderung von Amts wegen), § 164 AO (Vorbehalt), § 355 Abs. 1 AO (Einspruchsfrist 1 Monat, Rechtsstand ao.einspruch.frist_monate). Keine konkreten Vermerk-Themen genannt, weil BMF-Liste nicht geprüft."
+      "hinweis": "14.12.: Batch 1 der 200 Karussells (Loris: Autopilot, Wochenüberblick montags). Geprüft: § 165 Abs. 1, 2 AO (Vorläufigkeit, Änderung von Amts wegen), § 164 AO (Vorbehalt), § 355 Abs. 1 AO (Einspruchsfrist 1 Monat, Rechtsstand ao.einspruch.frist_monate). Keine konkreten Vermerk-Themen genannt, weil BMF-Liste nicht geprüft.",
+      "media_id": "17881797066573190",
+      "link": "https://www.instagram.com/p/Dg-YUzjETz2/",
+      "veroeffentlicht_am": "2026-12-15 17:45",
+      "erster_kommentar_id": "17991109566087476"
     },
     {
       "id": "k2-002-story-janein",
